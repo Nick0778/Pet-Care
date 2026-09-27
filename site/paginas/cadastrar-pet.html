@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8>"
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cadastrar Pet</title>
+        <!--Puxando o CSS `cadastrar-pet.css` para essa página-->
+        <link rel="stylesheet" href="css/cadastrar-pet.css">
+    </head>
+    <body>
+
+        <!--Indicador de passos (passo 1 concluído)-->
+        <div class="step-indicator">
+            <div class="step">1</div>
+            <div class="step-line"></div>
+            <div class="step">2</div>
+        </div>
+
+        <div class="container">
+            <div class="header">
+                <h1>Dados do pet</h1>
+                <p>Adicione as informações do seu pet (cão ou gato).</p>
+            </div>
+            <form action="#">
+                <!-- Linha: Nome do pet -->
+                <div class="form-group">
+                    <label for="nome-pet">Nome do pet *</label>
+                    <input type="text" id="nome-pet" name="name-pet" placeholder="Ex.: Bolinha" required>
+                </div>
+
+                <!--Linha: Seleção de Espécie-->
+                <div class="form-group">
+                    <label>Espécie *</label>
+                    <div class="species-options">
+                        <label>
+                            <input type="radio" name="especie" value="cao" checked>
+                            <span class="species-card">Cão</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="especie" value="gato">
+                            <span class="species-card">Gato</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!--Linha: Raça-->
+                <div class="form-group">
+                    <label for="raca-pet">Raça *</label>
+                    <input type="text" id="raca-pet" name="raca-pet" placeholder="Golden Retriever" required>
+                </div>
+
+                <!--Linha dupla: Data de Nascimento e Peso-->
+                <div class="form-row">
+                    <!--Linha: Data de Nascimento-->
+                    <div class="form-group">
+                        <label for="nascimento-pet">Data de Nascimento *</label>
+                        <input type="date" id="nascimento-pet" name="nascimento-pet" placeholder="dd/mm/aaaa" required>
+                    </div>
+                    <!--Linha: Peso (kg)-->
+                    <div class="form-group">
+                        <label for="peso-pet">Peso (kg) *</label>
+                        <input type="number" id="peso-pet" name="peso-pet" placeholder="Ex.: 4.5" required>
+                    </div>
+                </div>
+
+                <!--Linha: Cor/Pelagem-->
+                <div class="form-group">
+                    <label for="cor/pelagem-pet">Cor / Pelagem *</label>
+                    <input type="text" id="cor/pelagem-pet" name="cor/pelagem-pet" placeholder="Ex.: Amarelo, Branco e preto" required>
+                </div>
+
+                <!--Botões Voltar/Criar conta-->
+                <div class="btn-group">
+                    <!--<button type="button" class="btn btn-outline">Voltar</button>-->
+                    <a href="cadastrar-tutor.html" class="btn btn-outline">Voltar</a>
+                    <button type="submit" class="btn btn-submit">Criar conta</button>
+                </div>
+
+                <!--Link de Login-->
+                <div class="login-link">
+                    Já tem conta? <a href="#">Entrar</a> <!--COLOCAR O LINK DA PAGINA DE LOGIN AQUI!-->
+                </div>
+            </form>
+        </div>       
+    </body>
+</html>

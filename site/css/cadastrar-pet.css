@@ -1,0 +1,238 @@
+/* Seletor universal para aplicar as regras para todos os elementos da página*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Define as propriedades para o corpo da página (fundo e centralização)*/
+body {
+    background-color: #fbf8ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    color: #1a163a;
+    flex-direction: column;
+}
+
+/* Define um indicador de passo no topo da página*/
+.step-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+/* Define a "bolinha" do passo atual*/
+.step {
+    width: 35px;
+    height: 35px;
+    background-color: #7b439e;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Passo inativo (Fundo branco, texto roxo e borda clara)*/
+.step-outline {
+    background-color: #ffffff;
+    color: #7b439e;
+    border: 1px solid #e1dbf3;
+}
+
+/* Linha clara conectando o passo ativo ao inativo */
+.step-line-light {
+    background-color: #e1dbf3;
+}
+
+.step-line {
+    width: 40px;
+    height: 2px;
+    background-color: #7b439e;
+}
+
+/* Define um seletor de classe para o container principal (O cartão branco de fundo)*/
+.container {
+    background-color: #ffff;
+    width: 100%;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 12px; /* Torna a borda arredondada em cada canto*/
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Define as propriedades do cabeçalho para o título <h1> e o subtítulo <p> */
+.header h1 {
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: #1a163a;
+}
+
+.header p {
+    font-size: 14px;
+    color: #6d6b82;
+    margin-bottom: 30px;
+}
+
+/* Define um espaço de 20px abaixo de cada bloco de pegunta (label + caixa de texto)*/
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Transforma a linha em uma grade (CSS Grid)*/
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Cria duas colunas que ocupem 1 fração do espaço cada uma*/
+    gap: 20px; /* Cria um espaço vazio de 20px entre essas duas colunas*/
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1a163a;
+}
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e1dbf3;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    transition: border-color 0.3s ease; /* Torne a mudança de cor mais suave ao clicar na caixa de texto*/
+}
+
+/* Quando clicado na caixa de texto, mude a cor da borda dela para um tom de roxo*/
+input:focus {
+    border-color: #7b439e;
+}
+
+input::placeholder {
+    color: #9f9cb5;
+}
+
+/* Define as propriedades da caixa de seleção de raças*/
+select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e1dbf3;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    background-color: white;
+    transition: border-color 0.3s ease;
+}
+
+/* Quando clicado na caixa de seleção de raças, mude a cor da borda dela para um tom de roxo*/
+select:focus {
+    border-color: #7b439e;
+}
+
+/* Transforma as opções de espécie em uma grade (CSS Grid)*/
+.species-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Oculta a bolinha padrão do navegador*/
+.species-options input[type="radio"] {
+    display: none;
+}
+
+/* Define o "cartão" que substitui visualmente a bolinha de seleção*/
+.species-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    border: 1px solid #e1dbf3;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    color: #1a163a;
+}
+
+/* Aplica essas propriedades quando botão invisível estiver selecionado*/
+.species-options input[type="radio"]:checked + .species-card {
+    border-color: #7b439e;
+    background-color: #f7f3fb;
+    font-weight: bold;
+}
+
+.btn-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.btn {
+    width: 100%;
+    padding: 16px;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer; /* Transforma o cursor naquela "mãozinha" */
+    transition: background-color 0.3s ease;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #7b439e;
+    border: 1px solid #e1dbf3; 
+}
+
+.btn-outline:hover {
+    border-color: #7b439e;
+    background-color: #f7f3fb;
+}
+
+.btn-submit {
+    background-color: #7b439e;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-submit:hover {
+    background-color: #643582;
+}
+
+.login-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 16px;
+    font-size: 14px;
+    color: #7b439e;
+    gap: 4px;
+}
+
+.login-link a {
+    color: #7b439e;
+    font-weight: bold; /* Coloca a fonte em negrito*/
+    text-decoration: none; /* Remove o sublinhado padrão dos navegadores*/
+}
+
+/* Mostra o sublinhando quando o mouse passar por cima desse link*/
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* COLOCAR RESPONSIVIDADE DEPOIS!*/
