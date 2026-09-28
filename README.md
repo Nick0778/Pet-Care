@@ -6,7 +6,7 @@
 - Nicholas Dias
 - Rafael Miranda
 - Ana Beatriz Ramos
-- Maria Eduarda 
+- Maria Eduarda C. Pereira
 - Vinicius Borges
 
 [Arquivo CSS template de cores](site/css/cadastrar-pet.css)
