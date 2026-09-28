@@ -9,6 +9,30 @@
     </head>
     <body>
 
+        <!--MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO `.html` SEPARADO PARA ORGANIZAR MELHOR)-->
+        <!--COMPARAR COM O MENU DA ANA-->
+        <nav class="navbar">
+            <!-- Logótipo à esquerda -->
+            <div class="nav-logo">
+                <!-- Substitua 'img/logo.png' pelo caminho e nome correto da sua imagem -->
+                <img src="img/logo.png" alt="Logótipo PetCare">
+                <span class="logo-text">PetCare</span>
+            </div>
+
+            <!-- Links centrais -->
+            <ul class="nav-links">
+                <li><a href="#">Serviços</a></li>
+                <li><a href="#">Como Funciona</a></li>
+                <li><a href="#">Sobre</a></li>
+            </ul>
+
+            <!-- Botões à direita -->
+            <div class="nav-auth">
+                <a href="#" class="nav-login">Entrar</a>
+                <a href="cadastrar-tutor.html" class="nav-btn-cadastrar">Cadastrar</a>
+            </div>
+        </nav>
+
         <!--Indicador de passos (passo 1 concluído)-->
         <div class="step-indicator">
             <div class="step">1</div>
@@ -34,11 +58,17 @@
                     <div class="species-options">
                         <label>
                             <input type="radio" name="especie" value="cao" checked>
-                            <span class="species-card">Cão</span>
+                            <span class="species-card">
+                            <img src="img/cachorro.png" alt="Ícone Cão">
+                            Cão
+                            </span>
                         </label>
                         <label>
                             <input type="radio" name="especie" value="gato">
-                            <span class="species-card">Gato</span>
+                            <span class="species-card">
+                            <img src="img/gato.png" alt="Ícone Gato">
+                            Gato
+                            </span>
                         </label>
                     </div>
                 </div>

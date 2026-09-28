@@ -10,19 +10,111 @@
 body {
     background-color: #fbf8ff;
     display: flex;
-    justify-content: center;
+    /*justify-content: center;*/
     align-items: center;
     min-height: 100vh;
-    padding: 20px;
+    /*padding: 20px;*/
     color: #1a163a;
     flex-direction: column;
 }
+
+/* MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO `.html` SEPARADO PARA ORGANIZAR MELHOR)*/
+    
+.navbar {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between; /* Mantém os 3 blocos (logo, links, botões) separados */
+    align-items: center;
+    padding: 15px 40px;
+    width: 100%;
+    /* Fixa o menu no topo (Opcional, pode remover se não quiser que ele desça com a página) */
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+/* Estrutura do Logótipo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo img {
+    height: 35px;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: 800;
+    color: #7b439e;
+}
+
+    /* Estrutura dos Links Centrais */
+    .nav-links {
+        display: flex;
+        list-style: none; /* Remove as marcas da lista */
+        gap: 35px;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: #6d6b82; /* Cor cinzenta neutra */
+        font-size: 14px;
+        font-weight: 600;
+        transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+        color: #7b439e; /* Fica roxo ao passar o rato */
+    }
+
+    /* Estrutura dos Botões da Direita */
+    .nav-auth {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .nav-login {
+        text-decoration: none;
+        color: #7b439e;
+        font-weight: bold;
+        font-size: 14px;
+    }
+
+    .nav-btn-cadastrar {
+        background-color: #7b439e;
+        color: white;
+        text-decoration: none;
+        padding: 10px 24px;
+        border-radius: 8px;
+        font-weight: bold;
+        font-size: 14px;
+        transition: background-color 0.3s ease;
+    }
+
+    .nav-btn-cadastrar:hover {
+        background-color: #643582;
+    }
+
+    /* Responsividade Básica para o Menu */
+    @media (max-width: 768px) {
+        .nav-links {
+            display: none; /* Oculta os links centrais em ecrãs muito pequenos (telemóveis) */
+        }
+        .navbar {
+            padding: 15px 20px;
+        }
+    }
 
 /* Define um indicador de passo no topo da página*/
 .step-indicator {
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-top: 30px;
     margin-bottom: 30px;
     gap: 15px;
 }
@@ -169,6 +261,12 @@ select:focus {
     color: #1a163a;
 }
 
+.species-card img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain; /* Isso garante que a imagem não fique esticada nem distorcida*/
+}
+
 /* Aplica essas propriedades quando botão invisível estiver selecionado*/
 .species-options input[type="radio"]:checked + .species-card {
     border-color: #7b439e;
@@ -191,6 +289,9 @@ select:focus {
     font-weight: bold;
     cursor: pointer; /* Transforma o cursor naquela "mãozinha" */
     transition: background-color 0.3s ease;
+    display: block; /* Faz o link respeitar o tamanho total da coluna */
+    text-align: center; /* Centraliza o texto "Voltar" */
+    text-decoration: none; /* Remove o sublinhado padrão dos navegadores*/
 }
 
 .btn-outline {
