@@ -1,0 +1,436 @@
+
+/* cabecalho */
+
+.navbar {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between; /* Mantém os 3 blocos (logo, links, botões) separados */
+    align-items: center;
+    padding: 15px 40px;
+    width: 100%;
+    /* Fixa o menu no topo (Opcional, pode remover se não quiser que ele desça com a página) */
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+/* Estrutura do Logótipo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo img {
+    height: 35px;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: 800;
+    color: #7b439e;
+}
+
+/* Estrutura dos Links Centrais */
+.nav-links {
+    display: flex;
+    list-style: none; /* Remove as marcas da lista */
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6d6b82; /* Cor cinzenta neutra */
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #7b439e; /* Fica roxo ao passar o rato */
+}
+
+/* Estrutura dos Botões da Direita */
+.nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-login {
+    text-decoration: none;
+    color: #7b439e;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.nav-btn-cadastrar {
+    background-color: #7b439e;
+    color: white;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn-cadastrar:hover {
+    background-color: #643582;
+}
+
+/* Responsividade Básica para o Menu */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Oculta os links centrais em ecrãs muito pequenos (telemóveis) */
+    }
+    .navbar {
+        padding: 15px 20px;
+    }
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+  color: #260339;
+  line-height: 1.6;
+}
+
+
+/*TITULO */
+
+h1 {
+  color: #260330;
+  font-size: 2.5rem;
+  font-weight: 800;
+  max-width: 50%;
+  margin: 40px 0 16px 8%;
+  line-height: 1.2;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* SUBTITULO */
+
+h3 {
+  color: #a084a7;
+  font-size: 1rem;
+  font-weight: 500;
+  max-width: 45%;
+  margin: 0 0 28px 8%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BOTOES */
+
+.botaoroxo {
+  background-color: #7A3099;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-block;
+  margin-left: 8%;
+  transition: background-color 0.2s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.botaoroxo:hover {
+  background-color: var(--primary-hover);
+}                        
+
+
+.botaobranco {
+  background-color: #fff;
+  color: #260330;
+  border: 1px solid rgba(122, 48, 153, 0.2);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: inline-block;
+  margin-left: 12px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* isso tira  o sublinhado do link. */
+a {
+  text-decoration: none;
+}
+
+/* Força a Imagem do cachorro a ter um tamanho fixo e ir para a direita */
+img[src*="atendimento"] {
+  width: 40%;
+  max-width: 500px;
+  float: right;
+  margin-right: 8%;
+  margin-top: -200px; /* Puxa a imagem para cima */
+  border-radius: 16px;
+  box-shadow: 0 10px 25px -5px rgba(38, 3, 57, 0.15);
+}
+
+.estatisticas {
+  width: 100%;
+  max-width: 320px;
+  margin: 24px 0 0 8%;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.estatisticas th {
+  color: #7a3099;
+  font-weight: 800;
+  font-size: 1.25rem;
+  text-align: left;
+  padding-right: 18px;
+  line-height: 1.1;
+}
+
+
+.estatisticas td {
+  color: #6b4d82; /* Cor mais suave */
+  font-size: 0.72rem;
+  text-align: left;
+  padding-right: 18px;
+  line-height: 1.2;
+}
+
+
+/* SERVIÇOS */
+
+#servicos {
+  background-color: #f9f5fb;
+  padding: 60px 0;
+  text-align: center;
+  padding-top: 150px;
+  padding-bottom: 60px;
+}
+
+ h4 {
+  color: #260330;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+  /* text-transform: uppercase; */
+}
+
+ p {
+  color: #a084a7;
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+#servicos h3 {
+  color: #928897;
+  font-size:  1rem;
+  font-weight: 400;
+  max-width: 45%;
+  margin:auto;
+  text-align: left;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2{
+    color: #260330;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 0px;
+    margin-top: 4px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+
+.caixa {
+  background-color: #fbf8ff; 
+  border: 1px solid rgba(122, 48, 153, 0.15); 
+  border-radius: 20px; 
+  padding-bottom: 20px; 
+  box-shadow: 0 4px 12px rgba(38, 3, 57, 0.03); 
+  
+}
+
+table {
+  border-collapse: separate; /*  Permite separar as células */
+  border-spacing: 16px 0;  
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;         
+}
+
+
+#como-funciona {
+  background-color: #f9f5fb;
+  padding: 60px 0;
+  text-align: center;
+  padding-top: 150px;
+  padding-bottom: 60px;
+}
+
+#como-funciona h1 {
+  color: #5f5f5f4f;
+  font-size: 2.5rem;
+  font-weight: 800;
+  max-width: 50%;
+  margin: 40px 0 16px 8%;
+  line-height: 1.2;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* SOBRE */
+
+#sobre {
+
+  padding: 60px 8%;
+  overflow: hidden;
+}
+
+#sorbre h2 {
+  color: #5f5f5f4f;
+  font-size: 2.5rem;
+  font-weight: 800;
+  max-width: 50%;
+  margin: 40px 0 16px 8%;
+  line-height: 1.2;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+}
+
+img[src*="fotocachorro"] {
+  width: 40%;
+  max-width: 500px;
+  float: left;
+  margin-left: 3%;
+  margin-top: 100px; 
+  border-radius: 16px;
+  box-shadow: 0 10px 25px -5px rgba(38, 3, 57, 0.15);
+}
+
+#sobre p{
+  color: #928897;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+  font-size:  1rem;
+  font-weight: 400;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-transform: none;
+}
+
+
+/* PRE-RODAPE */
+
+
+ #pre-rodape {
+
+  background-color: #7A3099;
+  text-align: center;
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+
+#pre-rodape .botaoroxo {
+  background-color: #7A3099;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: 1px solid rgb(244, 241, 245);
+  font-weight: 600;
+  display: inline-block;
+  margin-left: 12%;
+  transition: background-color 0.2s;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 11%;
+}
+
+
+#pre-rodape h2 {
+  color: #fff;
+    font-size: 2.5rem;
+    font-weight: 800;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* RODAPE (FOTTER) */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #FFFFFF;
+  
+}
+
+.logo img {
+  height: 35px;
+  width: auto;
+}
+
+footer {
+  background-color: #260339;
+  color: #c4a1d9;
+  padding: 60px 8% 20px 8%;
+}
+
+footer table td {
+  padding-right: 20px;
+  width: 25%;
+}
+
+footer h3,
+footer h4 {
+  color: #FFFFFF;
+  margin-bottom: 16px;
+}
+
+footer p {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+footer hr {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 40px 0 20px 0;
+}
+
+footer p[align="center"] {
+  color: #7A3099;
+  font-size: 0.85rem;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    body {
+        width: 100%;
+    }
+
+    img {
+        max-width: 90%;
+        height: auto;
+    }
+
+    table {
+        width: 90%;
+        margin: auto;
+    }
+
+    h1, h2, h3, p {
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+}
