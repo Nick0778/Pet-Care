@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel = "stylesheet" href="style-fichaspt.css"> 
+
+  <!---- TÍTULO DA ABA DO NAVEGADOR ---->
+  <title>PetCare - Ficha Pet</title>
+
+   <!---- ÍCONE DA ABA DO NAVEGADOR ---->
+   <link rel="icon" type="image/png" href="imagens/logopet.png">
+</head>
+
+<body> 
+
+  <!---- CABEÇALHO DA PÁGINA ---->
+  
+<header class="barra-navegacao">
+
+    <div class="logo">
+      <a href="agendadodia.html" class="btn-logo">
+        <img src="imagens/logopet.png" alt="Logo PetCare">  
+        <span>PetCare Veterinário</span> 
+      </a>
+    </div>
+
+   <div class="navegacao-voltar">
+    <a href="prontuarios.html" class="btn-voltar">
+      <span> ← Voltar</span> 
+    </a>
+  </div>
+
+    <div class="barrapdireita-topo">
+      <div class="info-usuario">
+        <span class="nome-dr">Dr. Nome</span>
+      </div>
+      <a href="login.html" class="btn-sair">Sair</a>
+    </div>
+  </header>
+
+<!---- CONTAINER PRINCIPAL ---->
+<main class="card-mae">
+
+  <!---- PARTE ESQUERDA ---->
+  <div class="parteesq">
+    
+    <!------ DADOS BÁSICOS (TOPO) ----->
+    <div class="card-topoesq">
+      <div class="dados-basicos">
+        <h3 class="nome">Simba</h3>
+        <p class="tutor">Tutor: Fernanda Magalhães</p>
+      </div>
+
+      <div class="caracteristicas">
+        <div class="item-caracteristicas">
+          <label class="especie">ESPÉCIE:</label>
+          <span class="item-especie">Gato</span>
+
+          <label class="sexo">SEXO:</label>
+          <span class="item-sexo">Macho</span>
+          
+          <label class="raca">RAÇA:</label>
+          <span class="item-raca">Angorá</span>
+
+          <label class="pelagem">PELAGEM:</label>
+          <span class="item-pelagem">Laranja</span>
+
+          <label class="idade">IDADE:</label>
+          <span class="item-idade">5 anos</span>
+
+          <label class="nasc">NASC.:</label>
+          <span class="item-nasc">18/11/2021</span>
+        </div>
+      </div>
+    </div>
+
+    <!------- HISTÓRICO CLÍNICO -------> 
+    <div class="card-meioesq">
+      <div class="historico-clinico">
+        <span class="titulo-historico">Histórico Clínico</span>
+
+        <div class="lista-consultas">
+          <a href="consul-simba(01.03.25).html"><span>01.03.25</span></a>
+          <a href="consul-simba(22.06.23).html"><span>22.04.25</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!------- VACINAS TOMADAS (BAIXO) ------->
+    <div class="card-baixoesq">
+      <div class="vacinas-tomadas">
+        <span class="titulo-historico">Vacinas Tomadas</span>
+
+        <div class="lista-vacinas">
+          <div class="item-vacina">
+            <span class="nome-vacina">- Antirrábica</span>
+          </div>
+
+          <div class="item-vacina">
+            <span class="nome-vacina">- Múltipla V4</span>
+          </div>
+        </div>
+
+        <!---- BOTÃO PARA A PÁGINA DE VACINAÇÃO ---->
+        <div class="box-btn-detalhes">
+          <a href="vacinacao-simba.html" class="btn-ver-detalhes">Ver Detalhes →</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!----- PARTE DIREITA ------>
+  <div class="partedir">
+
+    <!----- CORPO PRONTUÁRIO ------>
+    <div class="card-form">
+      <span class="titulo-historico">Quadro Clínico</span>
+
+      <form>
+        <div class="campo-form">
+          <label for="data-atend">Data do Atendimento</label>
+          <input type="date" id="data-atend" value="aaaa-mm-dd">
+        </div>
+
+        <div class="campo-form">
+          <label for="peso">Peso(kg)</label>
+          <input type="number" id="peso" step="0.01" placeholder="4.53">
+        </div>
+
+        <div class="tipo-consulta">
+          <label for="tipo-consulta">Tipo da Consulta</label>
+          <select id="tipo-consulta" name="tipo-consulta">
+            <option value="normal">Normal</option>
+            <option value="revisao">Revisão</option>
+          </select>
+        </div>
+
+        <div class="campo-form">
+          <label for="sintomas">Motivo da Consulta / Sintomas</label>
+          <textarea id="sintomas" rows="2" placeholder="Ex: Vômitos, apatia, etc..."></textarea>
+        </div>
+
+        <div class="campo-form">
+          <label for="diagnostico">Diagnóstico Médico (Presuntivo/Definitivo)</label>
+          <textarea id="diagnostico" rows="4" placeholder="Descrição do diagnóstico médico..."></textarea>
+        </div>
+
+        <div class="campo-form">
+          <label for="exames-solicitados">Exames Solicitados</label>
+          <textarea id="exames-solicitados" rows="2" placeholder="Ex: Hemograma, Raio-X, Urina, etc..."></textarea>
+        </div>
+
+        <div class="campo-form">
+          <label for="tratamento">Tratamento Prescrito</label>
+          <textarea id="tratamento" rows="4" placeholder="Medicamentos, doses, exames solicitados..."></textarea>
+        </div>
+
+        <!----- SALVAR PRONTUÁRIO ------>
+        <div class="rodape-formulario">
+          <button type="submit" class="btn-salvarpront">Salvar</button>
+        </div>
+      </form>
+
+    </div>
+  </div>
+</main>

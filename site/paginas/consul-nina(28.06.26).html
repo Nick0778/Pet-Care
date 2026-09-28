@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel = "stylesheet" href="style-consultaspet(data).css"> 
+
+  <!---- TÍTULO DA ABA DO NAVEGADOR ---->
+  <title>PetCare - Ficha Pet</title>
+
+   <!---- ÍCONE DA ABA DO NAVEGADOR ---->
+   <link rel="icon" type="image/png" href="imagens/logopet.png">
+</head>
+
+<body> 
+
+  <!---- CABEÇALHO DA PÁGINA ---->
+  
+<header class="barra-navegacao">
+
+    <div class="logo">
+      <a href="agendadodia.html" class="btn-logo">
+        <img src="imagens/logopet.png" alt="Logo PetCare">  
+        <span>PetCare Veterinário</span> 
+      </a>
+    </div>
+
+   <div class="navegacao-voltar">
+    <a href="fichapet-nina.html" class="btn-voltar">
+      <span> ← Voltar</span> 
+    </a>
+  </div>
+
+    <div class="barrapdireita-topo">
+      <div class="info-usuario">
+        <span class="nome-dr">Dr. Nome</span>
+      </div>
+      <a href="login.html" class="btn-sair">Sair</a>
+    </div>
+  </header>
+
+<!---- CONTAINER PRINCIPAL ---->
+  <main class="card-mae">
+
+    <!---- PARTE ESQUERDA ---->
+    <div class="parteesq">
+      
+      <!------ DADOS BASICOS ----->
+      <div class="card-topoesq">
+
+        <div class="dados-basicos">
+          <h3 class="nome">Nina</h3>
+          <p class="tutor">Tutor: Roger da Silva</p>
+        </div>
+
+        <div class="caracteristicas">
+
+          <div class="item-caracteristicas">
+
+            <label class="especie">ESPÉCIE:</label>
+            <span class="item-especie">Cão</span>
+
+            <label class="sexo">SEXO:</label>
+            <span class="item-sexo">Fêmea</span>
+            
+            <label class="raca">RAÇA:</label>
+            <span class="item-raca">SRD</span>
+
+            <label class="pelagem">PELAGEM:</label>
+            <span class="item-pelagem">Caramelo</span>
+
+            <label class="idade">IDADE:</label>
+            <span class="item-idade">7 meses</span>
+  
+            <label class="nasc">NASC.:</label>
+            <span class="item-nasc">14/02/2026</span>
+          </div>
+        </div>
+      </div>
+
+ <!----- PARTE DIREITA ------>
+
+  <div class="partedir">
+	 
+ <!----- CORPO PRONTUÁRIO ------>
+
+     <div class= "card-form">
+            
+       <span class="titulo-historico">Quadro Clínico</span>
+
+     <form>
+
+       <div class="campo-form">
+          <label for="data-atend">Data do Atendimento</label>
+	  <span class="item-data-atend">28/06/26</span>
+        </div>
+
+       <div class="campo-form">
+          <label for="peso">Peso(kg)</label>
+	  <span class="item-peso">12,50kg</span>
+       </div>
+
+       <div class="tipo-consulta">
+          <label for="tipo-consulta">Tipo da Consulta</label>
+          <span class="item-tipo-consulta">Normal</span>
+       </div>
+
+       <div class="campo-form">
+          <label for="sintomas">Motivo da Consulta / Sintomas</label>
+          <span class="item-sintomas">
+            Consulta de rotina para check-up de filhote. Animal ativo, com nível de 
+            energia alto, comendo e bebendo normalmente, sem queixas.</span>
+        </div>
+
+        <div class="campo-form">
+           <label for="diagnostico">Diagnóstico Médico (Presuntivo/Definitivo)</label>
+           <span class="item-diagnostico">
+             Paciente saudável, apresentando crescimento adequado para a idade.</span>
+        </div>
+
+        <div class="campo-form">
+          <label for="exames-solicitados">Exames Solicitados</label>
+          <span class="item-exames-solic">
+            <p>- Hemograma Completo.</p>
+            <p>- Urinálise (urina).</p>
+            <p>- Coprologia (fezes).</p></span>
+        </div>
+
+         <div class="campo-form">
+            <label for="tratamento">Tratamento Prescrito</label>
+              <span class="item-tratamento">
+                <p>- Aminomix Pet (Suplemento vitamínico): 6g (1 medida dosadora) 
+                     misturado na ração da manhã, 1x ao dia, durante 30 dias.</p>
+                <p>- Milbemax Cães (Vermífugo): 1 comprimido inteiro via 
+                     oral junto à refeição, dose única.</p> 
+                <p>- NexGard 10-25 kg (Antipulgas): 1 tablete mastigável via oral, 
+                     dose única (repetir mensalmente).</p>
+                <p>- Manter alimentação exclusiva com ração de filhote.</p>
+                <p>- Aguardar os resultados dos exames de sangue para avaliação geral.</p>
+              </span>
+        </div>
+       </form>
+
+     </div>
+   </div>
+  </main>
+ </body>
+</html>

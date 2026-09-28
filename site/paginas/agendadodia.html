@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel = "stylesheet" href="style-agendadodia.css"> 
+
+  <!---- TÍTULO DA ABA DO NAVEGADOR ---->
+  <title>PetCare - Prontuários</title>
+
+   <!---- ÍCONE DA ABA DO NAVEGADOR ---->
+   <link rel="icon" type="image/png" href="imagens/logopet.png">
+</head>
+
+<body>
+
+<!---- CABEÇALHO DA PÁGINA ---->
+  
+  <header class="barra-navegacao">
+    <div class="logo">
+      <a href="agendadodia.html" class="btn-logo">
+        <img src="imagens/logopet.png">  
+        <span>PetCare Verterinário</span> 
+      </a>
+    </div>
+
+
+    <div class="barrapdireita-topo">
+      <div class="info-usuario">
+        <span class="nome-dr">Dr. Nome</span>
+      </div>
+      <a href="login.html" class="btn-sair">Sair</a>
+    </div>
+  </header>
+
+<!---- PRINCIPAL ---->
+
+  <div class="card-mae">
+
+
+    <!---- BARRA LATERAL ESQUERDA ---->
+
+    <aside class="barra-lateralesq">
+
+      <div class="topo-lateralesq">
+        <h3>Dr. Nome</h3>
+        <p class="cargo">Veterinário(a)</p>
+      </div>
+
+      <hr class="linha-divisor">
+
+      <nav class="menu-lateralesq">
+
+        <a class="botoes-select-menu">
+          <span class="bnt-agendadodia"></span> Agenda do Dia
+	</a>
+
+        <a href="prontuarios.html" class="botoes-menu">
+          <span class="bnt-prontuarios"></span> Prontuários
+	</a>
+
+        <a href="vacinacao.html" class="botoes-menu">
+          <span class="bnt-vacinacao"></span> Vacinação
+        </a>
+
+      </nav>
+    </aside>
+
+<!---- FOCO PRINCIPAL ---->
+
+<main class="parte-direita">
+
+    <!----- CABEÇALHO DA AGENDA ----->
+  
+  <div class="cabecalho-agenda">
+
+        <div class="info-data">
+            <h2>Agenda do Dia</h2>
+            <span class="data-destaque">Terça-feira, 10 de Março de 2026</span>
+        </div>
+  </div>
+
+    <!---- GRADE DE HORÁRIOS DA AGENDA ----->
+    <div class="grade-horarios">
+
+        <!-- BLOCO 07:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">07:00</div>
+            <div class="coluna-evento">
+            </div>
+        </div>
+
+
+        <!-- BLOCO 08:00 (Com agendamento) -->
+        <div class="linha-horario">
+            <div class="coluna-hora">08:00</div>
+            <div class="coluna-evento">
+                <div class="card-agendamento">
+                    <span class="tipo-servico">Consulta / Exame</span>
+                    <span class="nome-cliente">Simba (Tutor: Fernanda Magalhães)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO 09:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">09:00</div>
+            <div class="coluna-evento">
+            </div>
+        </div>
+
+
+        <!-- BLOCO 10:00 (Com agendamento) -->
+        <div class="linha-horario">
+            <div class="coluna-hora">10:00</div>
+            <div class="coluna-evento">
+                <div class="card-agendamento">
+                    <span class="tipo-servico">Vacinação</span>
+                    <span class="nome-cliente">Lucky (Tutor: Ana Gabrielle Pereira)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO 11:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">11:00</div>
+            <div class="coluna-evento">
+            </div>
+        </div>
+
+        <!-- BLOCO 12:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">12:00</div>
+            <div class="coluna-evento">
+                <div class="card-agendamento">
+                    <span class="tipo-servico">Retorno</span>
+                    <span class="nome-cliente">Nina (Tutor: Roger da Silva)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO 13:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">13:00</div>
+            <div class="coluna-evento">
+               <div class="card-agendamento">
+                    <span class="tipo-servico">Consulta</span>
+                    <span class="nome-cliente">Bolinha (Tutor: Luís Costa)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO 14:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">14:00</div>
+            <div class="coluna-evento"></div>
+        </div>
+
+        <!-- BLOCO 15:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">15:00</div>
+            <div class="coluna-evento"></div>
+        </div>
+
+        <!-- BLOCO 16:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">16:00</div>
+            <div class="coluna-evento"></div>
+        </div>
+
+        <!-- BLOCO 17:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">17:00</div>
+            <div class="coluna-evento"></div>
+        </div>
+
+        <!-- BLOCO 18:00 -->
+        <div class="linha-horario">
+            <div class="coluna-hora">18:00</div>
+            <div class="coluna-evento"></div>
+        </div>
+
+    </div>
+
+</main>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel = "stylesheet" href="style-primeiraconsulta.css"> 
+
+  <!---- TÍTULO DA ABA DO NAVEGADOR ---->
+  <title>PetCare - Ficha Pet</title>
+
+   <!---- ÍCONE DA ABA DO NAVEGADOR ---->
+   <link rel="icon" type="image/png" href="imagens/logopet.png">
+</head>
+
+<body> 
+
+  <!---- CABEÇALHO DA PÁGINA ---->
+  
+<header class="barra-navegacao">
+
+    <div class="logo">
+      <a href="agendadodia.html" class="btn-logo">
+        <img src="imagens/logopet.png" alt="Logo PetCare">  
+        <span>PetCare Veterinário</span> 
+      </a>
+    </div>
+
+   <div class="navegacao-voltar">
+    <a href="prontuarios.html" class="btn-voltar">
+      <span> ← Voltar</span> 
+    </a>
+  </div>
+
+    <div class="barrapdireita-topo">
+      <div class="info-usuario">
+        <span class="nome-dr">Dr. Nome</span>
+      </div>
+      <a href="login.html" class="btn-sair">Sair</a>
+    </div>
+  </header>
+
+<!---- CONTAINER PRINCIPAL ---->
+  <main class="card-mae">
+	 
+ <!----- CORPO PRONTUÁRIO ------>
+
+     <div class= "card-form">
+            
+       <span class="titulo-historico">Quadro Clínico</span>
+
+     <form>
+
+        <div class="campo-form">
+          <label for="nomept">Nome do Pet</label>
+          <input type="text" id="nomepet" placeholder="Insira o nome do pet...">
+         </div>
+
+        <div class="campo-form">
+          <label for="nometutor">Nome do Pet</label>
+          <input type="text" id="nometutor" placeholder="Insira o nome do tutor...">
+        </div>
+
+     <div class="campo-form">
+       <div class="sexo">
+          <label for="sexo">Sexo</label>
+          <select id="sexo" name="sexo">
+            <option value="macho">Macho</option>
+            <option value="femea">Fêmea</option>
+          </select>
+       </div>
+     </div>
+     
+       <div class="campo-form">
+          <label for="peso">Peso(kg)</label>
+          <input type="number" id="peso" step="0.01" placeholder="Ex: 4.53">
+       </div>
+ 
+       <div class="campo-form">
+          <label for="pelagem">Pelagem/Cor</label>
+          <input type="text" id="pelagem" placeholder="Ex: Marrom...">
+       </div>
+
+       <div class="campo-form">
+          <label for="data-atend">Data do Atendimento</label>
+          <input type="date" id="data-atend" value="aaaa-mm-dd">
+        </div>
+
+       <div class="campo-form">
+        <div class="tipo-consulta">
+          <label for="tipo-consulta">Tipo da Consulta</label>
+          <select id="tipo-consulta" name="tipo-consulta">
+            <option value="normal">Normal</option>
+            <option value="revisao">Revisão</option>
+          </select>
+        </div>
+       </div>
+
+       <div class="campo-form">
+          <label for="sintomas">Motivo da Consulta / Sintomas</label>
+            <textarea id="sintomas" rows="2" placeholder="Ex: Vômitos, apatia, etc..."></textarea>
+        </div>
+
+        <div class="campo-form">
+           <label for="diagnostico">Diagnóstico Médico (Presuntivo/Definitivo)</label>
+               <textarea id="diagnostico" rows="4" placeholder="Descrição do diagnóstico médico..."></textarea>
+        </div>
+
+        <div class="campo-form">
+          <label for="exames-solicitados">Exames Solicitados</label>
+            <textarea id="exames-solicitados" rows="2" placeholder="Ex: Hemograma, Raio-X, Urina, etc..."></textarea>
+        </div>
+
+         <div class="campo-form">
+            <label for="tratamento">Tratamento Prescrito</label>
+                <textarea id="tratamento" rows="4" placeholder="Medicamentos, doses, exames solicitados..."></textarea>
+              </div>
+
+ <!----- SALVAR PRONTUÁRIO ------>
+
+         <div class="rodape-formulario">
+            <button type="submit" class="btn-salvarpront">Salvar</button>
+         </div>
+
+       </form>
+
+     </div>
+   </div>
+  </main>
+ </body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel = "stylesheet" href="style-consultaspet(data).css"> 
+
+  <!---- TÍTULO DA ABA DO NAVEGADOR ---->
+  <title>PetCare - Ficha Pet</title>
+
+   <!---- ÍCONE DA ABA DO NAVEGADOR ---->
+   <link rel="icon" type="image/png" href="imagens/logopet.png">
+</head>
+
+<body> 
+
+  <!---- CABEÇALHO DA PÁGINA ---->
+  
+<header class="barra-navegacao">
+
+    <div class="logo">
+      <a href="agendadodia.html" class="btn-logo">
+        <img src="imagens/logopet.png" alt="Logo PetCare">  
+        <span>PetCare Veterinário</span> 
+      </a>
+    </div>
+
+   <div class="navegacao-voltar">
+    <a href="fichapet-lucky.html" class="btn-voltar">
+      <span> ← Voltar</span> 
+    </a>
+  </div>
+
+    <div class="barrapdireita-topo">
+      <div class="info-usuario">
+        <span class="nome-dr">Dr. Nome</span>
+      </div>
+      <a href="login.html" class="btn-sair">Sair</a>
+    </div>
+  </header>
+
+<!---- CONTAINER PRINCIPAL ---->
+  <main class="card-mae">
+
+    <!---- PARTE ESQUERDA ---->
+    <div class="parteesq">
+      
+      <!------ DADOS BASICOS ----->
+      <div class="card-topoesq">
+
+        <div class="dados-basicos">
+          <h3 class="nome">Lucky</h3>
+          <p class="tutor">Tutor: Ana Gabrielle Pereira</p>
+        </div>
+
+        <div class="caracteristicas">
+
+          <div class="item-caracteristicas">
+
+            <label class="especie">ESPÉCIE:</label>
+            <span class="item-especie">Cão</span>
+
+            <label class="sexo">SEXO:</label>
+            <span class="item-sexo">Macho</span>
+            
+            <label class="raca">RAÇA:</label>
+            <span class="item-raca">Yorkshire</span>
+
+            <label class="pelagem">PELAGEM:</label>
+            <span class="item-pelagem">Preto/Marrom</span>
+
+            <label class="idade">IDADE:</label>
+            <span class="item-idade">15 anos</span>
+  
+            <label class="nasc">NASC.:</label>
+            <span class="item-nasc">15/12/2010</span>
+          </div>
+        </div>
+      </div>
+
+ <!----- PARTE DIREITA ------>
+
+  <div class="partedir">
+	 
+ <!----- CORPO PRONTUÁRIO ------>
+
+     <div class= "card-form">
+            
+       <span class="titulo-historico">Quadro Clínico</span>
+
+     <form>
+
+       <div class="campo-form">
+          <label for="data-atend">Data do Atendimento</label>
+	  <span class="item-data-atend">02/05/2020</span>
+        </div>
+
+       <div class="campo-form">
+          <label for="peso">Peso(kg)</label>
+	  <span class="item-peso">9,00kg</span>
+       </div>
+
+       <div class="tipo-consulta">
+          <label for="tipo-consulta">Tipo da Consulta</label>
+          <span class="item-tipo-consulta">Revisão</span>
+       </div>
+
+       <div class="campo-form">
+          <label for="sintomas">Motivo da Consulta / Sintomas</label>
+          <span class="item-sintomas">
+            Melhora total, o cão parou de coçar as orelhas e de sacudir a cabeça. 
+            Canal auditivo limpo, sem vermelhidão ou excesso de cera e ouvidos sem mau cheiro.</span>
+        </div>
+
+        <div class="campo-form">
+           <label for="diagnostico">Diagnóstico Médico (Presuntivo/Definitivo)</label>
+           <span class="item-diagnostico">
+             Otite externa (resolvida).</span>
+        </div>
+
+        <div class="campo-form">
+          <label for="exames-solicitados">Exames Solicitados</label>
+          <span class="item-exames-solic">
+            <p>- Nenhum exame de sangue. Feito apenas exame visual com otoscópio no consultório .</p>
+           </span>
+        </div>
+
+         <div class="campo-form">
+            <label for="tratamento">Tratamento Prescrito</label>
+              <span class="item-tratamento">
+                <p>- Suspender o uso do Otomax.</p>
+                <p>- Manter a limpeza normal das orelhas com a loção de manutenção a cada 15 dias.</p>
+                <p>- Alta médica.</p>
+              </span>
+        </div>
+       </form>
+
+     </div>
+   </div>
+  </main>
+ </body>
+</html>
