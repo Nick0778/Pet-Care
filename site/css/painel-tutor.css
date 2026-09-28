@@ -1,0 +1,531 @@
+/* Seletor universal para aplicar as regras para todos os elementos da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fbf8ff;
+    color: #1a163a;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 260px;
+    background: #ffffff;
+    border-right: 1px solid #e1dbf3;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 4px 8px 4px;
+}
+
+.logo-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-icon img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.logo-name {
+    font-size: 20px;
+    font-weight: 800;
+    color: #7b439e;
+}
+
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f7f3fb;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #7b439e;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.user-card .label {
+    font-size: 11px;
+    letter-spacing: 0.02em;
+    color: #6d6b82;
+}
+
+.user-card .name {
+    font-size: 15px;
+    font-weight: bold;
+    color: #1a163a;
+}
+
+nav.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #6d6b82;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 12px 14px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #f7f3fb;
+}
+
+.menu a.active {
+    background-color: #7b439e;
+    color: #ffffff;
+}
+
+.menu .icon {
+    width: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.menu .icon img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.help-box {
+    margin-top: auto;
+    background: #fbf8ff;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.help-box .icon-circle {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #f7f3fb;
+    color: #7b439e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.help-box h4 {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #1a163a;
+}
+
+.help-box p {
+    font-size: 13px;
+    color: #6d6b82;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.help-box .link {
+    font-size: 13px;
+    font-weight: bold;
+    color: #7b439e;
+    text-decoration: none;
+}
+
+.help-box .link:hover {
+    text-decoration: underline;
+}
+
+/* ===== Conteúdo Principal ===== */
+.main {
+    flex: 1;
+    padding: 40px 48px;
+    max-width: 1100px;
+}
+
+header.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 28px;
+}
+
+.greeting-tag {
+    font-size: 13px;
+    font-weight: bold;
+    color: #7b439e;
+    margin-bottom: 8px;
+}
+
+h1.title {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1a163a;
+    margin-bottom: 8px;
+}
+
+header.top p.subtitle {
+    font-size: 14px;
+    color: #6d6b82;
+}
+
+.session-box {
+    text-align: right;
+}
+
+.session-box .who {
+    font-size: 15px;
+    font-weight: bold;
+    color: #1a163a;
+}
+
+.session-box .role {
+    font-size: 13px;
+    color: #6d6b82;
+    margin-bottom: 10px;
+}
+
+.logout {
+    font-size: 13px;
+    font-weight: bold;
+    color: #7b439e;
+    background: none;
+    border: 1px solid #e1dbf3;
+    border-radius: 8px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.logout:hover {
+    border-color: #7b439e;
+    background-color: #f7f3fb;
+}
+
+/* ===== Dois painéis principais (Próximo cuidado / Minha família) ===== */
+.top-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-bottom: 36px;
+}
+
+.care-card {
+    background-color: #7b439e;
+    border-radius: 12px;
+    padding: 28px;
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.care-card .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+    opacity: 0.85;
+    margin-bottom: 18px;
+}
+
+.care-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.care-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden; /* garante que a imagem não vaze do quadrado */
+}
+
+.care-icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.care-content .type {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.care-content .who {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.care-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.care-footer .date {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    opacity: 0.9;
+}
+
+.care-footer .date img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.btn-white {
+    background-color: #ffffff;
+    color: #7b439e;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-white:hover {
+    background-color: #f7f3fb;
+}
+
+.family-card {
+    background-color: #ffffff;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.family-card .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.family-card .eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    color: #6d6b82;
+    letter-spacing: 0.03em;
+    margin-bottom: 6px;
+}
+
+.family-card .count {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1a163a;
+}
+
+.add-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background-color: #f7f3fb;
+    color: #7b439e;
+    border: 1px solid #e1dbf3;
+    font-size: 18px;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+.add-btn:hover {
+    border-color: #7b439e;
+}
+
+.pet-icons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: auto;
+    padding-bottom: 22px;
+}
+
+.pet-chip {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    background-color: #f7f3fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.pet-chip img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.family-card .see-more {
+    font-size: 14px;
+    font-weight: bold;
+    color: #7b439e;
+    text-decoration: none;
+    border-top: 1px solid #e1dbf3;
+    padding-top: 16px;
+}
+
+.family-card .see-more:hover {
+    text-decoration: underline;
+}
+
+/* ===== Atalhos ===== */
+h2.section-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1a163a;
+    margin-bottom: 4px;
+}
+
+.section-sub {
+    font-size: 14px;
+    color: #6d6b82;
+    margin-bottom: 20px;
+}
+
+.shortcut-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.shortcut {
+    background-color: #ffffff;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    cursor: pointer;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.shortcut:hover {
+    border-color: #7b439e;
+    background-color: #f7f3fb;
+}
+
+.shortcut .s-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 8px;
+    background-color: #f7f3fb;
+    color: #7b439e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.shortcut .s-icon img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.shortcut .s-title {
+    font-size: 15px;
+    font-weight: bold;
+    color: #1a163a;
+}
+
+.shortcut .s-sub {
+    font-size: 13px;
+    color: #6d6b82;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    .sidebar nav.menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .help-box {
+        display: none;
+    }
+    .top-grid {
+        grid-template-columns: 1fr;
+    }
+    .shortcut-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .main {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 500px) {
+    .shortcut-grid {
+        grid-template-columns: 1fr;
+    }
+    header.top {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .session-box {
+        text-align: left;
+    }
+}
