@@ -175,7 +175,7 @@ img[src*="atendimento"] {
 .estatisticas {
   width: 100%;
   max-width: 320px;
-  margin: 24px 0 0 8%;
+  margin: 24px 0 10px 8%;
   border-collapse: collapse;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
