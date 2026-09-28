@@ -5,7 +5,7 @@
 ### Feito por:
 - Nicholas Dias
 - Rafael Miranda
-- Ana Beatriz 
+- Ana Beatriz Ramos
 - Maria Eduarda 
 - Vinicius Borges
 
