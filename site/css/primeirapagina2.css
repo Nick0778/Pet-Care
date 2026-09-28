@@ -1,5 +1,8 @@
 
 /* cabecalho */
+* {
+  box-sizing: border-box;
+}
 
 .navbar {
     background-color: #ffffff;
@@ -95,6 +98,7 @@ html {
 }
 
 body {
+  margin: 0;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-color: #fff;
   color: #260339;
@@ -175,7 +179,7 @@ img[src*="atendimento"] {
 .estatisticas {
   width: 100%;
   max-width: 320px;
-  margin: 24px 0 10px 8%;
+  margin: 24px 10px 10px 8%;
   border-collapse: collapse;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }

@@ -1,56 +1,55 @@
 <!DOCTYPE html>
+
 <html>
 
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="../img/logopet.png">
     <title>Petcare</title>
     <link rel="stylesheet" href="../css/primeirapagina2.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 
-
 <body>
+<header>
+    <!--MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO .html SEPARADO PARA ORGANIZAR MELHOR)-->
+    <nav class="navbar">
+
+        <!-- Logótipo à esquerda -->
+        <div class="nav-logo">
+            <img src="../img/logopet.png" alt="Logo PetCare">
+            <span class="logo-text">PetCare</span>
+        </div>
+
+        <!-- Links centrais -->
+        <ul class="nav-links">
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#como-funciona">Como Funciona</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+        </ul>
+
+        <!-- Botões à direita -->
+        <div class="nav-auth">
+            <a href="login.html" class="nav-login">Entrar</a>
+            <a href="cadastrar-tutor.html" class="nav-btn-cadastrar">Cadastrar</a>
+        </div>
+
+    </nav>
+</header>
 
 
-    <header>
-         <!--MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO `.html` SEPARADO PARA ORGANIZAR MELHOR)-->
-        <nav class="navbar">
-            <!-- Logótipo à esquerda -->
-            <div class="nav-logo">
-                <!-- Substitua 'img/logo.png' pelo caminho e nome correto da sua imagem -->
-                <img src="../img/logopet.png" alt="Logo PetCare">
-                <span class="logo-text">PetCare</span>
-            </div>
+<h1>Saúde e bem-estar para seus pets, com carinho!</h1>
 
-            <!-- Links centrais -->
-            <ul class="nav-links">
-                <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#como-funciona">Como Funciona</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-            </ul>
-
-            <!-- Botões à direita -->
-            <div class="nav-auth">
-                <a href="login.html" class="nav-login">Entrar</a>
-                <a href="cadastrar-tutor.html" class="nav-btn-cadastrar">Cadastrar</a>
-            </div>
-        </nav>
-
-    </header>
+<h3>
+    A Clínica PetCare oferece consultas médicas, exames laboratoriais
+    e banho e tosa com agendamento 100% online, cômodo e seguro.
+</h3>
 
 
-   <h1> Saúde e bem-estar para seus pets, com carinho!</h1>
-   
-   <h3> A Clínica PetCare oferece consultas médicas, exames laboratoriais 
-    e banho e tosa com agendamento 100% online, cômodo e seguro.</h3>
+<a href="login.html" class="botaoroxo">Agendar Consulta</a>
+<a href="#servicos" class="botaobranco">Nossos Serviços</a>
 
-
-
-   <a href="login.html" class="botaoroxo">Agendar Consulta</a>
-
-   <a href="#servicos" class="botaobranco">Nossos Serviços</a>
-
-  <img src="../img/atendimento.avif" alt="Atendimento">
+<img src="../img/atendimento.avif" alt="Atendimento">
 
 <br><br>
 
@@ -65,178 +64,223 @@
             <td>Pets atendidos</td>
             <td>Satisfação</td>
             <td>de experiência</td>
-
         </tr>
     </table>
 </div>
 
-  <div id="servicos">
 
-  <p>O QUE OFERECEMOS</p>
-  <h2>Nossos Serviços</h2>
-  <h3> ﾠㅤㅤCuidados completos para a saúde e bem-estar do seu pet em um só lugar.</h3> <br>
+<div id="servicos">
 
-  <div>
-    <table>
-        <tr>
-            <td class="caixa">
-                <h4>Consultas Médicas</h4>
-                <h3>Atendimento clínico completo para cães e gatos,
-                 com diagnóstico preciso e acompanhamento personalizado.
-                </h3>
-            </td>
+    <p>O QUE OFERECEMOS</p>
 
-            <td class="caixa">
-                <h4>Exames Laboratoriais</h4>
-                <h3>Hemograma, bioquímica, urinálise e muito mais.
-                Resultados rápidos para o melhor diagnóstico.
-                </h3> 
-            </td>
-            <td class="caixa">
-                <h4>Banho e Tosa</h4>
-                <h3>Serviço de higiene e estética com produtos especializados,
-                 deixando seu pet limpo, cheiroso e bonito.
-                </h3>
-            </td>
-        </tr>
+    <h2>Nossos Serviços</h2>
 
-    </table>
-  </div>
-  
+    <h3>
+        ﾠㅤㅤCuidados completos para a saúde e bem-estar do seu pet em um só lugar.
+    </h3>
+
+    <br>
+
+    <div>
+        <table>
+            <tr>
+
+                <td class="caixa">
+                    <h4>Consultas Médicas</h4>
+                    <h3>
+                        Atendimento clínico completo para cães e gatos,
+                        com diagnóstico preciso e acompanhamento personalizado.
+                    </h3>
+                </td>
+
+                <td class="caixa">
+                    <h4>Exames Laboratoriais</h4>
+                    <h3>
+                        Hemograma, bioquímica, urinálise e muito mais.
+                        Resultados rápidos para o melhor diagnóstico.
+                    </h3>
+                </td>
+
+                <td class="caixa">
+                    <h4>Banho e Tosa</h4>
+                    <h3>
+                        Serviço de higiene e estética com produtos especializados,
+                        deixando seu pet limpo, cheiroso e bonito.
+                    </h3>
+                </td>
+
+            </tr>
+        </table>
+    </div>
+
 </div>
+
 
 <div id="como-funciona">
-    <p> Simples e rápido</p>  
-    <h2>Como Funciona</h2><br>
-   
+
+    <p>Simples e rápido</p>
+
+    <h2>Como Funciona</h2>
+
+    <br>
 
     <table>
-      <tr>
-        <td class="caixa">
-           <h1>01</h1>
-            <h4>Cadastre-se</h4>
-            Crie sua conta e cadastre os dados do seu pet na plataforma.
-        </td>
-        <td class="caixa">
-            <h1>02</h1>
-            <h4>Agende Online</h4>
-            Escolha o serviço, a data e o horário disponíveis no calendário.
-        </td>
-        <td class="caixa">
-            <h1>03</h1>
-           <h4>Confirmação</h4>
-            Nossa equipe confirma o<br>agendamento e você recebe e-mail de confirmação.
-        </td>
-        <td class="caixa">
-            <h1>04</h1>
-            <h4>Compareça</h4>
-            Apareça na clínica no horário marcado. Seu pet vai adorar!
-        </td>
-      </tr>
-        
+        <tr>
+
+            <td class="caixa">
+                <h1>01</h1>
+                <h4>Cadastre-se</h4>
+                Crie sua conta e cadastre os dados do seu pet na plataforma.
+            </td>
+
+            <td class="caixa">
+                <h1>02</h1>
+                <h4>Agende Online</h4>
+                Escolha o serviço, a data e o horário disponíveis no calendário.
+            </td>
+
+            <td class="caixa">
+                <h1>03</h1>
+                <h4>Confirmação</h4>
+                Nossa equipe confirma o<br>
+                agendamento e você recebe e-mail de confirmação.
+            </td>
+
+            <td class="caixa">
+                <h1>04</h1>
+                <h4>Compareça</h4>
+                Apareça na clínica no horário marcado. Seu pet vai adorar!
+            </td>
+
+        </tr>
     </table>
+
 </div>
+
 
 <br><br>
 
-    <img src="../img/fotocachorro.png" alt="foto cachorro">
+<img src="../img/fotocachorro.png" alt="foto cachorro">
 
 
-    
 <div>
 
-<div id="sobre">
-   <p>SOBRE A PETCARE</p>
-    <table>
-      <tr>
-       
-        <h2> Há 5 anos cuidando de quem você ama </h2>
-      </tr>
-      <tr>
-        <p>  A Clínica Veterinária PetCare é especializada no atendimento de cães e gatos,<br>
-          oferecendo serviços de saúde e estética animal com uma equipe de profissionais
-          apaixonados pelo que fazem.<br><br>
+    <div id="sobre">
 
-            Nosso sistema digital centraliza todas as informações clínicas do seu pet, garante 
-          lembretes automáticos de vacinas e retornos, e permite agendamento online
-            com confirmação em tempo real.</p>
-        </tr>
-    
+        <p>SOBRE A PETCARE</p>
 
+        <table>
 
-      <tr>
-        <td>
-          <ul>
-            <li>Clínica moderna e equipada</li>
-            <li>Agendamento 100% online</li>
-          </ul>
-        </td>
-        <td>
-          <ul>
-            <li>Veterinários especializados</li>
-            <li>Lembretes automáticos</li>
-          </ul>
-        </td>
-      </tr>
-    </table>    
+            <tr>
+                <h2>Há 5 anos cuidando de quem você ama</h2>
+            </tr>
+
+            <tr>
+                <p>
+                    A Clínica Veterinária PetCare é especializada no atendimento de cães e gatos,<br>
+                    oferecendo serviços de saúde e estética animal com uma equipe de profissionais
+                    apaixonados pelo que fazem.<br><br>
+
+                    Nosso sistema digital centraliza todas as informações clínicas do seu pet, garante
+                    lembretes automáticos de vacinas e retornos, e permite agendamento online
+                    com confirmação em tempo real.
+                </p>
+            </tr>
+
+            <tr>
+
+                <td>
+                    <ul>
+                        <li>Clínica moderna e equipada</li>
+                        <li>Agendamento 100% online</li>
+                    </ul>
+                </td>
+
+                <td>
+                    <ul>
+                        <li>Veterinários especializados</li>
+                        <li>Lembretes automáticos</li>
+                    </ul>
+                </td>
+
+            </tr>
+
+        </table>
+
+    </div>
 
 </div>
 
-</div>
-  
+
 <div id="pre-rodape">
-  <h2>Pronto para cuidar do seu pet?</h2>
-  <p>Cadastre-se gratuitamente e agende a primeira consulta ainda hoje.</p>
 
-   <a href="cadastrar-tutor.html" class="botaobranco">Criar conta gratuita</a>
-   <a href="login.html" class="botaoroxo">Ja tenho conta</a>
+    <h2>Pronto para cuidar do seu pet?</h2>
+
+    <p>
+        Cadastre-se gratuitamente e agende a primeira consulta ainda hoje.
+    </p>
+
+    <a href="cadastrar-tutor.html" class="botaobranco">
+        Criar conta gratuita
+    </a>
+
+    <a href="login.html" class="botaoroxo">
+        Ja tenho conta
+    </a>
 
 </div>
+
 
 <footer>
- 
-  <table>
-    <tr>
 
-      <td>
-            <div class="logo">
-            <img src="../img/logobranca.png" alt="Logo PetCare">
-            <span>PetCare</span>
-            </div>
-      </td>     
+    <table>
 
-    
-      <td>
-            <h4>Serviços</h4>
-            <p>Consultas Médicas</p>
-            <p>Exames Laboratoriais</p>
-            <p>Banho e Tosa</p>
-            <p>Vacinação</p>
-      </td>
+        <tr>
 
-    
-      <td>
-            <h4>Horários</h4>
-            <p>Seg - Sex: 8h às 18h</p>
-            <p>Sábado: 8h às 12h</p>
-            <p>Domingo: Fechado</p>
-            <p>ﾠㅤㅤ</p>
-      </td>
+            <td>
+                <div class="logo">
+                    <img src="../img/logobranca.png" alt="Logo PetCare">
+                    <span>PetCare</span>
+                </div>
+            </td>
 
-     
-      <td>
-            <h4>Contato</h4>
-            <p>📍 Rua Dr. Arnaldo, 455 - SP</p>
-            <p>📞 (11) 3456-7890</p>
-            <p>✉️ contato@petcare.com</p>
-             <p>ﾠㅤㅤ</p>
-      </td>
-    </tr>
-  </table>
+            <td>
+                <h4>Serviços</h4>
+                <p>Consultas Médicas</p>
+                <p>Exames Laboratoriais</p>
+                <p>Banho e Tosa</p>
+                <p>Vacinação</p>
+            </td>
 
-  <hr>
-  <p align="center">&copy; 2026 Clínica Veterinária PetCare. Todos os direitos reservados.</p>
+            <td>
+                <h4>Horários</h4>
+                <p>Seg - Sex: 8h às 18h</p>
+                <p>Sábado: 8h às 12h</p>
+                <p>Domingo: Fechado</p>
+                <p>ﾠㅤㅤ</p>
+            </td>
+
+            <td>
+                <h4>Contato</h4>
+                <p>📍 Rua Dr. Arnaldo, 455 - SP</p>
+                <p>📞 (11) 3456-7890</p>
+                <p>✉️ contato@petcare.com</p>
+                <p>ﾠㅤㅤ</p>
+            </td>
+
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <p align="center">
+        &copy; 2026 Clínica Veterinária PetCare. Todos os direitos reservados.
+    </p>
+
 </footer>
+```
 
+</body>
 
 </html>
