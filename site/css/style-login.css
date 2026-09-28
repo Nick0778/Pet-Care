@@ -25,56 +25,95 @@ body {
 
 /* -------- BARRA DE NAVEGAÇÃO (BARRA-NAVEGAÇÃO) -------- */
 
-.barra-navegacao {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 50px;
-  background-color: var(--branco);
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+/* MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO `.css` SEPARADO PARA ORGANIZAR MELHOR)*/
+    
+.navbar {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between; /* Mantém os 3 blocos (logo, links, botões) separados */
+    align-items: center;
+    padding: 15px 40px;
+    width: 100%;
+    /* Fixa o menu no topo (Opcional, pode remover se não quiser que ele desça com a página) */
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
 }
 
-
-.btn-logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 25px;
-  color: var(--roxo-principal);
+/* Estrutura do Logótipo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
-
-.btn-logo img {
-  height: 35px;
+.nav-logo img {
+    height: 35px;
+    object-fit: contain;
 }
 
-
-.botoes-navegação {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+.logo-text {
+    font-size: 22px;
+    font-weight: 800;
+    color: #7b439e;
 }
 
-
-.botoes-navegação .botao-entrar {
-  text-decoration: none;
-  color: var(--roxo-principal);
-  padding: 8px 18px;
-  font-weight: 600;
-  font-size: 14px;
+/* Estrutura dos Links Centrais */
+.nav-links {
+    display: flex;
+    list-style: none; /* Remove as marcas da lista */
+    gap: 35px;
 }
 
+.nav-links a {
+    text-decoration: none;
+    color: #6d6b82; /* Cor cinzenta neutra */
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
 
-.botoes-navegação .botao-cadastrar {
-  text-decoration: none;
-  background-color:var(--roxo-principal);;
-  color: var(--branco);
-  padding: 8px 18px;
-  border-radius: 6px;
-  font-weight: 600;
-  font-size: 14px;
+.nav-links a:hover {
+    color: #7b439e; /* Fica roxo ao passar o rato */
+}
+
+/* Estrutura dos Botões da Direita */
+.nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-login {
+    text-decoration: none;
+    color: #7b439e;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.nav-btn-cadastrar {
+    background-color: #7b439e;
+    color: white;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn-cadastrar:hover {
+    background-color: #643582;
+}
+
+/* Responsividade Básica para o Menu */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Oculta os links centrais em ecrãs muito pequenos (telemóveis) */
+    }
+    .navbar {
+        padding: 15px 20px;
+    }
 }
 
 /* -------- ESTRUTURA CARD-MAE -------- */
