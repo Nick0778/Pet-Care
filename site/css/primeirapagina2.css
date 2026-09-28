@@ -419,27 +419,56 @@ footer p[align="center"] {
 /* RESPONSIVIDADE */
 
 @media (max-width: 768px) {
-    body {
+
+    /* Sobrescreve as tabelas para se comportarem como blocos verticais */
+    table, 
+    table tr {
+        display: flex;
+        flex-direction: column;
         width: 100%;
     }
 
-    img {
-        max-width: 90%;
-        height: auto;
+    /* Faz cada célula ocupar a largura total e empilhar */
+    table td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 16px;
+        padding-right: 0;
     }
 
+    /* Reseta o espaçamento de bordas das tabelas */
     table {
-        width: 90%;
-        margin: auto;
+        border-spacing: 0 16px;
     }
 
-    h1, h2, h3, p {
-        max-width: 90%;
-        margin-left: auto;
-        margin-right: auto;
+    /* Ajusta as imagens do cachorro para não encavalar no texto */
+    img[src*="atendimento"],
+    img[src*="fotocachorro"] {
+        width: 100%;
+        max-width: 100%;
+        float: none;
+        margin: 20px 0;
     }
 
-    .navbar {
-        flex-wrap: wrap;
+    /* Ajusta e centraliza títulos e textos */
+    h1, h3 {
+        max-width: 100%;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    /* Ajusta os botões para ocuparem a largura de mobile */
+    .botaoroxo, 
+    .botaobranco {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+        text-align: center;
+    }
+
+    /* Esconde o menu de links no celular */
+    .nav-links {
+        display: none;
     }
 }
