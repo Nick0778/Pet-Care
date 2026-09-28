@@ -9,4 +9,4 @@
 - Maria Eduarda 
 - Vinicius Borges
 
-[Arquivo CSS placeholder de cores](site/css/cadastrar-pet.css)
+[Arquivo CSS template de cores](site/css/cadastrar-pet.css)
