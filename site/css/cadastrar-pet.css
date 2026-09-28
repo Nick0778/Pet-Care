@@ -18,7 +18,7 @@ body {
     flex-direction: column;
 }
 
-/* MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO `.html` SEPARADO PARA ORGANIZAR MELHOR)*/
+/* MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO `.css` SEPARADO PARA ORGANIZAR MELHOR)*/
     
 .navbar {
     background-color: #ffffff;
