@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo Usuário - PetCare</title>
+    <style>
+        /* ================= BASE & VARIÁVEIS ================= */
+        :root {
+            --bg: #f8f1ff;
+            --white: #ffffff;
+            --purple: #8b35ee;
+            --purple-dark: #6820c9;
+            --text: #20202b;
+            --muted: #8a8795;
+            --border: #e8e0ee;
+            --dark-btn: #1f2837;
+            --dark-btn-hover: #111827;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ================= TOPBAR ================= */
+        .topbar {
+            height: 58px;
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 42px 0 55px;
+        }
+
+        .brand {
+		display: flex;
+		align-items: center;
+		gap: 7px;
+		color: #8c4bc6;
+		font-size: 15px;
+		font-weight: 700;
+		text-decoration: none;
+		}
+
+		.logo {
+			height: 35px;
+			width: auto;
+		}
+
+        .top-user {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .top-user div {
+            text-align: right;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .top-user strong {
+            font-size: 14px;
+        }
+
+        .top-user small {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .logout {
+            border: 1px solid var(--border);
+            background: white;
+            border-radius: 4px;
+            padding: 5px 9px;
+            color: #7e7887;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        /* ================= CONTAINER CENTRALIZADO ================= */
+        .page-container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* ================= CARD FORMULÁRIO ================= */
+        .card-form {
+            background: var(--white);
+            width: 100%;
+            max-width: 440px;
+            padding: 28px 30px;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .card-form h2 {
+            margin-bottom: 20px;
+            font-size: 18px;
+            font-weight: 700;
+            color: #1f2937;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            height: 42px;
+            border: 1px solid #e2d9eb;
+            border-radius: 8px;
+            padding: 0 14px;
+            font-size: 14px;
+            color: var(--text);
+            outline: none;
+            background: var(--white);
+            transition: border-color 0.2s;
+        }
+
+        .form-group input::placeholder {
+            color: #a09cb0;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: var(--purple);
+        }
+
+        /* ================= BOTÕES ================= */
+        .form-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .btn-cancelar,
+        .btn-salvar {
+            flex: 1;
+            height: 42px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-cancelar {
+            background: transparent;
+            border: 1px solid var(--purple);
+            color: var(--purple);
+        }
+		.logo {
+		    height: 35px;
+		    width: auto;
+		}
+
+        .btn-cancelar:hover {
+            background: #f8f1ff;
+        }
+
+        .btn-salvar {
+            background: var(--dark-btn);
+            border: none;
+            color: var(--white);
+        }
+
+        .btn-salvar:hover {
+            background: var(--dark-btn-hover);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+
+    <a href="primeirapagina.html" class="brand">
+        <img src="logo.png" class="logo" alt="Logo">
+        <span>PetCare</span>
+    </a>
+
+    <div class="top-user">
+        <div>
+            <strong>Marina</strong>
+            <small>Administradora</small>
+        </div>
+        <a href="primeirapagina.html" class="logout">Sair</a>
+    </div>
+
+	</header>
+
+    <!-- CONTEÚDO PRINCIPAL (CARD CENTRALIZADO) -->
+    <main class="page-container">
+        <div class="card-form">
+            <h2>Novo Usuário</h2>
+
+            <form action="usuarios.html" method="POST">
+                <div class="form-group">
+                    <label for="nome">Nome completo *</label>
+                    <input type="text" id="nome" name="nome" placeholder="Nome completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail *</label>
+                    <input type="email" id="email" name="email" placeholder="email@petcare.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                </div>
+
+                <div class="form-group">
+                    <label for="perfil">Perfil *</label>
+                    <select id="perfil" name="perfil" required>
+                        <option value="Recepcionista" selected>Recepcionista</option>
+                        <option value="Tutor">Tutor</option>
+                        <option value="Veterinario">Veterinário(a)</option>
+                        <option value="Administrador">Administrador(a)</option>
+                    </select>
+                </div>
+
+                <div class="form-actions">
+                    <a href="admin.html" class="btn-cancelar">Cancelar</a>
+                    <button type="submit" class="btn-salvar">Salvar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>
