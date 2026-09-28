@@ -130,12 +130,21 @@ nav.menu {
 }
 
 .help-box {
-    margin-top: auto;
+    position: fixed;
+    bottom: 20px;
+    left: 10px;
+
+    width: 240px;
+    padding: 2px 8px;
+
     background: #fbf8ff;
     border: 1px solid #e1dbf3;
-    border-radius: 12px;
-    padding: 16px;
+    border-radius: 8px;
+
+    font-size: 12px;
 }
+
+
 
 .help-box .icon-circle {
     width: 26px;
@@ -527,5 +536,743 @@ h2.section-title {
     }
     .session-box {
         text-align: left;
+    }
+}
+
+
+/* =====================================================================
+   PÁGINAS INTERNAS: Meus pets, Novo agendamento, Agendamentos, Clínica
+   ===================================================================== */
+
+:focus-visible {
+    outline: 2px solid #7b439e;
+    outline-offset: 2px;
+}
+
+/* ===== Botões e links com aparência de botão ===== */
+a.logout {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #7b439e;
+    color: #ffffff;
+    border: 1px solid #7b439e;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #683985;
+}
+
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #ffffff;
+    color: #7b439e;
+    border: 1px solid #e1dbf3;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-outline:hover {
+    border-color: #7b439e;
+    background-color: #f7f3fb;
+}
+
+.btn-danger {
+    color: #b3384e;
+}
+
+.btn-danger:hover {
+    border-color: #b3384e;
+    background-color: #fdf2f4;
+}
+
+.top-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 14px;
+}
+
+/* ===== Meus pets ===== */
+.pet-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.pet-card {
+    background-color: #ffffff;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pet-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.pet-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    background-color: #f7f3fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.pet-avatar img {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+}
+
+.pet-id {
+    flex: 1;
+}
+
+.pet-name {
+    font-size: 18px;
+    font-weight: 800;
+    color: #1a163a;
+}
+
+.pet-breed {
+    font-size: 14px;
+    color: #6d6b82;
+}
+
+.icon-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #6d6b82;
+    border: 1px solid #e1dbf3;
+    font-size: 15px;
+    cursor: pointer;
+    transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.icon-btn:hover {
+    border-color: #7b439e;
+    color: #7b439e;
+}
+
+.pet-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.stat {
+    background-color: #f7f3fb;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.stat .s-label {
+    display: block;
+    font-size: 12px;
+    color: #6d6b82;
+    margin-bottom: 4px;
+}
+
+.stat .s-value {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1a163a;
+}
+
+.pet-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-top: 1px solid #e1dbf3;
+    padding-top: 16px;
+    font-size: 13px;
+    color: #6d6b82;
+}
+
+.pet-foot .counts {
+    display: flex;
+    gap: 16px;
+}
+
+.pet-foot a {
+    font-weight: bold;
+    color: #7b439e;
+    text-decoration: none;
+}
+
+.pet-foot a:hover {
+    text-decoration: underline;
+}
+
+.pet-card.add-new {
+    border-style: dashed;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #6d6b82;
+    font-size: 14px;
+    text-decoration: none;
+    min-height: 220px;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.pet-card.add-new:hover {
+    border-color: #7b439e;
+    background-color: #f7f3fb;
+}
+
+.pet-card.add-new strong {
+    display: block;
+    color: #7b439e;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+/* ===== Novo agendamento ===== */
+.form-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.panel {
+    background-color: #ffffff;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+legend {
+    font-size: 15px;
+    font-weight: bold;
+    color: #1a163a;
+    margin-bottom: 12px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field label,
+.field .label-text {
+    font-size: 13px;
+    font-weight: bold;
+    color: #1a163a;
+}
+
+.field input,
+.field select,
+.field textarea {
+    font-size: 14px;
+    color: #1a163a;
+    background-color: #ffffff;
+    border: 1px solid #e1dbf3;
+    border-radius: 8px;
+    padding: 11px 12px;
+    transition: border-color 0.3s ease;
+}
+
+.field input:hover,
+.field select:hover,
+.field textarea:hover {
+    border-color: #b99bd0;
+}
+
+.field textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.field-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+/* Opções selecionáveis (pet, serviço, horário): radio escondido + :checked */
+.option-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.option {
+    position: relative;
+}
+
+.option input {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    cursor: pointer;
+}
+
+.option .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    padding: 16px 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1a163a;
+    background-color: #ffffff;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.option .box img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.option .box small {
+    font-size: 12px;
+    font-weight: normal;
+    color: #6d6b82;
+}
+
+.option:hover .box {
+    border-color: #b99bd0;
+    background-color: #fbf8ff;
+}
+
+.option input:checked + .box {
+    border-color: #7b439e;
+    background-color: #f7f3fb;
+    box-shadow: 0 0 0 1px #7b439e;
+}
+
+.option input:focus-visible + .box {
+    outline: 2px solid #7b439e;
+    outline-offset: 2px;
+}
+
+.option.chip .box {
+    flex-direction: row;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+    gap: 10px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    border-top: 1px solid #e1dbf3;
+    padding-top: 20px;
+}
+
+.form-actions .btn-primary,
+.form-actions .btn-outline {
+    padding: 11px 22px;
+    font-size: 14px;
+}
+
+.summary-card {
+    background-color: #7b439e;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.summary-card h3 {
+    font-size: 16px;
+}
+
+.summary-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.summary-card p {
+    font-size: 13px;
+    line-height: 1.4;
+    opacity: 0.9;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    padding-top: 14px;
+}
+
+/* ===== Agendamentos (abas só com CSS: radio escondido + :checked) ===== */
+.tab-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.tabs {
+    display: flex;
+    gap: 6px;
+    background-color: #f7f3fb;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    padding: 5px;
+    width: fit-content;
+    margin-bottom: 22px;
+}
+
+.tabs label {
+    border-radius: 8px;
+    padding: 9px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #6d6b82;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.tabs label:hover {
+    background-color: #ffffff;
+}
+
+#aba-proximos:checked ~ .tabs label[for="aba-proximos"],
+#aba-anteriores:checked ~ .tabs label[for="aba-anteriores"] {
+    background-color: #7b439e;
+    color: #ffffff;
+}
+
+#aba-proximos:focus-visible ~ .tabs label[for="aba-proximos"],
+#aba-anteriores:focus-visible ~ .tabs label[for="aba-anteriores"] {
+    outline: 2px solid #7b439e;
+    outline-offset: 2px;
+}
+
+.appt-list {
+    display: none;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#aba-proximos:checked ~ #proximos,
+#aba-anteriores:checked ~ #anteriores {
+    display: flex;
+}
+
+.appt {
+    background-color: #ffffff;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    padding: 18px 22px;
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    gap: 18px;
+}
+
+.appt-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    background-color: #f7f3fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.appt-icon img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.appt .a-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1a163a;
+}
+
+.appt .a-sub {
+    font-size: 13px;
+    color: #6d6b82;
+    margin-top: 2px;
+}
+
+.appt .a-date {
+    text-align: right;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1a163a;
+}
+
+.appt .a-date small {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    color: #6d6b82;
+}
+
+.appt-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 999px;
+    padding: 4px 10px;
+    margin-top: 6px;
+}
+
+.badge.confirmed { background-color: #e7f6ee; color: #1f7a4a; }
+.badge.pending   { background-color: #fff4dd; color: #8a5d00; }
+.badge.done      { background-color: #f7f3fb; color: #6d6b82; }
+.badge.canceled  { background-color: #fdf2f4; color: #b3384e; }
+
+/* ===== Falar com a clínica ===== */
+.chat-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.chat-box {
+    background-color: #ffffff;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 560px;
+}
+
+.chat-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e1dbf3;
+}
+
+.chat-head img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.chat-head .c-name {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.chat-head .c-status {
+    font-size: 12px;
+    color: #1f7a4a;
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #fbf8ff;
+}
+
+.msg {
+    max-width: 75%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.msg small {
+    display: block;
+    font-size: 11px;
+    margin-top: 4px;
+    opacity: 0.7;
+}
+
+.msg.in {
+    align-self: flex-start;
+    background-color: #ffffff;
+    border: 1px solid #e1dbf3;
+    border-bottom-left-radius: 4px;
+}
+
+.msg.out {
+    align-self: flex-end;
+    background-color: #7b439e;
+    color: #ffffff;
+    border-bottom-right-radius: 4px;
+}
+
+.chat-form {
+    display: flex;
+    gap: 10px;
+    padding: 14px 16px;
+    border-top: 1px solid #e1dbf3;
+}
+
+.chat-form input {
+    flex: 1;
+    font-size: 14px;
+    border: 1px solid #e1dbf3;
+    border-radius: 8px;
+    padding: 11px 12px;
+    color: #1a163a;
+}
+
+.info-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.info-card {
+    background-color: #ffffff;
+    border: 1px solid #e1dbf3;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.info-card h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.info-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+    color: #6d6b82;
+}
+
+.info-card li strong {
+    color: #1a163a;
+}
+
+.quick-replies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.quick-replies button {
+    font-size: 13px;
+    background-color: #f7f3fb;
+    color: #7b439e;
+    border: 1px solid #e1dbf3;
+    border-radius: 999px;
+    padding: 7px 12px;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+.quick-replies button:hover {
+    border-color: #7b439e;
+}
+
+/* ===== RESPONSIVO das páginas internas ===== */
+@media (max-width: 900px) {
+    .pet-grid,
+    .form-layout,
+    .chat-layout {
+        grid-template-columns: 1fr;
+    }
+    .appt {
+        grid-template-columns: auto 1fr;
+    }
+    .appt .a-date {
+        text-align: left;
+    }
+    .appt-actions {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 500px) {
+    .top-actions {
+        align-items: flex-start;
+    }
+    .field-row,
+    .pet-stats {
+        grid-template-columns: 1fr;
+    }
+    .tabs {
+        width: 100%;
+    }
+    .tabs label {
+        flex: 1;
+        text-align: center;
+        padding: 9px 8px;
+    }
+    .msg {
+        max-width: 90%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
     }
 }
