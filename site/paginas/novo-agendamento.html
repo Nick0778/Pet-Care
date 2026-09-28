@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo agendamento | PetCare</title>
+    <link rel="icon" href="../img/logo.png">
+    <link rel="stylesheet" href="../css/painel-tutor.css">
+</head>
+<body>
+<div class="layout">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon"><img src="../img/logo.png" alt="Logo PetCare"></div>
+            <span class="logo-name">PetCare</span>
+        </div>
+
+        <div class="user-card">
+            <div class="avatar">S</div>
+            <div>
+                <div class="label">Área do tutor</div>
+                <div class="name">Seu nome</div>
+            </div>
+        </div>
+
+        <nav class="menu">
+                <a href="painel-tutor.html">
+                    <span class="icon"><img src="../img/casa-cachorro.png" alt=""></span>
+                    Visão geral
+                </a>
+                <a href="meus-pets.html">
+                    <span class="icon"><img src="../img/pet-menu.png" alt=""></span>
+                    Meus pets
+                </a>
+                <a href="novo-agendamento.html" class="active">
+                    <span class="icon"><img src="../img/calendario.png" alt=""></span>
+                    Novo agendamento
+                </a>
+                <a href="agendamentos.html">
+                    <span class="icon"><img src="../img/prancheta.webp" alt=""></span>
+                    Agendamentos
+                </a>
+                <a href="falar-com-clinica.html">
+                    <span class="icon"><img src="../img/balao.png" alt=""></span>
+                    Falar com a clínica
+                </a>
+        </nav>
+
+        <div class="help-box">
+            <div class="icon-circle">?</div>
+            <h4>Precisa de ajuda?</h4>
+            <p>Nossa equipe está pronta para cuidar de você e do seu pet.</p>
+            <a class="link" href="falar-com-clinica.html">Falar com a clínica</a>
+        </div>
+    </aside>
+
+    <!-- ===== CONTEÚDO ===== -->
+    <main class="main">
+        <header class="top">
+            <div>
+                <p class="greeting-tag">Cuidado com quem você ama</p>
+                <h1 class="title">Novo agendamento</h1>
+                <p class="subtitle">Escolha o pet, o serviço e o melhor horário.</p>
+            </div>
+            <div class="top-actions">
+                <div class="session-box">
+                    <div class="who">Seu nome</div>
+                    <div class="role">Tutor</div>
+                    <a class="logout" href="../index.html">Sair</a>
+                </div>
+
+            </div>
+        </header>
+
+        <div class="form-layout">
+            <div class="panel">
+                <fieldset>
+                    <legend>1. Qual pet será atendido?</legend>
+                    <div class="option-grid">
+                        <label class="option">
+                            <input type="radio" name="pet" value="Bolinha" checked>
+                            <span class="box"><img src="../img/cachorro.png" alt="">Bolinha<small>Labrador Retriever</small></span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="pet" value="Mimi">
+                            <span class="box"><img src="../img/gato.png" alt="">Mimi<small>Persa</small></span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Qual serviço você precisa?</legend>
+                    <div class="option-grid">
+                        <label class="option">
+                            <input type="radio" name="servico" value="Consulta" checked>
+                            <span class="box"><img src="../img/estetoscopio.png" alt="">Consulta<small>Avaliação geral</small></span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="servico" value="Exame">
+                            <span class="box"><img src="../img/exame.png" alt="">Exame<small>Laboratório e imagem</small></span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="servico" value="Tosa">
+                            <span class="box"><img src="../img/tosa.png" alt="">Banho e tosa<small>Higiene e estética</small></span>
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="servico" value="Vacina">
+                            <span class="box"><img src="../img/casa-cachorro.png" alt="">Vacinação<small>Reforço e novas doses</small></span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Quando você prefere?</legend>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="data">Data</label>
+                            <input type="date" id="data" name="data">
+                        </div>
+                        <div class="field">
+                            <label for="unidade">Unidade</label>
+                            <select id="unidade" name="unidade">
+                                <option>PetCare Madureira</option>
+                                <option>PetCare Centro</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <span class="label-text">Horário disponível</span>
+                        <div class="time-grid">
+                        <label class="option chip"><input type="radio" name="horario" value="08:00"><span class="box">08:00</span></label>
+                        <label class="option chip"><input type="radio" name="horario" value="09:00"><span class="box">09:00</span></label>
+                        <label class="option chip"><input type="radio" name="horario" value="10:00"><span class="box">10:00</span></label>
+                        <label class="option chip"><input type="radio" name="horario" value="11:00"><span class="box">11:00</span></label>
+                        <label class="option chip"><input type="radio" name="horario" value="13:30"><span class="box">13:30</span></label>
+                        <label class="option chip"><input type="radio" name="horario" value="14:30"><span class="box">14:30</span></label>
+                        <label class="option chip"><input type="radio" name="horario" value="15:30"><span class="box">15:30</span></label>
+                        <label class="option chip"><input type="radio" name="horario" value="16:30"><span class="box">16:30</span></label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <label for="obs">Observações (opcional)</label>
+                    <textarea id="obs" name="obs" placeholder="Conte o que está acontecendo ou o que a equipe precisa saber."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <a class="btn-outline" href="agendamentos.html">Cancelar</a>
+                    <a class="btn-primary" href="agendamentos.html">Confirmar agendamento</a>
+                </div>
+            </div>
+
+            <aside class="summary-card">
+                <h3>Como funciona</h3>
+                <ul>
+                    <li>Escolha o pet e o serviço.</li>
+                    <li>Selecione a data e o horário que ficam melhores para você.</li>
+                    <li>A equipe confirma o agendamento por mensagem.</li>
+                </ul>
+                <p>É possível remarcar ou cancelar a qualquer momento em Agendamentos.</p>
+            </aside>
+        </div>
+    </main>
+</div>
+</body>
+</html>
