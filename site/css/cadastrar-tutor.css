@@ -18,7 +18,7 @@ body {
     flex-direction: column;
 }
 
-/* MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO `.html` SEPARADO PARA ORGANIZAR MELHOR)*/
+/* MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO `.css` SEPARADO PARA ORGANIZAR MELHOR)*/
     
 .navbar {
     background-color: #ffffff;
@@ -51,63 +51,63 @@ body {
     color: #7b439e;
 }
 
-    /* Estrutura dos Links Centrais */
+/* Estrutura dos Links Centrais */
+.nav-links {
+    display: flex;
+    list-style: none; /* Remove as marcas da lista */
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6d6b82; /* Cor cinzenta neutra */
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #7b439e; /* Fica roxo ao passar o rato */
+}
+
+/* Estrutura dos Botões da Direita */
+.nav-auth {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-login {
+    text-decoration: none;
+    color: #7b439e;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.nav-btn-cadastrar {
+    background-color: #7b439e;
+    color: white;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn-cadastrar:hover {
+    background-color: #643582;
+}
+
+/* Responsividade Básica para o Menu */
+@media (max-width: 768px) {
     .nav-links {
-        display: flex;
-        list-style: none; /* Remove as marcas da lista */
-        gap: 35px;
+        display: none; /* Oculta os links centrais em ecrãs muito pequenos (telemóveis) */
     }
-
-    .nav-links a {
-        text-decoration: none;
-        color: #6d6b82; /* Cor cinzenta neutra */
-        font-size: 14px;
-        font-weight: 600;
-        transition: color 0.3s ease;
+    .navbar {
+        padding: 15px 20px;
     }
-
-    .nav-links a:hover {
-        color: #7b439e; /* Fica roxo ao passar o rato */
-    }
-
-    /* Estrutura dos Botões da Direita */
-    .nav-auth {
-        display: flex;
-        align-items: center;
-        gap: 25px;
-    }
-
-    .nav-login {
-        text-decoration: none;
-        color: #7b439e;
-        font-weight: bold;
-        font-size: 14px;
-    }
-
-    .nav-btn-cadastrar {
-        background-color: #7b439e;
-        color: white;
-        text-decoration: none;
-        padding: 10px 24px;
-        border-radius: 8px;
-        font-weight: bold;
-        font-size: 14px;
-        transition: background-color 0.3s ease;
-    }
-
-    .nav-btn-cadastrar:hover {
-        background-color: #643582;
-    }
-
-    /* Responsividade Básica para o Menu */
-    @media (max-width: 768px) {
-        .nav-links {
-            display: none; /* Oculta os links centrais em ecrãs muito pequenos (telemóveis) */
-        }
-        .navbar {
-            padding: 15px 20px;
-        }
-    }
+}
 
 /* Define um indicador de passo no topo da página*/
 .step-indicator {
@@ -250,4 +250,10 @@ input:focus {
     text-decoration: underline;
 }
 
-/* COLOCAR RESPONSIVIDADE DEPOIS!*/
+/* Adiciona responsividade*/
+@media (max-width: 500px) {
+    .form-row, .species-options, .btn-group {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
