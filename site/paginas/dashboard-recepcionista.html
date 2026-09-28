@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PetCare Solicitações</title>
+    <link rel="stylesheet" href="../css/dashboard-recepcionista.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="topbar-logo">
+            <img src="../img/logo.png" alt="PetCare Logo" class="topbar-logo-img">
+        </div>
+        
+        <div class="topbar-user">
+            <div class="user-info-top">
+                <span class="user-name">Juliana</span>
+                <span class="user-role">Recepcionista</span>
+            </div>
+            <a href="#" class="btn-sair">Sair</a>
+        </div>
+    </header>
+
+    <div class="app-container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-profile">
+                <p class="greeting">Olá,</p>
+                <p class="sidebar-name">Juliana!</p>
+                <p class="sidebar-role">Recepcionista</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <!-- Item Ativo: Pendentes -->
+                <a href="dashboard-recepcionista.html" class="nav-item active">
+                    <img src="../img/relogio-pata.png" alt="Ícone Pendentes" class="nav-icon-img">
+                    <span class="nav-text">Pendentes</span>
+                    <span class="badge">3</span>
+                </a>
+                <a href="agenda-recepcionista.html" class="nav-item">
+                    <img src="../img/calendario.png" alt="Ícone Agenda" class="nav-icon-img">
+                    <span class="nav-text">Agenda</span>
+                </a>
+                <a href="novo-agendamento-recepcionista.html" class="nav-item">
+                    <img src="../img/prancheta.webp" alt="Ícone Agendamento" class="nav-icon-img">
+                    <span class="nav-text">Novo Agendamento</span>
+                </a>
+                <a href="gerenciar-pets-recepcionista.html" class="nav-item">
+                    <img src="../img/pet-menu.png" alt="Ícone Gerenciar Pets" class="nav-icon-img">
+                    <span class="nav-text">Gerenciar Pets</span>
+                </a>
+                <a href="chat-recepcionista.html" class="nav-item">
+                    <img src="../img/balao.png" alt="Ícone Chat" class="nav-icon-img">
+                    <span class="nav-text">Chat</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>Solicitações Pendentes</h1>
+                <span class="badge-status">3 pendente(s)</span>
+            </div>
+
+            <div class="requests-list">
+                <div class="request-card">
+                    <div class="card-icon">
+                        <img src="../img/tosa.png" alt="Ícone Banho e Tosa">
+                    </div>
+                    <div class="card-details">
+                        <h2>Banho e Tosa</h2>
+                        <p><strong>Pet:</strong> Mimi <span class="sub-info">(Gato - Persa)</span></p>
+                        <p><strong>Tutor:</strong> Ana Paula Ferreira · <span class="sub-info">(11) 98765-4321</span></p>
+                        <p><strong>Data:</strong> 22/09/2026 às 14:00</p>
+                        <p class="note">"Pacote completo com hidratação"</p>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn-approve">Aprovar</button>
+                        <button class="btn-cancel">Cancelar</button>
+                    </div>
+                </div>
+
+                <div class="request-card">
+                    <div class="card-icon">
+                        <img src="../img/exame.png" alt="Ícone Exame Laboratorial">
+                    </div>
+                    <div class="card-details">
+                        <h2>Exame Laboratorial</h2>
+                        <p><strong>Pet:</strong> Rex <span class="sub-info">(Cão - Pastor Alemão)</span></p>
+                        <p><strong>Tutor:</strong> Carlos Mendes · <span class="sub-info">(11) 91234-5678</span></p>
+                        <p><strong>Data:</strong> 23/09/2026 às 10:30</p>
+                        <p class="note">"Hemograma completo"</p>
+                        <!-- Emoji removido daqui -->
+                        <a href="#" class="attachment-link">Ver anexo: encaminhamento_rex.pdf</a>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn-approve">Aprovar</button>
+                        <button class="btn-cancel">Cancelar</button>
+                    </div>
+                </div>
+
+                <div class="request-card">
+                    <div class="card-icon">
+                        <img src="../img/tosa.png" alt="Ícone Banho e Tosa">
+                    </div>
+                    <div class="card-details">
+                        <h2>Banho e Tosa</h2>
+                        <p><strong>Pet:</strong> Luna <span class="sub-info">(Gato - Siamês)</span></p>
+                        <p><strong>Tutor:</strong> Fernanda Oliveira · <span class="sub-info">(11) 97654-3210</span></p>
+                        <p><strong>Data:</strong> 19/09/2026 às 08:00</p>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn-approve">Aprovar</button>
+                        <button class="btn-cancel">Cancelar</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <button class="help-btn">?</button>
+</body>
+</html>

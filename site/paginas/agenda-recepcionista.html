@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PetCare Agenda</title>
+    <link rel="stylesheet" href="../css/dashboard-recepcionista.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="topbar-logo">
+            <img src="../img/logo.png" alt="PetCare Logo" class="topbar-logo-img">
+        </div>
+        
+        <div class="topbar-user">
+            <div class="user-info-top">
+                <span class="user-name">Juliana</span>
+                <span class="user-role">Recepcionista</span>
+            </div>
+            <a href="#" class="btn-sair">Sair</a>
+        </div>
+    </header>
+
+    <div class="app-container">
+        
+        <aside class="sidebar">
+            <div class="sidebar-profile">
+                <p class="greeting">Olá,</p>
+                <p class="sidebar-name">Juliana!</p>
+                <p class="sidebar-role">Recepcionista</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard-recepcionista.html" class="nav-item">
+                    <img src="../img/relogio-pata.png" alt="Ícone Pendentes" class="nav-icon-img">
+                    <span class="nav-text">Pendentes</span>
+                    <span class="badge">3</span>
+                </a>
+                <!-- Item Ativo: Agenda -->
+                <a href="agenda-recepcionista.html" class="nav-item active">
+                    <img src="../img/calendario.png" alt="Ícone Agenda" class="nav-icon-img">
+                    <span class="nav-text">Agenda</span>
+                </a>
+                <a href="novo-agendamento-recepcionista.html" class="nav-item">
+                    <img src="../img/prancheta.webp" alt="Ícone Agendamento" class="nav-icon-img">
+                    <span class="nav-text">Novo Agendamento</span>
+                </a>
+                <a href="gerenciar-pets-recepcionista.html" class="nav-item">
+                    <img src="../img/pet-menu.png" alt="Ícone Gerenciar Pets" class="nav-icon-img">
+                    <span class="nav-text">Gerenciar Pets</span>
+                </a>
+                <a href="chat-recepcionista.html" class="nav-item">
+                    <img src="../img/balao.png" alt="Ícone Chat" class="nav-icon-img">
+                    <span class="nav-text">Chat</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            
+            <div class="agenda-header">
+                <h1>Agenda Semanal</h1>
+                <p class="subtitle">Semana de 14/09/2026 a 20/09/2026</p>
+            </div>
+
+            <div class="calendar-strip">
+                <div class="day-card">
+                    <span class="day-name">Dom</span>
+                    <span class="day-number">14</span>
+                </div>
+                <div class="day-card active">
+                    <span class="day-name">Seg</span>
+                    <span class="day-number">15</span>
+                </div>
+                <div class="day-card">
+                    <span class="day-name">Ter</span>
+                    <span class="day-number">16</span>
+                </div>
+                <div class="day-card">
+                    <span class="day-name">Qua</span>
+                    <span class="day-number">17</span>
+                </div>
+                <div class="day-card">
+                    <span class="day-name">Qui</span>
+                    <span class="day-number">18</span>
+                </div>
+                <div class="day-card">
+                    <span class="day-name">Sex</span>
+                    <span class="day-number">19</span>
+                </div>
+                <div class="day-card">
+                    <span class="day-name">Sáb</span>
+                    <span class="day-number">20</span>
+                    <div class="day-event">
+                        <span>09:00</span>
+                        <span>Bolinha <img src="../img/estetoscopio.png" alt="Consulta" class="tiny-icon"></span>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="list-title">Todos os confirmados</h2>
+
+            <div class="appointment-list">
+
+                <div class="appointment-card">
+                    <img src="../img/estetoscopio.png" alt="Consulta" class="appt-icon">
+                    <div class="appt-details">
+                        <p class="appt-title"><strong>Bolinha</strong> — Consulta Médica</p>
+                        <p class="appt-subtitle">Ana Paula Ferreira · 15/09/2026 às 11:00</p>
+                    </div>
+                    <button class="btn-cancel-outline">Cancelar</button>
+                </div>
+
+                <div class="appointment-card">
+                    <img src="../img/estetoscopio.png" alt="Consulta" class="appt-icon">
+                    <div class="appt-details">
+                        <p class="appt-title"><strong>Bolinha</strong> — Consulta Médica</p>
+                        <p class="appt-subtitle">Ana Paula Ferreira · 20/09/2026 às 09:00</p>
+                    </div>
+                    <button class="btn-cancel-outline">Cancelar</button>
+                </div>
+
+                <div class="appointment-card">
+                    <img src="../img/estetoscopio.png" alt="Consulta" class="appt-icon">
+                    <div class="appt-details">
+                        <p class="appt-title"><strong>Bolinha</strong> — Consulta Médica</p>
+                        <p class="appt-subtitle">Ana Paula Ferreira · 24/09/2026 às 09:00</p>
+                    </div>
+                    <button class="btn-cancel-outline">Cancelar</button>
+                </div>
+
+                <div class="appointment-card">
+                    <img src="../img/exame.png" alt="Exame" class="appt-icon">
+                    <div class="appt-details">
+                        <p class="appt-title"><strong>Rex</strong> — Exame Laboratorial</p>
+                        <p class="appt-subtitle">Carlos Mendes · 24/09/2026 às 10:30</p>
+                    </div>
+                    <button class="btn-cancel-outline">Cancelar</button>
+                </div>
+
+                <div class="appointment-card">
+                    <img src="../img/estetoscopio.png" alt="Consulta" class="appt-icon">
+                    <div class="appt-details">
+                        <p class="appt-title"><strong>Luna</strong> — Consulta Médica</p>
+                        <p class="appt-subtitle">Fernanda Oliveira · 24/09/2026 às 14:00</p>
+                    </div>
+                    <button class="btn-cancel-outline">Cancelar</button>
+                </div>
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>

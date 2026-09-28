@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - PetCare</title>
+    <link rel="stylesheet" href="../css/dashboard-recepcionista.css">
+</head>
+<body>
+    
+    <!-- Barra Superior da Recepcionista -->
+    <header class="topbar">
+        <div class="topbar-logo">
+            <img src="../img/logo.png" alt="PetCare Logo" class="topbar-logo-img">
+        </div>
+        
+        <div class="topbar-user">
+            <div class="user-info-top">
+                <span class="user-name">Juliana</span>
+                <span class="user-role">Recepcionista</span>
+            </div>
+            <a href="#" class="btn-sair">Sair</a>
+        </div>
+    </header>
+
+    <div class="app-container">
+        
+        <!-- Barra Lateral da Recepcionista -->
+        <aside class="sidebar">
+            <div class="sidebar-profile">
+                <p class="greeting">Olá,</p>
+                <p class="sidebar-name">Juliana!</p>
+                <p class="sidebar-role">Recepcionista</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="dashboard-recepcionista.html" class="nav-item">
+                    <img src="../img/relogio-pata.png" alt="Ícone Pendentes" class="nav-icon-img">
+                    <span class="nav-text">Pendentes</span>
+                    <span class="badge">3</span>
+                </a>
+                <a href="agenda-recepcionista.html" class="nav-item">
+                    <img src="../img/calendario.png" alt="Ícone Agenda" class="nav-icon-img">
+                    <span class="nav-text">Agenda</span>
+                </a>
+                <a href="novo-agendamento-recepcionista.html" class="nav-item">
+                    <img src="../img/prancheta.webp" alt="Ícone Agendamento" class="nav-icon-img">
+                    <span class="nav-text">Novo Agendamento</span>
+                </a>
+                <a href="gerenciar-pets-recepcionista.html" class="nav-item">
+                    <img src="../img/pet-menu.png" alt="Ícone Gerenciar Pets" class="nav-icon-img">
+                    <span class="nav-text">Gerenciar Pets</span>
+                </a>
+                <!-- Item Ativo: Chat -->
+                <a href="chat-recepcionista.html" class="nav-item active">
+                    <img src="../img/balao.png" alt="Ícone Chat" class="nav-icon-img">
+                    <span class="nav-text">Chat</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-header">
+                <h1>Falar com Tutor</h1>
+            </div>
+
+            <div class="chat-layout">
+                <section class="chat-box">
+                    <div class="chat-head">
+                        <div class="chat-tutor-icon">AP</div>
+                        <div>
+                            <div class="c-name">Ana Paula Ferreira</div>
+                            <div class="c-status">Online agora</div>
+                        </div>
+                    </div>
+
+                    <div class="messages">
+                        <div class="msg out">Olá! Como podemos ajudar você e seus pets hoje?<small>09:12</small></div>
+                        <div class="msg in">Oi! Queria saber se a Mimi pode tomar banho antes da vacina.<small>09:14</small></div>
+                        <div class="msg out">Pode sim. Só recomendamos esperar 48 horas depois da vacina para o próximo banho.<small>09:16</small></div>
+                    </div>
+
+                    <div class="chat-form">
+                        <input type="text" placeholder="Escreva sua mensagem" aria-label="Mensagem">
+                        <button class="btn-primary" type="button">Enviar</button>
+                    </div>
+                </section>
+
+                <div class="info-stack">
+                    <section class="info-card">
+                        <h3>Respostas rápidas</h3>
+                        <div class="quick-replies">
+                            <button type="button">Confirmar horário</button>
+                            <button type="button">Avisar que finalizou</button>
+                            <button type="button">Enviar valores</button>
+                            <button type="button">Solicitar carteira</button>
+                        </div>
+                    </section>
+                    <section class="info-card">
+                        <h3>Informações do Tutor</h3>
+                        <ul>
+                            <li><strong>Tutor:</strong> Ana Paula Ferreira</li>
+                            <li><strong>Telefone:</strong> (11) 98765-4321</li>
+                            <li><strong>Pet:</strong> Mimi (Gato - Persa)</li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
