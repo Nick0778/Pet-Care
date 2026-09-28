@@ -1,0 +1,455 @@
+/* ------- DEFININDO AS CORES -------- */
+
+:root {
+  --roxo-principal: #7A3099;
+  --branco: #ffffff; 
+  --roxo-escuro: #260339;
+  --fundo-lilas: #f9f5ff;
+  --cinza: #484d50; 
+  --cinza-borda: #e5e7eb;
+}
+
+/* ------- RESET E CONFIGURAÇÕES GERAIS ------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+  min-height: 100vh;
+  width: 100%;
+}
+
+body {
+  background-color: var(--branco);
+  color: #333333;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* -------- BARRA DE NAVEGAÇÃO -------- */
+
+.barra-navegacao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: var(--branco);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  border-bottom: 1px solid var(--cinza-borda);
+  position: relative; 
+  z-index: 10;
+}
+
+.btn-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  color: var(--roxo-principal);
+}
+
+.btn-logo img {
+  height: 35px;
+}
+
+.barrapdireita-topo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.info-usuario .nome-dr {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--roxo-escuro);
+}
+
+.btn-sair {
+  text-decoration: none;
+  color: #e11d48;
+  border-bottom: 1px solid var(--cinza-borda);
+  padding: 6px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: opacity 0.2s;
+}
+
+.btn-sair:hover {
+  color: var(--branco);
+  background-color: #e11d48;
+  opacity: 0.9;
+  border-color: #e11d48;
+}
+
+/* -------- BOTÃO VOLTAR -------- */
+
+.navegacao-voltar {
+  position: absolute;
+  top: 80px;          
+  left: 25px;    
+  z-index: 10;
+}
+
+.navegacao-voltar .btn-voltar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--roxo-principal);
+  background-color: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  padding: 8px 18px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.navegacao-voltar .btn-voltar:hover {
+  color: var(--branco);
+  background-color: var(--roxo-principal);
+  opacity: 0.9;
+  border-color: var(--roxo-principal);
+  transform: translateX(-3px);
+}
+
+/* -------- CONTAINER PRINCIPAL -------- */
+
+.card-mae {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  align-items: stretch;
+}
+
+.parte-esquerda {
+  display: flex;
+}
+
+.parte-direita {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.principal-foco {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* -------- MENU LATERAL ESQUERDO -------- */
+
+.barra-lateralesq {
+  width: 260px;
+  background-color: var(--fundo-lilas);
+  border-right: 1px solid var(--cinza-borda);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  flex-shrink: 0;
+  height: 100%;
+}
+
+.topo-lateralesq h3 {
+  font-size: 20px;
+  color: var(--roxo-escuro);
+}
+
+.topo-lateralesq .cargo {
+  font-size: 13px;
+  color: var(--cinza);
+  margin-top: 2px;
+}
+
+/* --- LINHA DIVISÓRIA ---- */
+
+.linha-divisor {
+  border: none;
+  height: 1px;
+  background-color: var(--cinza); 
+  opacity: 0.3;  
+}
+
+/* ---- Menu da Barra Lateral ---- */
+
+.menu-lateralesq {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.botoes-menu, 
+.botoes-select-menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.botoes-menu {
+  color: var(--roxo-principal);
+}
+
+.botoes-menu:hover {
+  background-color: var(--cinza-borda);
+  opacity: 0.8;
+}
+
+/*---- BOTÃO MENU (Página Atual Desativada para Cliques)----- */
+
+.botoes-select-menu {
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+  pointer-events: none;
+  cursor: default;
+}
+
+/* -------- FORMULÁRIO PREENCHENDO A ÁREA DIREITA -------- */
+
+.card-form {
+  flex: 1;
+  width: 100%;
+  margin: 0;
+  padding: 40px 50px;
+  background-color: var(--branco);
+  border: none;
+  border-radius: 0;
+  border-top: 4px solid var(--roxo-principal);
+  color: var(--cinza);
+}
+
+/* -------- ORGANIZAÇÃO FORMULÁRIO -------- */
+
+.titulo-historico {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 8px 4px;
+  color: var(--roxo-escuro);
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  border-bottom: 2px solid var(--roxo-principal);
+}
+
+form label {
+  display: block;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cinza);
+  margin-bottom: 6px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 18px;
+  margin-top: 15px;
+}
+
+/* 1. Buscar pet numa linha inteira sozinho */
+form > .campo-form:nth-of-type(1) {
+  grid-column: span 6; 
+}
+
+/* 2. Tipo de Vacina, Fabricante e Lote na linha seguinte */
+form > .campo-form:nth-of-type(2),
+form > .campo-form:nth-of-type(3),
+form > .campo-form:nth-of-type(4) {
+  grid-column: span 2; 
+}
+
+/* 3. Datas de Aplicação */
+form > .campo-form:nth-of-type(5),
+form > .campo-form:nth-of-type(6) {
+  grid-column: span 3; 
+}
+
+/* 4. Veterinário Responsável e Observações */
+form > .campo-form:nth-of-type(7), 
+form > .campo-form:nth-of-type(8) {
+  grid-column: span 6; 
+}
+
+input[type="date"], input[type="text"], select, textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--cinza-borda);
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  color: var(--cinza);
+  background-color: #fafafa;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--roxo-principal);
+  background-color: var(--branco);
+  box-shadow: 0 0 0 3px rgba(122, 48, 153, 0.1);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.rodape-formulario {
+  grid-column: span 6;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* -------- SALVAR FORMULÁRIO -------- */
+
+.btn-salvarpront {
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+  border: none;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: inherit;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-salvarpront:hover {
+  opacity: 0.7;
+}
+
+/*--------------- RESPONSIVIDADE ---------------*/
+
+/*-------- Tablets e Telas Médias (até 992px) --------*/
+
+@media (max-width: 992px) {
+
+  .card-mae {
+    flex-direction: column;
+  }
+
+  .barra-lateralesq {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--cinza-borda);
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .menu-lateralesq {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .botoes-menu, 
+  .botoes-select-menu {
+    flex: 1;
+    justify-content: center;
+    min-width: 140px;
+  }
+
+  .navegacao-voltar {
+    position: static;
+    margin: 20px 0 0 20px;
+  }
+
+  .card-form {
+    padding: 30px 24px;
+  }
+
+  form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  form > .campo-form:nth-of-type(1) {
+    grid-column: span 2;
+  }
+
+  form > .campo-form:nth-of-type(2),
+  form > .campo-form:nth-of-type(3),
+  form > .campo-form:nth-of-type(4),
+  form > .campo-form:nth-of-type(5),
+  form > .campo-form:nth-of-type(6) {
+    grid-column: span 1;
+  }
+
+  form > .campo-form:nth-of-type(7),
+  form > .campo-form:nth-of-type(8),
+  .rodape-formulario {
+    grid-column: span 2;
+  }
+}
+
+/*-------- Celulares (até 600px) --------*/
+
+@media (max-width: 600px) {
+
+  .barra-navegacao {
+    padding: 12px 16px;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .barrapdireita-topo {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .navegacao-voltar {
+    margin: 16px 0 0 16px;
+  }
+
+  .card-form {
+    padding: 20px 16px;
+  }
+
+  .titulo-historico {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  form > .campo-form:nth-of-type(n+1),
+  .rodape-formulario {
+    grid-column: span 1;
+  }
+
+  .rodape-formulario {
+    justify-content: center;
+  }
+
+  .btn-salvarpront {
+    width: 100%;
+    text-align: center;
+  }
+}

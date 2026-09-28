@@ -1,0 +1,362 @@
+/* ------- DEFININDO AS CORES -------- */
+
+:root {
+  --roxo-principal: #7A3099;
+  --branco: #ffffff; 
+  --roxo-escuro: #260339;
+  --fundo-lilas: #f9f5ff;
+  --cinza: #484d50; 
+  --cinza-borda: #e5e7eb;
+}
+
+/* ------- RESET E CONFIGURAÇÕES GERAIS ------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--branco);
+  color: #333333;
+  min-height: 100vh;
+  padding-bottom: 40px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* -------- BARRA DE NAVEGAÇÃO -------- */
+
+.barra-navegacao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: var(--branco);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  border-bottom: 1px solid var(--cinza-borda);
+  position: relative; 
+}
+
+.btn-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  color: var(--roxo-principal);
+}
+
+.btn-logo img {
+  height: 35px;
+}
+
+.barrapdireita-topo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.info-usuario .nome-dr {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--roxo-escuro);
+}
+
+.btn-sair {
+  text-decoration: none;
+  color: #e11d48;
+  border-bottom: 1px solid var(--cinza-borda);
+  padding: 6px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: opacity 0.2s;
+}
+
+.btn-sair:hover {
+  color: var(--branco);
+  background-color: #e11d48;
+  opacity: 0.9;
+  border-color: #e11d48;
+}
+
+/* -------- BOTÃO VOLTAR -------- */
+
+.navegacao-voltar {
+  position: absolute;
+  top: 80px;         
+  left: 25px;    
+  z-index: 10;
+}
+
+.navegacao-voltar .btn-voltar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--roxo-principal);
+  background-color: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  padding: 8px 18px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.navegacao-voltar .btn-voltar:hover {
+  color: var(--branco);
+  background-color: var(--roxo-principal);
+  opacity: 0.9;
+  border-color: var(--roxo-principal);
+  transform: translateX(-3px);
+}
+
+/* -------- CONTAINER PRINCIPAL -------- */
+
+.card-mae {
+  max-width: 95%;
+  margin: 70px auto 30px auto;
+  padding: 0 10px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 390px 1fr;
+  gap: 24px !important;
+  align-items: start;
+}
+
+.parteesq, .partedir {
+  display: contents; 
+}
+
+/* -------- ESTILO DOS CARDS -------- */
+
+.card-topoesq {
+  width: 100%;
+  background-color: #fcf9ff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.06);
+  border: 1px solid #C6C5D3;
+  border-top: 4px solid var(--roxo-principal);
+  border-bottom: 4px solid var(--roxo-principal);
+  box-sizing: border-box;
+}
+
+.card-form {
+  width: 100%;
+  background-color: var(--branco);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+  border: 1px solid var(--cinza-borda);
+  border-top: 4px solid var(--roxo-principal);
+  box-sizing: border-box;
+}
+
+/* -------- DADOS BÁSICOS -------- */
+
+.dados-basicos {
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.dados-basicos .nome {
+  font-size: 24px;
+  color: var(--roxo-escuro);
+  font-weight: bold;
+  margin: 3;
+}
+
+.dados-basicos .tutor {
+  font-size: 14px;
+  color: var(--cinza);
+  margin-top: 3px;
+}
+
+/* -------- ORGANIZAÇÃO CARACTERÍSTICAS -------- */
+
+.item-caracteristicas {
+  background-color: var(--branco);
+  border: 1px solid #C6C5D3;
+  border-radius: 8px;
+  padding: 18px 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  display: grid;
+  grid-template-columns: min-content 1fr min-content 1fr;
+  gap: 12px 12px;
+  align-items: center;
+}
+
+.item-caracteristicas label {
+  font-size: 11px;
+  font-weight: 750;
+  color: var(--cinza);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  padding: 0px 7px;
+}
+
+.item-caracteristicas span {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--roxo-escuro);
+  white-space: nowrap;
+}
+
+/* -------- ORGANIZACAO FORMULÁRIO -------- */
+
+.titulo-historico {
+  font-size: 21px;
+  font-weight: bold;
+  padding: 8px 4px;
+  color: var(--roxo-escuro);
+  display: block;
+  margin-bottom: 20px;
+  border-bottom: 1.5px solid var(--roxo-principal);
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 18px;
+  margin-top: 15px;
+}
+
+form > .campo-form:nth-child(1), form > .campo-form:nth-child(2), form > .tipo-consulta {
+  flex: 1;
+  min-width: 130px;
+}
+
+form > .campo-form:nth-child(n+4), .rodape-formulario {
+  width: 100%;
+}
+
+.campo-form, .tipo-consulta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo-form label,
+.tipo-consulta label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1C1C1C;
+}
+
+input[type="date"], input[type="number"], input[type="text"], select, textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--cinza-borda);
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--cinza);
+  background-color: #fafafa;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+input:focus, 
+select:focus, 
+textarea:focus {
+  border-color: var(--roxo-principal);
+  background-color: var(--branco);
+  box-shadow: 0 0 0 3px rgba(122, 48, 153, 0.1);
+}
+
+textarea {
+  resize: vertical;
+}
+
+/*--------------- RESPONSIVIDADE ---------------*/
+
+/*------- Tablets e Telas Médias (até 992px) -------*/
+
+@media (max-width: 992px) {
+  
+  .navegacao-voltar {
+    position: static;
+    margin: 20px 0 0 20px;
+  }
+
+  .card-mae {
+    grid-template-columns: 1fr;
+    margin-top: 20px;
+    max-width: 100%;
+    padding: 0 20px;
+  }
+
+  .card-form {
+    padding: 30px 24px;
+  }
+}
+
+/*------- Celulares (até 600px) -------*/
+
+@media (max-width: 600px) {
+  /* Barra de Navegação */
+  .barra-navegacao {
+    padding: 12px 16px;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .barrapdireita-topo {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  /*------- Ajustes de margem e padding no container principal -------*/
+
+  .navegacao-voltar {
+    margin: 16px 0 0 16px;
+  }
+
+  .card-mae {
+    padding: 0 12px;
+    gap: 16px !important;
+  }
+
+  .card-topoesq,
+  .card-form {
+    padding: 20px 16px;
+  }
+
+  /*------- Ajusta o grid interno das características para 2 colunas -------*/
+
+  .item-caracteristicas {
+    grid-template-columns: min-content 1fr;
+    gap: 8px 12px;
+    padding: 14px 12px;
+  }
+
+  /* ------- Formulário ocupa largura total nos campos iniciais ------- */
+
+  form {
+    gap: 16px;
+  }
+
+  form > .campo-form:nth-child(1), 
+  form > .campo-form:nth-child(2), 
+  form > .tipo-consulta {
+    min-width: 100%;
+  }
+
+  .titulo-historico {
+    font-size: 18px;
+  }
+}

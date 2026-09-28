@@ -1,0 +1,332 @@
+/* ------- DEFININDO AS CORES -------- */
+
+:root {
+  --roxo-principal: #7A3099;
+  --branco: #ffffff; 
+  --roxo-escuro: #260339;
+  --fundo-lilas: #f9f5ff;
+  --cinza: #484d50; 
+}
+
+/* ------- RESET E CONFIGURAÇÕES GERAIS ------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ 
+body {
+  background-color: var(--fundo-lilas);
+  color: #333333;
+  min-height: 100vh;
+}
+
+/* -------- BARRA DE NAVEGAÇÃO (BARRA-NAVEGAÇÃO) -------- */
+
+.barra-navegacao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: var(--branco);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+
+.btn-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 25px;
+  color: var(--roxo-principal);
+}
+
+
+.btn-logo img {
+  height: 35px;
+}
+
+
+.botoes-navegação {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.botoes-navegação .botao-entrar {
+  text-decoration: none;
+  color: var(--roxo-principal);
+  padding: 8px 18px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+
+.botoes-navegação .botao-cadastrar {
+  text-decoration: none;
+  background-color:var(--roxo-principal);;
+  color: var(--branco);
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* -------- ESTRUTURA CARD-MAE -------- */
+
+.principal-foco {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.card-mae {
+  display: flex;
+  width: 900px;
+  background-color: var(--branco);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* -------- LADO ESQUERDO (PARTE ROXA) -------- */
+
+.part-esquerda {
+  width: 45%;
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.botao-logob {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--branco);
+  font-weight: bold;
+  font-size: 19px;
+}
+
+.botao-logob img {
+  height: 30px;
+}
+
+.part-esquerda-cabecalho h2 {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.part-esquerda-cabecalho p {
+  font-size: 14px;
+  line-height: 1.5;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+.card-listagem {
+  list-style: none; /* (Remover as bolinhas da lista) */
+}
+
+.card-listagem li {
+  font-size: 14px;
+  margin-bottom: 12px;
+  opacity: 0.95;
+}
+
+.card-rodape {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 30px;
+}
+
+/* ------- LADO DIREITO (FORMULÁRIO BRANCO)------- */
+
+.card-direito {
+  width: 55%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.part-direita-cabecalho h2 {
+  font-size: 25px;
+  color: var(--roxo-escuro);
+  opacity: 0.85;
+  margin-bottom: 6px;
+}
+
+.part-direita-cabecalho p {
+  font-size: 14px;
+  color: var(--cinza);
+  opacity: 0.85;
+  margin-bottom: 24px;
+}
+
+.campo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.campo-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--roxo-escuro);
+  opacity: 0.9;
+}
+
+.campo-form input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.campo-form input:focus {
+  border-color: var(--roxo-principal);
+}
+
+.botao-submit {
+  width: 100%;
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+/* ------- DIVISOR, DEMOS E LINK DE CADASTRO ------- */
+
+.divisor {
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+  line-height: 0.1em;
+  margin: 25px 0 20px 0;
+}
+
+.divisor span {
+  background: #ffffff;
+  padding: 0 10px;
+  font-size: 12px;
+  color: var(--cinza);
+  opacity: 0.7;
+}
+
+.acesso-demo {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Coloca os botões em 2 colunas lado a lado */
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.botao-demo {
+  text-decoration: none;
+  background-color: var(--fundo-lilas);
+  border: 1px solid var(--fundo-lilas);
+  color: var(--cinza);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.link-cadastro {
+  text-align: center;
+  font-size: 13px;
+  color: var(--cinza);
+  opacity: 0.8;
+}
+
+.link-cadastro a {
+  color: var(--roxo-principal);
+  text-weight: bold;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/*--------------- RESPONSIVIDADE ---------------*/
+
+/* --------- Tablets e Ecrãs Médios (até 900px) ---------- */
+
+@media (max-width: 900px) {
+  .card-mae {
+    flex-direction: column;
+    width: 100%;
+    max-width: 550px;
+  }
+
+  .part-esquerda,
+  .card-direito {
+    width: 100%;
+    padding: 30px 24px;
+  }
+
+  .part-esquerda {
+    gap: 20px;
+  }
+
+  .card-rodape {
+    margin-top: 15px;
+  }
+}
+
+/* ------- Telemóveis (até 600px) ------- */
+
+@media (max-width: 600px) {
+
+  .barra-navegacao {
+    padding: 12px 16px;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-logo {
+    font-size: 20px;
+  }
+
+  .botoes-navegação {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* ------ Ajustes no Container e Card ------- */
+
+  .principal-foco {
+    padding: 16px 12px;
+  }
+
+  .part-esquerda,
+  .card-direito {
+    padding: 24px 16px;
+  }
+
+  .part-esquerda-cabecalho h2,
+  .part-direita-cabecalho h2 {
+    font-size: 22px;
+  }
+
+  /* -------- Botões de Acesso Demo -------- */
+
+  .acesso-demo {
+    grid-template-columns: 1fr;
+  }
+}
