@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare - Sistema Administrativo</title>
+    <link rel="stylesheet" href="adminCSS.css">
+	<link rel="icon" type="image/png" href="../img/logopet.png">
+</head>
+<body>
+
+    <div class="app">
+
+        <!-- BARRA SUPERIOR -->
+        <header class="topbar">
+            <div class="brand">
+                <img src="logo.png" class="logo" alt="Logo">
+                <span>PetCare</span>
+            </div>
+
+            <div class="top-user">
+                <div>
+                    <strong>Marina</strong>
+                    <small>Administradora</small>
+                </div>
+                <a href="primeirapagina.html" class="logout">Sair</a>
+            </div>
+        </header>
+
+        <div class="layout">
+
+            <!-- MENU LATERAL (Ajustado com a 2ª imagem) -->
+            <aside class="sidebar">
+                <div class="clinic">
+                    <span class="greeting">Olá,</span>
+                    <strong>Marina!</strong>
+                    <span>Administrador(a)</span>
+                    <small class="sync-status">Sincronizado: 20:34:47</small>
+                </div>
+
+                <nav>
+                    <!-- Seção: GESTÃO -->
+                    <div class="nav-section">
+                        <div class="nav-label">GESTÃO</div>
+                        <ul class="nav-list">
+                            <li>
+                                <button class="nav-item active" data-page="page-usuarios">
+                                    <span class="emoji">👥</span>
+                                    <span class="label">Usuários</span>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Seção: ATENDIMENTO -->
+                    <div class="nav-section">
+                        <div class="nav-label">ATENDIMENTO</div>
+                        <ul class="nav-list">
+                            <li>
+                                <button class="nav-item" data-page="page-solicitacoes">
+                                    <span class="emoji">⏳</span>
+                                    <span class="label">Solicitações</span>
+                                    <span class="badge">3</span>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="nav-item" data-page="page-agenda-semanal">
+                                    <span class="emoji">📅</span>
+                                    <span class="label">Agenda</span>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="nav-item" data-page="page-novo-agendamento">
+                                    <span class="emoji">➕</span>
+                                    <span class="label">Novo Agendamento</span>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="nav-item" data-page="page-pets">
+                                    <span class="emoji">🐾</span>
+                                    <span class="label">Pets e Tutores</span>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Seção: CLÍNICO -->
+                    <div class="nav-section">
+                        <div class="nav-label">CLÍNICO</div>
+                        <ul class="nav-list">
+                            <li>
+                                <button class="nav-item" data-page="page-agenda-dia">
+                                    <span class="emoji">🩺</span>
+                                    <span class="label">Agenda do Dia</span>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="nav-item" data-page="page-prontuarios">
+                                    <span class="emoji">📋</span>
+                                    <span class="label">Prontuários</span>
+                                </button>
+                            </li>
+                            <li>
+                                <button class="nav-item" data-page="page-vacinacao">
+                                    <span class="emoji">💉</span>
+                                    <span class="label">Vacinação</span>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Seção: COMUNICAÇÃO -->
+                    <div class="nav-section">
+                        <div class="nav-label">COMUNICAÇÃO</div>
+                        <ul class="nav-list">
+                            <li>
+                                <button class="nav-item" data-page="page-chat">
+                                    <span class="emoji">💬</span>
+                                    <span class="label">Chat</span>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </aside>
+
+            <!-- CONTEÚDO DA PÁGINA -->
+            <main class="content">
+
+                <!-- 1. USUÁRIOS -->
+                <section class="page active-page" id="page-usuarios">
+                    <div class="page-head">
+                        <div>
+                            <h1>Gerenciar Usuários</h1>
+                            <p>Gerencie os usuários cadastrados no sistema.</p>
+                        </div>
+                        <a href="admin-usuario.html" class="primary-btn">+ Novo Usuário</a>
+                    </div>
+
+                    <div class="filters">
+                        <input type="text" placeholder="Buscar por nome ou e-mail">
+                        <button class="filter active">Todos</button>
+                        <button class="filter">Veterinários</button>
+                        <button class="filter">Recepcionistas</button>
+                        <button class="filter">Administradores</button>
+                    </div>
+
+                    <div class="card table-card">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Nome</th>
+                                    <th>E-mail</th>
+                                    <th>Função</th>
+                                    <th>Status</th>
+                                    <th>Ações</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Ana Paula Ferreira</td><td>ana@email.com</td><td><span class="tag blue">Tutor</span></td><td><span class="status ok">Ativo</span></td><td><a href="admin-edit.html">Editar  </a><button class="action danger">Excluir</button></td></tr>
+                                <tr><td>Carlos Moura</td><td>carlos@email.com</td><td><span class="tag purple">Veterinário</span></td><td><span class="status ok">Ativo</span></td><td><a href="admin-edit.html">Editar  </a><button class="action danger">Excluir</button></td></tr>
+                                <tr><td>Fernanda Oliveira</td><td>fernanda@email.com</td><td><span class="tag blue">Tutor</span></td><td><span class="status ok">Ativo</span></td><td><a href="admin-edit.html">Editar  </a><button class="action danger">Excluir</button></td></tr>
+                                <tr><td>Juliana Costa</td><td>juliana@email.com</td><td><span class="tag pink">Recepcionista</span></td><td><span class="status ok">Ativo</span></td><td><a href="admin-edit.html">Editar  </a><button class="action danger">Excluir</button></td></tr>
+                                <tr><td>Marcos André</td><td>marcos@email.com</td><td><span class="tag purple">Veterinário</span></td><td><span class="status off">Inativo</span></td><td><a href="admin-edit.html">Editar  </a><button class="action danger">Excluir</button></td></tr>
+                                <tr><td>Dr. Pedro Alves</td><td>pedro@email.com</td><td><span class="tag purple">Veterinário</span></td><td><span class="status ok">Ativo</span></td><td><a href="admin-edit.html">Editar  </a><button class="action danger">Excluir</button></td></tr>
+                                <tr><td>Dr. Carlos Santos</td><td>carlos.santos@email.com</td><td><span class="tag purple">Veterinário</span></td><td><span class="status ok">Ativo</span></td><td><a href="admin-edit.html">Editar  </a><button class="action danger">Excluir</button></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 2. SOLICITAÇÕES -->
+<section class="page" id="page-solicitacoes">
+    <div class="page-head">
+        <div class="title-with-pill">
+            <h1>Solicitações Pendentes</h1>
+            <span class="pending-pill">3 pendente(s)</span>
+        </div>
+    </div>
+
+    <div class="request-list">
+        <!-- CARD 1 -->
+        <div class="request card">
+            <div class="avatar-box">
+                <span class="icon">🐾</span>
+            </div>
+            <div class="request-info">
+                <h3 class="service-title">Banho e Tosa</h3>
+                <p><strong>Pet:</strong> Mimi <span>(Gato - Persa)</span></p>
+                <p><strong>Tutor:</strong> Ana Paula Ferreira · (11) 98765-4321</p>
+                <p><strong>Data:</strong> 22/09/2026 às 14:00</p>
+                <p class="obs">"Pacote completo com hidratação"</p>
+            </div>
+            <div class="request-actions">
+                <button class="approve-btn">Aprovar</button>
+                <button class="cancel-btn">Cancelar</button>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="request card">
+            <div class="avatar-box">
+                <span class="icon">📋</span>
+            </div>
+            <div class="request-info">
+                <h3 class="service-title">Exame Laboratorial</h3>
+                <p><strong>Pet:</strong> Rex <span>(Cão - Pastor Alemão)</span></p>
+                <p><strong>Tutor:</strong> Carlos Mendes · (11) 91234-5678</p>
+                <p><strong>Data:</strong> 23/09/2026 às 10:30</p>
+                <p class="obs">"Hemograma completo"</p>
+                <a href="#" class="attachment-link">Ver anexo: encaminhamento_rex.pdf</a>
+            </div>
+            <div class="request-actions">
+                <button class="approve-btn">Aprovar</button>
+                <button class="cancel-btn">Cancelar</button>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="request card">
+            <div class="avatar-box">
+                <span class="icon">🐾</span>
+            </div>
+            <div class="request-info">
+                <h3 class="service-title">Banho e Tosa</h3>
+                <p><strong>Pet:</strong> Luna <span>(Gato - Siamês)</span></p>
+                <p><strong>Tutor:</strong> Fernanda Oliveira · (11) 97654-3210</p>
+                <p><strong>Data:</strong> 19/09/2026 às 08:00</p>
+            </div>
+            <div class="request-actions">
+                <button class="approve-btn">Aprovar</button>
+                <button class="cancel-btn">Cancelar</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+                <!-- 3. AGENDA SEMANAL -->
+                <section class="page" id="page-agenda-semanal">
+                    <div class="page-head">
+                        <div>
+                            <h1>Agenda Semanal</h1>
+                            <p>Visualize os agendamentos da semana.</p>
+                        </div>
+                    </div>
+
+                    <div class="week">
+                        <button class="day selected"><b>Seg</b><span>14</span></button>
+                        <button class="day"><b>Ter</b><span>15</span></button>
+                        <button class="day"><b>Qua</b><span>16</span></button>
+                        <button class="day"><b>Qui</b><span>17</span></button>
+                        <button class="day"><b>Sex</b><span>18</span></button>
+                        <button class="day"><b>Sáb</b><span>19</span></button>
+                        <button class="day"><b>Dom</b><span>20</span></button>
+                    </div>
+
+                    <div class="section-title">Confirmados <span>4</span></div>
+                    <div class="appointments">
+                        <div class="appointment card"><b>09:00</b><span>Bruna — Golden Retriever</span><small>Consulta</small><button>Cancelar</button></div>
+                        <div class="appointment card"><b>10:30</b><span>Bruno — Chihuahua</span><small>Vacinação</small><button>Cancelar</button></div>
+                        <div class="appointment card"><b>14:00</b><span>Eduardo — Labrador</span><small>Consulta</small><button>Cancelar</button></div>
+                        <div class="appointment card"><b>15:30</b><span>Lucas — Golden</span><small>Consulta</small><button>Cancelar</button></div>
+                    </div>
+                </section>
+
+                <!-- 4. NOVO AGENDAMENTO -->
+<section class="page" id="page-novo-agendamento">
+    <div class="form-card card">
+        <label for="tutor-select">Tutor *</label>
+        <select id="tutor-select">
+            <option value="">Selecione o tutor</option>
+            <option value="1">Ana Paula Ferreira</option>
+            <option value="2">Carlos Moura</option>
+        </select>
+
+        <label for="pet-select">Pet *</label>
+        <select id="pet-select">
+            <option value="">Selecione o pet</option>
+            <option value="1">Belinha</option>
+            <option value="2">Rex</option>
+            <option value="3">Luna</option>
+        </select>
+
+        <label>Tipo de serviço *</label>
+        <div class="choice-grid">
+            <button type="button" class="choice selected">
+                <span class="choice-icon">🩺</span>
+                <span class="choice-label">Consulta</span>
+            </button>
+            <button type="button" class="choice">
+                <span class="choice-icon">📋</span>
+                <span class="choice-label">Exame</span>
+            </button>
+            <button type="button" class="choice">
+                <span class="choice-icon">🐾</span>
+                <span class="choice-label">Banho/Tosa</span>
+            </button>
+        </div>
+
+        <div class="two-col">
+            <div>
+                <label for="data-input">Data *</label>
+                <input type="date" id="data-input">
+            </div>
+            <div>
+                <label for="horario-select">Horário *</label>
+                <select id="horario-select">
+                    <option value="">Selecione</option>
+                    <option value="09:00">09:00</option>
+                    <option value="10:30">10:30</option>
+                    <option value="14:00">14:00</option>
+                </select>
+            </div>
+        </div>
+
+        <label for="obs-textarea">Observações</label>
+        <textarea id="obs-textarea" placeholder="Informações adicionais..."></textarea>
+
+        <button type="button" class="confirm-btn">Confirmar Agendamento</button>
+    </div>
+</section>
+
+                <!-- 5. PETS -->
+                <section class="page" id="page-pets">
+                    <div class="pets-list">
+							<!-- Belinha -->
+							<div class="pet-card card">
+								<div class="pet-avatar">
+									<img src="cachorro.png" alt="Cachorro" class="pet-img">
+								</div>
+								<div class="pet-info">
+									<h3>Belinha</h3>
+									<p class="pet-breed">Golden Retriever · 5 anos</p>
+									<p class="pet-tutor">Tutor: Ana Paula Ferreira · (21) 99999-0000</p>
+								</div>
+								<button type="button" class="edit-btn">Editar</button>
+							</div>
+
+							<!-- Mini -->
+							<div class="pet-card card">
+								<div class="pet-avatar">
+									<img src="gato.png" alt="Gato" class="pet-img">
+								</div>
+								<div class="pet-info">
+									<h3>Mini</h3>
+									<p class="pet-breed">SRD · 4 anos</p>
+									<p class="pet-tutor">Tutor: Carlos Moura · (21) 98888-0000</p>
+								</div>
+								<button type="button" class="edit-btn">Editar</button>
+							</div>
+
+							<!-- Rex -->
+							<div class="pet-card card">
+								<div class="pet-avatar">
+									<img src="cachorro.png" alt="Cachorro" class="pet-img">
+								</div>
+								<div class="pet-info">
+									<h3>Rex</h3>
+									<p class="pet-breed">Pastor Alemão · 3 anos</p>
+									<p class="pet-tutor">Tutor: Pedro Alves · (21) 97777-0000</p>
+								</div>
+								<button type="button" class="edit-btn">Editar</button>
+							</div>
+
+							<!-- Luna -->
+							<div class="pet-card card">
+								<div class="pet-avatar">
+									<img src="gato.png" alt="Gato" class="pet-img">
+								</div>
+								<div class="pet-info">
+									<h3>Luna</h3>
+									<p class="pet-breed">Siamês · 2 anos</p>
+									<p class="pet-tutor">Tutor: Juliana Costa · (21) 96666-0000</p>
+								</div>
+								<button type="button" class="edit-btn">Editar</button>
+							</div>
+						</div>
+                </section>
+
+                <!-- 6. AGENDA DO DIA -->
+                <section class="page" id="page-agenda-dia">
+                    <div class="page-head">
+                        <div>
+                            <h1>Agenda do Dia</h1>
+                            <p>Atendimentos programados para hoje.</p>
+                        </div>
+                        <span class="date-now">15/09/2026</span>
+                    </div>
+
+                    <div class="empty-day card">
+                        <div class="empty-icon">—</div>
+                        <strong>Nenhum atendimento hoje.</strong>
+                        <span>Não existem agendamentos para esta data.</span>
+                    </div>
+                </section>
+
+                <!-- 7. PRONTUÁRIOS -->
+                <!-- PRONTUÁRIOS -->
+<section class="page" id="page-prontuarios">
+    <div class="records-header">
+        <div>
+            <h1>Prontuários</h1>
+            <p class="subtitle">Consulte o histórico clínico dos pets.</p>
+        </div>
+        <button class="add-record-btn">+ Novo Registro</button>
+    </div>
+
+    <!-- Barra de Filtro de Pet -->
+    <div class="filter-card card">
+        <label for="pet-filter-select">Selecionar pet</label>
+        <select id="pet-filter-select">
+            <option value="luna">Luna (Gato - Siamês)</option>
+            <option value="mimi">Mimi (Gato - Persa)</option>
+            <option value="rex">Rex (Cão - Pastor Alemão)</option>
+            <option value="belinha">Belinha (Cão - Poodle)</option>
+        </select>
+    </div>
+
+    <!-- Informações do Pet Selecionado -->
+    <div class="pet-profile-card card">
+        <div class="pet-avatar-large">
+            <img src="gato.png" alt="Gato" class="pet-img">
+        </div>
+        <div class="pet-details-info">
+            <div class="pet-title">
+                <h2>Luna</h2>
+                <span class="pet-tag">Gato · Siamês</span>
+            </div>
+            <p><strong>Tutor:</strong> Fernanda Oliveira · (11) 97654-3210</p>
+            <p><strong>Idade / Sexo:</strong> 2 anos · Fêmea</p>
+        </div>
+    </div>
+
+    <!-- Histórico de Prontuários -->
+    <div class="records-timeline">
+        <h3 class="timeline-title">Histórico de Atendimentos</h3>
+
+        <!-- Registro 1 -->
+        <div class="record-card card">
+            <div class="record-date-badge">
+                <span class="day">19</span>
+                <span class="month">SET/26</span>
+            </div>
+            <div class="record-content">
+                <div class="record-top">
+                    <h3>Consulta de Rotina & Avaliação Vacinal</h3>
+                    <span class="vet-badge">Dr. Marcos Silva · CRMV 12345</span>
+                </div>
+                <p class="record-text">
+                    Animal apresentou bom estado geral, mucosas normocoradas, hidratada. Ausculta cardíaca e pulmonar sem alterações. Aplicação de vacina V4 realizada sem intercorrências.
+                </p>
+                <div class="record-meta">
+                    <span><strong>Peso:</strong> 3.8 kg</span>
+                    <span><strong>Temperatura:</strong> 38.2 °C</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Registro 2 -->
+        <div class="record-card card">
+            <div class="record-date-badge">
+                <span class="day">10</span>
+                <span class="month">MAI/26</span>
+            </div>
+            <div class="record-content">
+                <div class="record-top">
+                    <h3>Banho & Tosa Higiênica</h3>
+                    <span class="vet-badge">Equipe Estética</span>
+                </div>
+                <p class="record-text">
+                    Procedimento realizado com sucesso. Utilizado xampu hipoalergênico. Sem presença de ectoparasitas.
+                </p>
+                <div class="record-meta">
+                    <span><strong>Peso:</strong> 3.6 kg</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+                <!-- 8. VACINAÇÃO -->
+<section class="page" id="page-vacinacao">
+    <div class="vaccine-header">
+        <h1>Registrar Vacinação</h1>
+        <p class="subtitle">Registre, acompanhe e mantenha atualizadas as vacinas dos pets.</p>
+    </div>
+
+    <!-- Banner de Alerta -->
+    <div class="alert-banner">
+        <span class="alert-icon">⚠️</span>
+        <span>As informações devem ser preenchidas corretamente antes de salvar.</span>
+    </div>
+
+    <div class="vaccine-grid">
+        <!-- FORMULÁRIO (ESQUERDA) -->
+        <div class="vaccine-form-card card">
+            <div class="form-group">
+                <label for="vac-pet">Pet *</label>
+                <select id="vac-pet">
+                    <option value="">Selecione o pet</option>
+                    <option value="1">Belinha</option>
+                    <option value="2">Mimi</option>
+                    <option value="3">Rex</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="vac-nome">Nome da vacina *</label>
+                <select id="vac-nome">
+                    <option value="">Selecione a vacina</option>
+                    <option value="v10">V10 (Polivalente)</option>
+                    <option value="v4">V4 (Polivalente)</option>
+                    <option value="antirrabica">Antirrábica</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="vac-data">Data da aplicação</label>
+                    <input type="date" id="vac-data">
+                </div>
+                <div class="form-group">
+                    <label for="vac-reforco">Próxima dose</label>
+                    <input type="date" id="vac-reforco">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="vac-obs">Observações</label>
+                <textarea id="vac-obs" placeholder="Reações, lote, fabricante..."></textarea>
+            </div>
+
+            <button type="button" class="register-vac-btn">Registrar Vacinação</button>
+        </div>
+
+        <!-- LISTA DE VACINAS RECENTES (DIREITA) -->
+        <div class="vaccine-recent-column">
+            <h2>Vacinas recentes</h2>
+
+            <div class="recent-list">
+                <div class="vaccine-card card">
+                    <h3>V10 (Polivalente)</h3>
+                    <p class="vac-details">Belinha · 15/08/2026</p>
+                    <p class="vac-reforco">Reforço: 15/08/2027</p>
+                </div>
+
+                <div class="vaccine-card card">
+                    <h3>V4 (Polivalente)</h3>
+                    <p class="vac-details">Mimi · 12/08/2026</p>
+                    <p class="vac-reforco">Reforço: 12/08/2027</p>
+                </div>
+
+                <div class="vaccine-card card">
+                    <h3>Antirrábica</h3>
+                    <p class="vac-details">Rex · 05/08/2026</p>
+                    <p class="vac-reforco">Reforço: 05/08/2027</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+                <!-- 9. CHAT -->
+                <!-- CHAT / FALAR COM TUTOR -->
+<section class="page" id="page-chat">
+    <div class="chat-header-title">
+        <h1>Falar com Tutor</h1>
+    </div>
+
+    <div class="chat-layout">
+        <!-- ÁREA PRINCIPAL DO CHAT -->
+        <div class="chat-main-card">
+            <!-- Cabeçalho do Tutor Ativo -->
+            <div class="chat-user-header">
+                <div class="avatar-circle">AP</div>
+                <div class="user-info">
+                    <span class="user-name">Ana Paula Ferreira</span>
+                    <span class="user-status">Online agora</span>
+                </div>
+            </div>
+
+            <!-- Corpo das Mensagens -->
+            <div class="chat-messages">
+                <!-- Mensagem Enviada (Roxa) -->
+                <div class="message sent">
+                    <p class="msg-text">Olá! Como podemos ajudar você e seus pets hoje?</p>
+                    <span class="msg-time">09:12</span>
+                </div>
+
+                <!-- Mensagem Recebida (Branca) -->
+                <div class="message received">
+                    <p class="msg-text">Oi! Queria saber se a Mimi pode tomar banho antes da vacina.</p>
+                    <span class="msg-time">09:14</span>
+                </div>
+
+                <!-- Mensagem Enviada (Roxa) -->
+                <div class="message sent">
+                    <p class="msg-text">Pode sim. Só recomendamos esperar 48 horas depois da vacina para o próximo banho.</p>
+                    <span class="msg-time">09:16</span>
+                </div>
+            </div>
+
+            <!-- Input de Envio de Mensagem -->
+            <div class="chat-input-area">
+                <input type="text" placeholder="Escreva sua mensagem" class="chat-input" />
+                <button class="send-btn">Enviar</button>
+            </div>
+        </div>
+
+        <!-- PAINEL LATERAL DIREITO -->
+        <div class="chat-sidebar-right">
+            <!-- Respostas Rápidas -->
+            <div class="side-card">
+                <h3>Respostas rápidas</h3>
+                <div class="quick-replies">
+                    <button class="chip-btn">Confirmar horário</button>
+                    <button class="chip-btn">Avisar que finalizou</button>
+                    <button class="chip-btn">Enviar valores</button>
+                    <button class="chip-btn">Solicitar carteira</button>
+                </div>
+            </div>
+
+            <!-- Informações do Tutor -->
+            <div class="side-card">
+                <h3>Informações do Tutor</h3>
+                <div class="tutor-details">
+                    <p><strong>Tutor:</strong> Ana Paula Ferreira</p>
+                    <p><strong>Telefone:</strong> (11) 98765-4321</p>
+                    <p><strong>Pet:</strong> Mimi <span>(Gato - Persa)</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+            </main>
+        </div>
+    </div>
+
+    <div class="help">?</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
