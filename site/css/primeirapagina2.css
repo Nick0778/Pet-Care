@@ -144,7 +144,7 @@ h3 {
 }
 
 .botaoroxo:hover {
-  background-color: var(--primary-hover);
+  background-color: #260339;
 }                        
 
 
@@ -353,7 +353,7 @@ img[src*="fotocachorro"] {
   font-weight: 600;
   display: inline-block;
   margin-left: 12%;
-  transition: background-color 0.2s;
+  transition: background-color 0.2s ease;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   width: 11%;
 }
