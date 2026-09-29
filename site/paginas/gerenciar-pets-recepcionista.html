@@ -1,105 +1,108 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerenciar Pets - PetCare</title>
-    <link rel="stylesheet" href="../css/dashboard-recepcionista.css">
-</head>
-<body>
-    
-    <header class="topbar">
-        <div class="topbar-logo">
-            <img src="../img/logo.png" alt="PetCare Logo" class="topbar-logo-img">
-        </div>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gerenciar Pets - PetCare</title>
+        <link rel="stylesheet" href="../css/dashboard-recepcionista.css">
+        <link rel="icon" type="image/png" href="../img/logopet.png">
+    </head>
+    <body>
         
-        <div class="topbar-user">
-            <div class="user-info-top">
-                <span class="user-name">Juliana</span>
-                <span class="user-role">Recepcionista</span>
+        <!--Barra superior da página com logo e botão de sair-->
+        <header class="topbar">
+            <div class="topbar-logo">
+                <img src="../img/logo.png" alt="PetCare Logo" class="topbar-logo-img">
             </div>
-            <a href="primeirapagina.html" class="btn-sair">Sair</a>
-        </div>
-    </header>
-    
-    <div class="app-container">
+            
+            <div class="topbar-user">
+                <div class="user-info-top">
+                    <span class="user-name">Seu nome!</span>
+                    <span class="user-role">Recepcionista</span>
+                </div>
+                <a href="primeirapagina.html" class="btn-sair">Sair</a>
+            </div>
+        </header>
         
-        <aside class="sidebar">
-            <div class="sidebar-profile">
-                <p class="greeting">Olá,</p>
-                <p class="sidebar-name">Juliana!</p>
-                <p class="sidebar-role">Recepcionista</p>
-            </div>
-
-            <nav class="sidebar-nav">
-                <a href="dashboard-recepcionista.html" class="nav-item">
-                    <img src="../img/relogio-pata.png" alt="Ícone Pendentes" class="nav-icon-img">
-                    <span class="nav-text">Pendentes</span>
-                    <span class="badge">3</span>
-                </a>
-                <a href="agenda-recepcionista.html" class="nav-item">
-                    <img src="../img/calendario.png" alt="Ícone Agenda" class="nav-icon-img">
-                    <span class="nav-text">Agenda</span>
-                </a>
-                <a href="novo-agendamento-recepcionista.html" class="nav-item">
-                    <img src="../img/prancheta.webp" alt="Ícone Agendamento" class="nav-icon-img">
-                    <span class="nav-text">Novo Agendamento</span>
-                </a>
-                <!-- Item Ativo: Gerenciar Pets -->
-                <a href="gerenciar-pets-recepcionista.html" class="nav-item active">
-                    <img src="../img/pet-menu.png" alt="Ícone Gerenciar Pets" class="nav-icon-img">
-                    <span class="nav-text">Gerenciar Pets</span>
-                </a>
-                <a href="chat-recepcionista.html" class="nav-item">
-                    <img src="../img/balao.png" alt="Ícone Chat" class="nav-icon-img">
-                    <span class="nav-text">Chat</span>
-                </a>
-            </nav>
-        </aside>
-
-        <main class="main-content">
-            <div class="content-header">
-                <h1>Gerenciar Pets e Tutores</h1>
-            </div>
-
-            <div class="search-container">
-                <input type="text" class="search-input" placeholder="Buscar por nome do pet ou tutor...">
-            </div>
-
-            <div class="pets-list">
-                
-                <div class="pet-list-card">
-                    <img src="../img/cachorro.png" alt="Cão" class="pet-avatar">
-                    <div class="pet-info">
-                        <h3>Bolinha</h3>
-                        <p class="pet-desc">Labrador Retriever - 28.5 kg - Amarelo</p>
-                        <p class="tutor-desc"><strong>Tutor:</strong> Ana Paula Ferreira - (11) 98765-4321 - ana@email.com</p>
-                    </div>
-                    <button class="btn-edit-outline">Editar</button>
+        <div class="app-container">
+            
+            <!-- Barra lateral da página -->
+            <aside class="sidebar">
+                <div class="sidebar-profile">
+                    <p class="greeting">Olá,</p>
+                    <p class="sidebar-name">Seu nome!</p>
+                    <p class="sidebar-role">Recepcionista</p>
                 </div>
 
-                <div class="pet-list-card">
-                    <img src="../img/gato.png" alt="Gato" class="pet-avatar">
-                    <div class="pet-info">
-                        <h3>Mimi</h3>
-                        <p class="pet-desc">Persa - 4.2 kg - Branco</p>
-                        <p class="tutor-desc"><strong>Tutor:</strong> Ana Paula Ferreira - (11) 98765-4321 - ana@email.com</p>
-                    </div>
-                    <button class="btn-edit-outline">Editar</button>
+                <nav class="sidebar-nav">
+                    <a href="dashboard-recepcionista.html" class="nav-item">
+                        <img src="../img/relogio-pata.png" alt="Ícone Pendentes" class="nav-icon-img">
+                        <span class="nav-text">Pendentes</span>
+                        <span class="badge">3</span>
+                    </a>
+                    <a href="agenda-recepcionista.html" class="nav-item">
+                        <img src="../img/calendario.png" alt="Ícone Agenda" class="nav-icon-img">
+                        <span class="nav-text">Agenda</span>
+                    </a>
+                    <a href="novo-agendamento-recepcionista.html" class="nav-item">
+                        <img src="../img/prancheta.webp" alt="Ícone Agendamento" class="nav-icon-img">
+                        <span class="nav-text">Novo Agendamento</span>
+                    </a>
+                    <!-- Item Ativo: Gerenciar Pets -->
+                    <a href="gerenciar-pets-recepcionista.html" class="nav-item active">
+                        <img src="../img/pet-menu.png" alt="Ícone Gerenciar Pets" class="nav-icon-img">
+                        <span class="nav-text">Gerenciar Pets</span>
+                    </a>
+                    <a href="chat-recepcionista.html" class="nav-item">
+                        <img src="../img/balao.png" alt="Ícone Chat" class="nav-icon-img">
+                        <span class="nav-text">Chat</span>
+                    </a>
+                </nav>
+            </aside>
+
+            <main class="main-content">
+                <div class="content-header">
+                    <h1>Gerenciar Pets e Tutores</h1>
                 </div>
 
-                <div class="pet-list-card">
-                    <img src="../img/cachorro.png" alt="Cão" class="pet-avatar">
-                    <div class="pet-info">
-                        <h3>Rex</h3>
-                        <p class="pet-desc">Pastor Alemão - 35 kg - Preto e marrom</p>
-                        <p class="tutor-desc"><strong>Tutor:</strong> Carlos Mendes - (11) 91234-5678 - carlos@email.com</p>
-                    </div>
-                    <button class="btn-edit-outline">Editar</button>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Buscar por nome do pet ou tutor...">
                 </div>
 
-            </div>
-        </main>
-    </div>
-</body>
+                <div class="pets-list">
+                    
+                    <div class="pet-list-card">
+                        <img src="../img/cachorro.png" alt="Cão" class="pet-avatar">
+                        <div class="pet-info">
+                            <h3>Bolinha</h3>
+                            <p class="pet-desc">Labrador Retriever - 28.5 kg - Amarelo</p>
+                            <p class="tutor-desc"><strong>Tutor:</strong> Ana Paula Ferreira - (11) 98765-4321 - ana@email.com</p>
+                        </div>
+                        <button class="btn-edit-outline">Editar</button>
+                    </div>
+
+                    <div class="pet-list-card">
+                        <img src="../img/gato.png" alt="Gato" class="pet-avatar">
+                        <div class="pet-info">
+                            <h3>Mimi</h3>
+                            <p class="pet-desc">Persa - 4.2 kg - Branco</p>
+                            <p class="tutor-desc"><strong>Tutor:</strong> Ana Paula Ferreira - (11) 98765-4321 - ana@email.com</p>
+                        </div>
+                        <button class="btn-edit-outline">Editar</button>
+                    </div>
+
+                    <div class="pet-list-card">
+                        <img src="../img/cachorro.png" alt="Cão" class="pet-avatar">
+                        <div class="pet-info">
+                            <h3>Rex</h3>
+                            <p class="pet-desc">Pastor Alemão - 35 kg - Preto e marrom</p>
+                            <p class="tutor-desc"><strong>Tutor:</strong> Carlos Mendes - (11) 91234-5678 - carlos@email.com</p>
+                        </div>
+                        <button class="btn-edit-outline">Editar</button>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </body>
 </html>

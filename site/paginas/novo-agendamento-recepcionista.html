@@ -1,137 +1,140 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Novo Agendamento - PetCare</title>
-    <link rel="stylesheet" href="../css/dashboard-recepcionista.css">
-</head>
-<body>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Novo Agendamento - PetCare</title>
+        <link rel="stylesheet" href="../css/dashboard-recepcionista.css">
+        <link rel="icon" type="image/png" href="../img/logopet.png">
+    </head>
+    <body>
 
-    <header class="topbar">
-        <div class="topbar-logo">
-            <img src="../img/logo.png" alt="PetCare Logo" class="topbar-logo-img">
-        </div>
-        
-        <div class="topbar-user">
-            <div class="user-info-top">
-                <span class="user-name">Juliana</span>
-                <span class="user-role">Recepcionista</span>
+        <!--Barra superior da página com logo e botão de sair-->
+        <header class="topbar">
+            <div class="topbar-logo">
+                <img src="../img/logo.png" alt="PetCare Logo" class="topbar-logo-img">
             </div>
-            <a href="primeirapagina.html" class="btn-sair">Sair</a>
-        </div>
-    </header>
-
-    <div class="app-container">
-        
-        <aside class="sidebar">
-            <div class="sidebar-profile">
-                <p class="greeting">Olá,</p>
-                <p class="sidebar-name">Juliana!</p>
-                <p class="sidebar-role">Recepcionista</p>
+            
+            <div class="topbar-user">
+                <div class="user-info-top">
+                    <span class="user-name">Seu nome!</span>
+                    <span class="user-role">Recepcionista</span>
+                </div>
+                <a href="primeirapagina.html" class="btn-sair">Sair</a>
             </div>
+        </header>
 
-            <nav class="sidebar-nav">
-                <a href="dashboard-recepcionista.html" class="nav-item">
-                    <img src="../img/relogio-pata.png" alt="Ícone Pendentes" class="nav-icon-img">
-                    <span class="nav-text">Pendentes</span>
-                    <span class="badge">3</span>
-                </a>
-                <a href="agenda-recepcionista.html" class="nav-item">
-                    <img src="../img/calendario.png" alt="Ícone Agenda" class="nav-icon-img">
-                    <span class="nav-text">Agenda</span>
-                </a>
-                <!-- Item Ativo: Novo Agendamento -->
-                <a href="novo-agendamento-recepcionista.html" class="nav-item active">
-                    <img src="../img/prancheta.webp" alt="Ícone Agendamento" class="nav-icon-img">
-                    <span class="nav-text">Novo Agendamento</span>
-                </a>
-                <a href="gerenciar-pets-recepcionista.html" class="nav-item">
-                    <img src="../img/pet-menu.png" alt="Ícone Gerenciar Pets" class="nav-icon-img">
-                    <span class="nav-text">Gerenciar Pets</span>
-                </a>
-                <a href="chat-recepcionista.html" class="nav-item">
-                    <img src="../img/balao.png" alt="Ícone Chat" class="nav-icon-img">
-                    <span class="nav-text">Chat</span>
-                </a>
-            </nav>
-        </aside>
+        <div class="app-container">
+            
+            <!-- Barra lateral da página -->
+            <aside class="sidebar">
+                <div class="sidebar-profile">
+                    <p class="greeting">Olá,</p>
+                    <p class="sidebar-name">Seu nome!</p>
+                    <p class="sidebar-role">Recepcionista</p>
+                </div>
 
-        <main class="main-content">
-            <div class="content-header">
-                <h1>Novo Agendamento</h1>
-            </div>
+                <nav class="sidebar-nav">
+                    <a href="dashboard-recepcionista.html" class="nav-item">
+                        <img src="../img/relogio-pata.png" alt="Ícone Pendentes" class="nav-icon-img">
+                        <span class="nav-text">Pendentes</span>
+                        <span class="badge">3</span>
+                    </a>
+                    <a href="agenda-recepcionista.html" class="nav-item">
+                        <img src="../img/calendario.png" alt="Ícone Agenda" class="nav-icon-img">
+                        <span class="nav-text">Agenda</span>
+                    </a>
+                    <!-- Item Ativo: Novo Agendamento -->
+                    <a href="novo-agendamento-recepcionista.html" class="nav-item active">
+                        <img src="../img/prancheta.webp" alt="Ícone Agendamento" class="nav-icon-img">
+                        <span class="nav-text">Novo Agendamento</span>
+                    </a>
+                    <a href="gerenciar-pets-recepcionista.html" class="nav-item">
+                        <img src="../img/pet-menu.png" alt="Ícone Gerenciar Pets" class="nav-icon-img">
+                        <span class="nav-text">Gerenciar Pets</span>
+                    </a>
+                    <a href="chat-recepcionista.html" class="nav-item">
+                        <img src="../img/balao.png" alt="Ícone Chat" class="nav-icon-img">
+                        <span class="nav-text">Chat</span>
+                    </a>
+                </nav>
+            </aside>
 
-            <div class="form-card-container">
-                <form action="#" class="agendamento-form">
-                    
-                    <div class="form-group">
-                        <label>Tutor *</label>
-                        <select required>
-                            <option value="" disabled selected>Selecione o tutor</option>
-                            <option value="ana">Ana Paula Ferreira</option>
-                        </select>
-                    </div>
+            <main class="main-content">
+                <div class="content-header">
+                    <h1>Novo Agendamento</h1>
+                </div>
 
-                    <div class="form-group">
-                        <label>Pet *</label>
-                        <select required>
-                            <option value="" disabled selected>Selecione o pet</option>
-                            <option value="mimi">Mimi</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label>Tipo de serviço *</label>
-                        <div class="service-options">
-                            <label>
-                                <input type="radio" name="servico" value="consulta" checked>
-                                <div class="service-card">
-                                    <img src="../img/estetoscopio.png" alt="Consulta">
-                                    <span>Consulta</span>
-                                </div>
-                            </label>
-                            <label>
-                                <input type="radio" name="servico" value="exame">
-                                <div class="service-card">
-                                    <img src="../img/exame.png" alt="Exame">
-                                    <span>Exame</span>
-                                </div>
-                            </label>
-                            <label>
-                                <input type="radio" name="servico" value="banho-tosa">
-                                <div class="service-card">
-                                    <img src="../img/tosa.png" alt="Banho/Tosa">
-                                    <span>Banho/Tosa</span>
-                                </div>
-                            </label>
-                        </div>
-                    </div>
-
-                    <div class="form-row">
+                <div class="form-card-container">
+                    <form action="#" class="agendamento-form">
+                        
                         <div class="form-group">
-                            <label>Data *</label>
-                            <input type="date" required>
-                        </div>
-                        <div class="form-group">
-                            <label>Horário *</label>
+                            <label>Tutor *</label>
                             <select required>
-                                <option value="" disabled selected>Selecione</option>
-                                <option value="09:00">09:00</option>
-                                <option value="10:00">10:00</option>
+                                <option value="" disabled selected>Selecione o tutor</option>
+                                <option value="ana">Ana Paula Ferreira</option>
                             </select>
                         </div>
-                    </div>
 
-                    <div class="form-group">
-                        <label>Observações</label>
-                        <textarea rows="3" placeholder="Informações adicionais..."></textarea>
-                    </div>
+                        <div class="form-group">
+                            <label>Pet *</label>
+                            <select required>
+                                <option value="" disabled selected>Selecione o pet</option>
+                                <option value="mimi">Mimi</option>
+                            </select>
+                        </div>
 
-                    <button type="submit" class="btn-submit-full">Confirmar Agendamento</button>
-                </form>
-            </div>
-        </main>
-    </div>
-</body>
+                        <div class="form-group">
+                            <label>Tipo de serviço *</label>
+                            <div class="service-options">
+                                <label>
+                                    <input type="radio" name="servico" value="consulta" checked>
+                                    <div class="service-card">
+                                        <img src="../img/estetoscopio.png" alt="Consulta">
+                                        <span>Consulta</span>
+                                    </div>
+                                </label>
+                                <label>
+                                    <input type="radio" name="servico" value="exame">
+                                    <div class="service-card">
+                                        <img src="../img/exame.png" alt="Exame">
+                                        <span>Exame</span>
+                                    </div>
+                                </label>
+                                <label>
+                                    <input type="radio" name="servico" value="banho-tosa">
+                                    <div class="service-card">
+                                        <img src="../img/tosa.png" alt="Banho/Tosa">
+                                        <span>Banho/Tosa</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Data *</label>
+                                <input type="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Horário *</label>
+                                <select required>
+                                    <option value="" disabled selected>Selecione</option>
+                                    <option value="09:00">09:00</option>
+                                    <option value="10:00">10:00</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Observações</label>
+                            <textarea rows="3" placeholder="Informações adicionais..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit-full">Confirmar Agendamento</button>
+                    </form>
+                </div>
+            </main>
+        </div>
+    </body>
 </html>
