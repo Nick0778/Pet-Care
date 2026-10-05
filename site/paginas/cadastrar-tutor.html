@@ -13,11 +13,11 @@
          <!--MENU DE NAVEGAÇÃO SUPERIOR (FUTURAMENTE, MOVER PARA UM ARQUIVO `.html` SEPARADO PARA ORGANIZAR MELHOR)-->
         <nav class="navbar">
             <!-- Logótipo à esquerda -->
-            <div class="nav-logo">
+            <a style="text-decoration: none" href="primeirapagina.html" class="nav-logo">
                 <!-- Substitua 'img/logo.png' pelo caminho e nome correto da sua imagem -->
                 <img src="../img/logo.png" alt="Logótipo PetCare">
                 <span class="logo-text">PetCare</span>
-            </div>
+            </a>
 
             <!-- Botões à direita -->
             <div class="nav-auth">
@@ -89,6 +89,11 @@
                         <label for="confirmar-senha">Confirmar senha *</label>
                         <input type="password" id="confirmar-senha" name="confirmar-senha" placeholder="••••••••" required>
                     </div>
+                </div>
+
+                <div class="checkbox">
+                    <input type="checkbox" id="termos" name="termos" required>
+                    <label for="termos">Li e aceito os <a href="termos.html" target="_blank">termos de uso</a> *</label>
                 </div>
 
                 <!--Botão de Submissão-->

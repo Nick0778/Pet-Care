@@ -250,6 +250,116 @@ input:focus {
     text-decoration: underline;
 }
 
+.terms-container {
+    margin: 30px 0;
+}
+
+.terms-section {
+    margin-bottom: 24px;
+}
+
+.terms-section h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1a163a;
+}
+
+.terms-section p,
+.terms-section li {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #6d6b82;
+}
+
+.terms-section ul {
+    margin-top: 8px;
+    padding-left: 20px;
+}
+
+.terms-section a {
+    color: #7b439e;
+    font-weight: bold;
+}
+
+.btn-voltar {
+    display: block;
+    width: 100%;
+    margin-top: 32px;
+    padding: 16px;
+    background-color: #7b439e;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-voltar:hover {
+    background-color: #643582;
+}
+
+.terms-container {
+    margin: 30px 0;
+}
+
+.terms-section {
+    margin-bottom: 24px;
+}
+
+.terms-section h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1a163a;
+}
+
+.terms-section p,
+.terms-section li {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #6d6b82;
+}
+
+.terms-section ul {
+    margin-top: 8px;
+    padding-left: 20px;
+}
+
+.terms-section a {
+    color: #7b439e;
+    font-weight: bold;
+}
+
+.btn-back {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  accent-color: #7b439e;
+  gap: 8px;
+}
+
+.checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 16px;
+  flex-shrink: 0;
+}
+
+.checkbox label {
+  margin: 0;
+}
+
 /* Adiciona responsividade*/
 @media (max-width: 500px) {
     .form-row, .species-options, .btn-group {
