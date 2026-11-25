@@ -290,9 +290,7 @@ h1 {
     width: 100%; 
 }
 
-.filters input,
-.search,
-.conversation-list input {
+.filters input {
     height: 31px;
     min-width: 270px;
     border: 1px solid var(--border);
@@ -304,7 +302,6 @@ h1 {
 }
 
 .filters input:focus,
-.search:focus,
 input:focus,
 select:focus,
 textarea:focus {
@@ -751,11 +748,6 @@ tr:last-child td {
 
 #page-novo-agendamento .confirm-btn:hover {
     background: #6c2bd9;
-}
-
-.pet-list {
-    display: grid;
-    gap: 8px;
 }
 
 .pet {

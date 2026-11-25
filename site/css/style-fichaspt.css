@@ -277,7 +277,7 @@ a {
   
 }
 
-.consulta, .consulta a, .link-historico, .link-consulta {
+.consulta, .consulta a {
   background: transparent;
   border: none;
   box-shadow: none;
@@ -289,7 +289,7 @@ a {
   transition: color 0.2s;
 }
 
-.consulta:hover, .link-historico:hover, .link-consulta:hover {
+.consulta:hover {
   color: var(--roxo-principal);
   opacity: 0.7;
 }
@@ -298,6 +298,34 @@ a {
   text-decoration: underline;
   opacity: 0.7;
   transition: opacity 0.2s ease;
+}
+
+/* Consulta aberta no momento (controlado pelo fichapet.js) */
+.lista-consultas a.ativo {
+  text-decoration: underline;
+}
+
+/* -------- ALTERNÂNCIA DO QUADRO CLÍNICO -------- */
+
+/* Apenas o painel ativo (nova consulta ou consulta anterior) fica visível */
+.painel-consulta:not(.ativo) {
+  display: none;
+}
+
+/* Consultas anteriores (somente leitura) */
+.registro-consulta .titulo-historico {
+  font-size: 21px;
+  border-bottom-width: 1.5px;
+}
+
+.registro-consulta form {
+  gap: 28px 18px;
+}
+
+.registro-consulta .campo-form label,
+.registro-consulta .tipo-consulta label {
+  font-size: 14px;
+  color: #1C1C1C;
 }
 
 /* -------- FORMULÁRIO (QUADRO CLÍNICO) -------- */
@@ -380,6 +408,110 @@ textarea {
   opacity: 0.7;
 }
 
+/* -------- FICHA DE CADA PET (controlado pelo fichapet.js) -------- */
+
+/* Apenas a ficha do pet selecionado fica visível */
+.ficha-pet:not(.ativo) {
+  display: none;
+}
+
+/* =================================================== */
+/* ------------ PAINEL DE VACINAÇÃO DO PET ----------- */
+/* =================================================== */
+
+.card-form-geral {
+  width: 100%;
+  background-color: var(--branco);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04);
+  border: 1px solid var(--cinza-borda);
+  border-top: 4px solid var(--roxo-principal);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Espaçamento entre o título e os cards menores internos */
+}
+
+.card-form-geral .titulo-historico {
+  font-size: 21px;
+  margin-bottom: 24px;
+  border-bottom-width: 1.5px;
+}
+
+/* ----- Estilo Card Individual ------ */
+
+.card-form-geral .card-form {
+  width: 100%;
+  background-color: transparent;
+  border-radius: 8px;
+  padding: 40px 24px;
+  border: 1px solid var(--cinza-borda);
+  border-left: 4px solid var(--roxo-principal);
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.card-form-geral form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 0;
+}
+
+.card-form-geral form > .card-vac:nth-child(1) {
+  grid-column: 1;
+}
+
+.card-form-geral form > .card-vac:nth-child(2) {
+  grid-column: 2;
+}
+
+.card-form-geral form > .card-vac:nth-child(3) {
+  grid-column: 1;
+}
+
+.card-form-geral form > .card-vac:nth-child(4) {
+  grid-column: 2;
+}
+
+.card-form-geral form > .card-vac:nth-child(5) {
+  grid-column: 3;
+}
+
+.card-form-geral form > .card-vac:nth-child(6) {
+  grid-column: 1 / -1;
+}
+
+.card-form-geral form > .card-vac:nth-child(7) {
+  grid-column: 1 / -1;
+}
+
+/* ----- ESTRUTURA INTERNA DOS CARDS ----*/
+
+.card-vac {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card-vac label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--cinza);
+  text-transform: none;
+}
+
+.card-vac span {
+  font-size: 15px;
+  color: #333333;
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+  line-height: 1.4;
+}
+
 /*--------------- RESPONSIVIDADE ---------------*/
 
 
@@ -406,6 +538,25 @@ textarea {
 
   .card-form {
     padding: 30px 24px;
+  }
+
+  /* ------- Painel de Vacinação ------- */
+
+  .card-form-geral form {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .card-form-geral form > .card-vac:nth-child(1) { grid-column: 1; }
+  .card-form-geral form > .card-vac:nth-child(2) { grid-column: 2; }
+  .card-form-geral form > .card-vac:nth-child(3) { grid-column: 1; }
+  .card-form-geral form > .card-vac:nth-child(4) { grid-column: 2; }
+  .card-form-geral form > .card-vac:nth-child(5) { grid-column: 1 / -1; }
+  .card-form-geral form > .card-vac:nth-child(6) { grid-column: 1 / -1; }
+  .card-form-geral form > .card-vac:nth-child(7) { grid-column: 1 / -1; }
+
+  .card-form-geral {
+    padding: 24px;
   }
 }
 
@@ -469,5 +620,29 @@ textarea {
   .btn-salvarpront {
     width: 100%;
     text-align: center;
+  }
+
+  /* ------- Painel de Vacinação ------- */
+
+  .card-form-geral {
+    padding: 20px 16px;
+  }
+
+  .card-form-geral .card-form {
+    padding: 24px 16px;
+  }
+
+  .card-form-geral form {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .card-form-geral form > .card-vac:nth-child(n+1) {
+    grid-column: 1 / -1;
+  }
+
+  .card-form-geral .titulo-historico {
+    font-size: 18px;
+    margin-bottom: 16px;
   }
 }

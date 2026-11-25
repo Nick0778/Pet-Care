@@ -51,25 +51,6 @@ body {
     color: #7b439e;
 }
 
-/* Estrutura dos Links Centrais */
-.nav-links {
-    display: flex;
-    list-style: none; /* Remove as marcas da lista */
-    gap: 35px;
-}
-
-.nav-links a {
-    text-decoration: none;
-    color: #6d6b82; /* Cor cinzenta neutra */
-    font-size: 14px;
-    font-weight: 600;
-    transition: color 0.3s ease;
-}
-
-.nav-links a:hover {
-    color: #7b439e; /* Fica roxo ao passar o rato */
-}
-
 /* Estrutura dos Botões da Direita */
 .nav-auth {
     display: flex;
@@ -101,9 +82,6 @@ body {
 
 /* Responsividade Básica para o Menu */
 @media (max-width: 768px) {
-    .nav-links {
-        display: none; /* Oculta os links centrais em ecrãs muito pequenos (telemóveis) */
-    }
     .navbar {
         padding: 15px 20px;
     }
@@ -131,18 +109,6 @@ body {
     align-items: center;
     font-weight: bold;
     font-size: 14px;
-}
-
-/* Passo inativo (Fundo branco, texto roxo e borda clara)*/
-.step-outline {
-    background-color: #ffffff;
-    color: #7b439e;
-    border: 1px solid #e1dbf3;
-}
-
-/* Linha clara conectando o passo ativo ao inativo */
-.step-line-light {
-    background-color: #e1dbf3;
 }
 
 .step-line {

@@ -333,13 +333,6 @@ input:focus {
     font-weight: bold;
 }
 
-.btn-back {
-    display: block;
-    text-align: center;
-    text-decoration: none;
-    margin-top: 10px;
-}
-
 .checkbox {
   display: flex;
   align-items: center;
@@ -362,7 +355,7 @@ input:focus {
 
 /* Adiciona responsividade*/
 @media (max-width: 500px) {
-    .form-row, .species-options, .btn-group {
+    .form-row {
         grid-template-columns: 1fr;
         gap: 15px;
     }

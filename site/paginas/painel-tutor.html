@@ -1,126 +1,472 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="../img/logo.png">
-<title>Painel do Tutor | PetCare</title>
-<link rel="stylesheet" href="../css/painel-tutor.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../images/logo.png">
+    <title>Painel do Tutor | PetCare</title>
+    <link rel="stylesheet" href="../css/painel-tutor.css">
 </head>
 <body>
+<div class="layout-wrapper">
 
-<div class="layout">
+    <!-- Barra lateral-->
+    <aside class="sidebar">
+        <a href="../primeirapagina.html" class="logo">
+            <span class="logo-icon"><img src="../images/logo.png" alt="PetCare"></span>
+            <span class="logo-name">PetCare</span>
+        </a>
 
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <a style="text-decoration: none" href="primeirapagina.html" class="logo">
-      <span class="logo-icon"><img src="../img/logo.png" alt="PetCare"></span>
-      <span class="logo-name">PetCare</span>
-    </a>
-
-    <div class="user-card">
-      <div class="avatar">A</div>
-      <div>
-        <div class="label">Área do tutor</div>
-        <div class="name">Seu nome</div>
-      </div>
-    </div>
-
-    <nav class="menu">
-      <a href="#" class="active"><span class="icon"><img src="../img/casa-cachorro.png" alt="Visão geral"></span> Visão geral</a>
-      <a href="meus-pets.html"><span class="icon"><img src="../img/pet-menu.png" alt="Meus pets"></span> Meus pets</a>
-      <a href="novo-agendamento.html"><span class="icon"><img src="../img/calendario.png" alt="Calendário"></span> Novo agendamento</a>
-      <a href="agendamentos.html"><span class="icon"><img src="../img/prancheta.webp" alt="Agendamentos"></span> Agendamentos</a>
-      <a href="falar-com-clinica.html"><span class="icon"><img src="../img/balao.png" alt="Chat"></span> Falar com a clínica</a>
-    </nav>
-
-    <div class="help-box">
-      <div class="icon-circle">?</div>
-      <h4>Precisa de ajuda?</h4>
-      <p>Nossa equipe está pronta para cuidar de você e do seu pet.</p>
-      <a href="falar-com-clinica.html" class="link">Falar com a clínica ›</a>
-    </div>
-  </aside>
-
-  <!-- MAIN -->
-  <main class="main">
-
-    <header class="top">
-      <div>
-        <div class="greeting-tag">Olá, Seu nome</div>
-        <h1 class="title">Como estão seus companheiros?</h1>
-        <p class="subtitle">Tudo o que você precisa para cuidar deles, em um só lugar.</p>
-      </div>
-      <div class="session-box">
-        <div class="who">Seu nome</div>
-        <div class="role">Tutor</div>
-        <a href="primeirapagina.html" class="logout">Sair</a>
-      </div>
-    </header>
-
-    <section class="top-grid">
-      <div class="care-card">
-        <div class="eyebrow">📅 PRÓXIMO CUIDADO</div>
-        <div class="care-content">
-          <div class="care-icon"><img src="../img/estetoscopio.png" alt="Ícone de estetoscópio"></div>
-          <div>
-            <div class="type">Consulta Médica</div>
-            <div class="who">Bolinha</div>
-          </div>
+        <div class="user-card">
+            <div class="avatar">S</div>
+            <div>
+                <div class="label">Área do tutor</div>
+                <div class="name">Seu nome</div>
+            </div>
         </div>
-        <div class="care-footer">
-          <div class="date"><img src="../img/relogio-pata.png" alt="Relógio"> 20/09/2026 · 09:00</div>
-          <a href="agendamentos.html" class="btn-white">Ver detalhes</a>
-        </div>
-      </div>
 
-      <div class="family-card">
-        <div class="head">
-          <div>
-            <div class="eyebrow">MINHA FAMÍLIA</div>
-            <div class="count">2 pets</div>
-          </div>
-          <a href="cadastrar-pet.html" class="add-btn">+</a>
-        </div>
-        <div class="pet-icons">
-          <div class="pet-chip"><img src="../img/cachorro.png" alt="Cachorro"></div>
-          <div class="pet-chip"><img src="../img/gato.png" alt="Gato"></div>
-        </div>
-        <a href="meus-pets.html" class="see-more">Ver perfis e histórico ›</a>
-      </div>
-    </section>
+        <nav class="nav-menu" aria-label="Navegação do painel">
+            <button type="button" class="nav-btn active" data-target="visao-geral">
+                <span class="icon"><img src="../images/casa-cachorro.png" alt=""></span>
+                Visão geral
+            </button>
+            <button type="button" class="nav-btn" data-target="meus-pets">
+                <span class="icon"><img src="../images/pet-menu.png" alt=""></span>
+                Meus pets
+            </button>
+            <button type="button" class="nav-btn" data-target="novo-agendamento">
+                <span class="icon"><img src="../images/calendario.png" alt=""></span>
+                Novo agendamento
+            </button>
+            <button type="button" class="nav-btn" data-target="agendamentos">
+                <span class="icon"><img src="../images/prancheta.webp" alt=""></span>
+                Agendamentos
+            </button>
+            <button type="button" class="nav-btn" data-target="falar-com-clinica">
+                <span class="icon"><img src="../images/balao.png" alt=""></span>
+                Falar com a clínica
+            </button>
+        </nav>
 
-    <section>
-      <h2 class="section-title">O que você precisa hoje?</h2>
-      <p class="section-sub">Atalhos pensados para a sua rotina.</p>
+        <div class="help-box">
+            <div class="icon-circle">?</div>
+            <h4>Precisa de ajuda?</h4>
+            <p>Nossa equipe está pronta para cuidar de você e do seu pet.</p>
+            <a href="#falar-com-clinica" class="link" data-target="falar-com-clinica">Falar com a clínica ›</a>
+        </div>
+    </aside>
 
-      <div class="shortcut-grid">
-        <div class="shortcut">
-          <div class="s-icon"><img src="../img/estetoscopio.png" alt="Ícone de estetoscópio"></div>
-          <a href="novo-agendamento.html" class="s-title">Agendar consulta</a>
-          <div class="s-sub">Cuidado clínico</div>
-        </div>
-        <div class="shortcut">
-          <div class="s-icon"><img src="../img/exame.png" alt="Exames"></div>
-          <a href="novo-agendamento.html" class="s-title">Solicitar exame</a>
-          <div class="s-sub">Com encaminhamento</div>
-        </div>
-        <div class="shortcut">
-          <div class="s-icon"><img src="../img/tosa.png" alt="Tosa"></div>
-          <a href="novo-agendamento.html" class="s-title">Banho e tosa</a>
-          <div class="s-sub">Higiene e bem-estar</div>
-        </div>
-        <div class="shortcut">
-          <div class="s-icon"><img src="../img/balao.png" alt="Chat"></div>
-          <a href="falar-com-clinica.html" class="s-title">Tirar uma dúvida</a>
-          <div class="s-sub">Fale com a equipe</div>
-        </div>
-      </div>
-    </section>
+    <main class="main-content">
+        <!-- Seção: Visão geral -->
+        <section id="visao-geral" class="view-section active">
+            <header class="section-header">
+                <div>
+                    <div class="greeting-tag">Olá, Seu nome</div>
+                    <h1>Como estão seus companheiros?</h1>
+                    <p>Tudo o que você precisa para cuidar deles, em um só lugar.</p>
+                </div>
+                <div class="session-box">
+                    <div class="who">Seu nome</div>
+                    <div class="role">Tutor</div>
+                    <a href="../primeirapagina.html" class="logout">Sair</a>
+                </div>
+            </header>
 
-  </main>
+            <div class="top-grid">
+                <div class="care-card">
+                    <div class="eyebrow">📅 PRÓXIMO CUIDADO</div>
+                    <div class="care-content">
+                        <div class="care-icon"><img src="../images/estetoscopio.png" alt="Ícone de estetoscópio"></div>
+                        <div>
+                            <div class="type">Consulta Médica</div>
+                            <div class="who">Bolinha</div>
+                        </div>
+                    </div>
+                    <div class="care-footer">
+                        <div class="date"><img src="../images/relogio-pata.png" alt="Relógio"> 20/09/2026 · 09:00</div>
+                        <a href="#agendamentos" class="btn-white" data-target="agendamentos">Ver detalhes</a>
+                    </div>
+                </div>
 
+                <div class="family-card">
+                    <div class="head">
+                        <div>
+                            <div class="eyebrow">MINHA FAMÍLIA</div>
+                            <div class="count">2 pets</div>
+                        </div>
+                        <a href="cadastrar-pet.html" class="add-btn">+</a>
+                    </div>
+                    <div class="pet-icons">
+                        <div class="pet-chip"><img src="../images/cachorro.png" alt="Cachorro"></div>
+                        <div class="pet-chip"><img src="../images/gato.png" alt="Gato"></div>
+                    </div>
+                    <a href="#meus-pets" class="see-more" data-target="meus-pets">Ver perfis e histórico ›</a>
+                </div>
+            </div>
+
+            <h2 class="section-title">O que você precisa hoje?</h2>
+            <p class="section-sub">Atalhos pensados para a sua rotina.</p>
+
+            <div class="shortcut-grid">
+                <div class="shortcut">
+                    <div class="s-icon"><img src="../images/estetoscopio.png" alt="Ícone de estetoscópio"></div>
+                    <a href="#novo-agendamento" class="s-title" data-target="novo-agendamento">Agendar consulta</a>
+                    <div class="s-sub">Cuidado clínico</div>
+                </div>
+                <div class="shortcut">
+                    <div class="s-icon"><img src="../images/exame.png" alt="Exames"></div>
+                    <a href="#novo-agendamento" class="s-title" data-target="novo-agendamento">Solicitar exame</a>
+                    <div class="s-sub">Com encaminhamento</div>
+                </div>
+                <div class="shortcut">
+                    <div class="s-icon"><img src="../images/tosa.png" alt="Tosa"></div>
+                    <a href="#novo-agendamento" class="s-title" data-target="novo-agendamento">Banho e tosa</a>
+                    <div class="s-sub">Higiene e bem-estar</div>
+                </div>
+                <div class="shortcut">
+                    <div class="s-icon"><img src="../images/balao.png" alt="Chat"></div>
+                    <a href="#falar-com-clinica" class="s-title" data-target="falar-com-clinica">Tirar uma dúvida</a>
+                    <div class="s-sub">Fale com a equipe</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Meus pets -->
+        <section id="meus-pets" class="view-section">
+            <header class="section-header">
+                <div>
+                    <div class="greeting-tag">Sua família PetCare</div>
+                    <h1>Meus pets</h1>
+                    <p>Perfis, cuidados e informações importantes.</p>
+                </div>
+                <div class="top-actions">
+                    <div class="session-box">
+                        <div class="who">Seu nome</div>
+                        <div class="role">Tutor</div>
+                        <a href="../primeirapagina.html" class="logout">Sair</a>
+                    </div>
+                    <a class="btn-primary" href="cadastrar-pet.html">+ Adicionar pet</a>
+                </div>
+            </header>
+
+            <div class="pet-grid">
+                <article class="pet-card">
+                    <div class="pet-head">
+                        <div class="pet-avatar"><img src="../images/cachorro.png" alt="Foto ilustrativa de Bolinha"></div>
+                        <div class="pet-id">
+                            <h2 class="pet-name">Bolinha</h2>
+                            <p class="pet-breed">Labrador Retriever</p>
+                        </div>
+                        <button class="icon-btn" type="button" aria-label="Editar Bolinha">&#9998;</button>
+                    </div>
+                    <div class="pet-stats">
+                        <div class="stat"><span class="s-label">Nascimento</span><span class="s-value">2020</span></div>
+                        <div class="stat"><span class="s-label">Peso</span><span class="s-value">28.5 kg</span></div>
+                        <div class="stat"><span class="s-label">Pelagem</span><span class="s-value">Amarelo</span></div>
+                    </div>
+                    <div class="pet-foot">
+                        <div class="counts">
+                            <span>2 vacina(s)</span>
+                            <span>1 registro(s)</span>
+                        </div>
+                        <a href="#novo-agendamento" data-target="novo-agendamento">Agendar</a>
+                    </div>
+                </article>
+
+                <article class="pet-card">
+                    <div class="pet-head">
+                        <div class="pet-avatar"><img src="../images/gato.png" alt="Foto ilustrativa de Mimi"></div>
+                        <div class="pet-id">
+                            <h2 class="pet-name">Mimi</h2>
+                            <p class="pet-breed">Persa</p>
+                        </div>
+                        <button class="icon-btn" type="button" aria-label="Editar Mimi">&#9998;</button>
+                    </div>
+                    <div class="pet-stats">
+                        <div class="stat"><span class="s-label">Nascimento</span><span class="s-value">2021</span></div>
+                        <div class="stat"><span class="s-label">Peso</span><span class="s-value">4.2 kg</span></div>
+                        <div class="stat"><span class="s-label">Pelagem</span><span class="s-value">Branco</span></div>
+                    </div>
+                    <div class="pet-foot">
+                        <div class="counts">
+                            <span>1 vacina(s)</span>
+                            <span>1 registro(s)</span>
+                        </div>
+                        <a href="#novo-agendamento" data-target="novo-agendamento">Agendar</a>
+                    </div>
+                </article>
+
+                <a class="pet-card add-new" href="cadastrar-pet.html">
+                    <div>
+                        <strong>Adicionar pet</strong>
+                        Cadastre outro pet da família
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção: Novo agendamento -->
+        <section id="novo-agendamento" class="view-section">
+            <header class="section-header">
+                <div>
+                    <div class="greeting-tag">Cuidado com quem você ama</div>
+                    <h1>Novo agendamento</h1>
+                    <p>Escolha o pet, o serviço e o melhor horário.</p>
+                </div>
+                <div class="session-box">
+                    <div class="who">Seu nome</div>
+                    <div class="role">Tutor</div>
+                    <a href="../primeirapagina.html" class="logout">Sair</a>
+                </div>
+            </header>
+
+            <div class="form-layout">
+                <div class="panel">
+                    <fieldset>
+                        <legend>1. Qual pet será atendido?</legend>
+                        <div class="option-grid">
+                            <label class="option">
+                                <input type="radio" name="pet" value="Bolinha" checked>
+                                <span class="box"><img src="../images/cachorro.png" alt="">Bolinha<small>Labrador Retriever</small></span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="pet" value="Mimi">
+                                <span class="box"><img src="../images/gato.png" alt="">Mimi<small>Persa</small></span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>2. Qual serviço você precisa?</legend>
+                        <div class="option-grid">
+                            <label class="option">
+                                <input type="radio" name="servico" value="Consulta" checked>
+                                <span class="box"><img src="../images/estetoscopio.png" alt="">Consulta<small>Avaliação geral</small></span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="servico" value="Exame">
+                                <span class="box"><img src="../images/exame.png" alt="">Exame<small>Laboratório e imagem</small></span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="servico" value="Tosa">
+                                <span class="box"><img src="../images/tosa.png" alt="">Banho e tosa<small>Higiene e estética</small></span>
+                            </label>
+                            <label class="option">
+                                <input type="radio" name="servico" value="Vacina">
+                                <span class="box"><img src="../images/casa-cachorro.png" alt="">Vacinação<small>Reforço e novas doses</small></span>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>3. Quando você prefere?</legend>
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="data">Data</label>
+                                <input type="date" id="data" name="data">
+                            </div>
+                            <div class="field">
+                                <label for="unidade">Unidade</label>
+                                <select id="unidade" name="unidade">
+                                    <option>PetCare Madureira</option>
+                                    <option>PetCare Centro</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <span class="label-text">Horário disponível</span>
+                            <div class="time-grid">
+                                <label class="option chip"><input type="radio" name="horario" value="08:00"><span class="box">08:00</span></label>
+                                <label class="option chip"><input type="radio" name="horario" value="09:00"><span class="box">09:00</span></label>
+                                <label class="option chip"><input type="radio" name="horario" value="10:00"><span class="box">10:00</span></label>
+                                <label class="option chip"><input type="radio" name="horario" value="11:00"><span class="box">11:00</span></label>
+                                <label class="option chip"><input type="radio" name="horario" value="13:30"><span class="box">13:30</span></label>
+                                <label class="option chip"><input type="radio" name="horario" value="14:30"><span class="box">14:30</span></label>
+                                <label class="option chip"><input type="radio" name="horario" value="15:30"><span class="box">15:30</span></label>
+                                <label class="option chip"><input type="radio" name="horario" value="16:30"><span class="box">16:30</span></label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="obs">Observações (opcional)</label>
+                        <textarea id="obs" name="obs" placeholder="Conte o que está acontecendo ou o que a equipe precisa saber."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <a class="btn-outline" href="#agendamentos" data-target="agendamentos">Cancelar</a>
+                        <a class="btn-primary" href="#agendamentos" data-target="agendamentos">Confirmar agendamento</a>
+                    </div>
+                </div>
+
+                <aside class="summary-card">
+                    <h3>Como funciona</h3>
+                    <ul>
+                        <li>Escolha o pet e o serviço.</li>
+                        <li>Selecione a data e o horário que ficam melhores para você.</li>
+                        <li>A equipe confirma o agendamento por mensagem.</li>
+                    </ul>
+                    <p>É possível remarcar ou cancelar a qualquer momento em Agendamentos.</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Seção: Agendamentos -->
+        <section id="agendamentos" class="view-section">
+            <header class="section-header">
+                <div>
+                    <div class="greeting-tag">Acompanhe os cuidados</div>
+                    <h1>Agendamentos</h1>
+                    <p>Consultas, exames e serviços dos seus pets.</p>
+                </div>
+                <div class="top-actions">
+                    <div class="session-box">
+                        <div class="who">Seu nome</div>
+                        <div class="role">Tutor</div>
+                        <a href="../primeirapagina.html" class="logout">Sair</a>
+                    </div>
+                    <a class="btn-primary" href="#novo-agendamento" data-target="novo-agendamento">+ Novo agendamento</a>
+                </div>
+            </header>
+
+            <input class="tab-input" type="radio" name="aba" id="aba-proximos" checked>
+            <input class="tab-input" type="radio" name="aba" id="aba-anteriores">
+
+            <div class="tabs">
+                <label for="aba-proximos">Próximos</label>
+                <label for="aba-anteriores">Anteriores</label>
+            </div>
+
+            <div class="appt-list" id="proximos">
+                <article class="appt">
+                    <div class="appt-icon"><img src="../images/estetoscopio.png" alt=""></div>
+                    <div>
+                        <h3 class="a-title">Consulta de rotina</h3>
+                        <p class="a-sub">Bolinha · PetCare Madureira</p>
+                        <span class="badge confirmed">Confirmado</span>
+                    </div>
+                    <div class="a-date">05/10/2026<small>10:00</small></div>
+                    <div class="appt-actions">
+                        <a class="btn-outline" href="#novo-agendamento" data-target="novo-agendamento">Remarcar</a>
+                        <a class="btn-outline btn-danger" href="#">Cancelar</a>
+                    </div>
+                </article>
+                <article class="appt">
+                    <div class="appt-icon"><img src="../images/tosa.png" alt=""></div>
+                    <div>
+                        <h3 class="a-title">Banho e tosa</h3>
+                        <p class="a-sub">Mimi · PetCare Madureira</p>
+                        <span class="badge pending">Aguardando confirmação</span>
+                    </div>
+                    <div class="a-date">12/10/2026<small>14:30</small></div>
+                    <div class="appt-actions">
+                        <a class="btn-outline" href="#novo-agendamento" data-target="novo-agendamento">Remarcar</a>
+                        <a class="btn-outline btn-danger" href="#">Cancelar</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="appt-list" id="anteriores">
+                <article class="appt">
+                    <div class="appt-icon"><img src="../images/exame.png" alt=""></div>
+                    <div>
+                        <h3 class="a-title">Exame de sangue</h3>
+                        <p class="a-sub">Bolinha · PetCare Centro</p>
+                        <span class="badge done">Concluído</span>
+                    </div>
+                    <div class="a-date">14/08/2026<small>09:00</small></div>
+                    <div class="appt-actions">
+                        <a class="btn-outline" href="#novo-agendamento" data-target="novo-agendamento">Agendar novamente</a>
+                    </div>
+                </article>
+                <article class="appt">
+                    <div class="appt-icon"><img src="../images/casa-cachorro.png" alt=""></div>
+                    <div>
+                        <h3 class="a-title">Vacinação</h3>
+                        <p class="a-sub">Mimi · PetCare Madureira</p>
+                        <span class="badge done">Concluído</span>
+                    </div>
+                    <div class="a-date">20/06/2026<small>11:00</small></div>
+                    <div class="appt-actions">
+                        <a class="btn-outline" href="#novo-agendamento" data-target="novo-agendamento">Agendar novamente</a>
+                    </div>
+                </article>
+                <article class="appt">
+                    <div class="appt-icon"><img src="../images/estetoscopio.png" alt=""></div>
+                    <div>
+                        <h3 class="a-title">Consulta de retorno</h3>
+                        <p class="a-sub">Bolinha · PetCare Madureira</p>
+                        <span class="badge canceled">Cancelado</span>
+                    </div>
+                    <div class="a-date">02/05/2026<small>15:30</small></div>
+                    <div class="appt-actions">
+                        <a class="btn-outline" href="#novo-agendamento" data-target="novo-agendamento">Agendar novamente</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção: Falar com a clínica -->
+        <section id="falar-com-clinica" class="view-section">
+            <header class="section-header">
+                <div>
+                    <div class="greeting-tag">Estamos por aqui</div>
+                    <h1>Falar com a clínica</h1>
+                    <p>Tire dúvidas e combine detalhes com a nossa equipe.</p>
+                </div>
+                <div class="session-box">
+                    <div class="who">Seu nome</div>
+                    <div class="role">Tutor</div>
+                    <a href="../primeirapagina.html" class="logout">Sair</a>
+                </div>
+            </header>
+
+            <div class="chat-layout">
+                <div class="chat-box">
+                    <div class="chat-head">
+                        <img src="../images/logo.png" alt="">
+                        <div>
+                            <div class="c-name">Equipe PetCare</div>
+                            <div class="c-status">Online agora</div>
+                        </div>
+                    </div>
+
+                    <div class="messages">
+                        <div class="msg in">Olá! Como podemos ajudar você e seus pets hoje?<small>09:12</small></div>
+                        <div class="msg out">Oi! Queria saber se a Mimi pode tomar banho antes da vacina.<small>09:14</small></div>
+                        <div class="msg in">Pode sim. Só recomendamos esperar 48 horas depois da vacina para o próximo banho.<small>09:16</small></div>
+                    </div>
+
+                    <div class="chat-form">
+                        <input type="text" placeholder="Escreva sua mensagem" aria-label="Mensagem">
+                        <button class="btn-primary" type="button">Enviar</button>
+                    </div>
+                </div>
+
+                <div class="info-stack">
+                    <div class="info-card">
+                        <h3>Respostas rápidas</h3>
+                        <div class="quick-replies">
+                            <button type="button">Remarcar consulta</button>
+                            <button type="button">Resultado de exame</button>
+                            <button type="button">Carteira de vacinação</button>
+                            <button type="button">Valores dos serviços</button>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <h3>Horário de atendimento</h3>
+                        <ul>
+                            <li><strong>Segunda a sexta:</strong> 8h às 18h</li>
+                            <li><strong>Sábado:</strong> 8h às 13h</li>
+                            <li><strong>Urgências:</strong> ligue para a clínica</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 </div>
 
+<script src="../js/painel-tutor.js"></script>
 </body>
 </html>

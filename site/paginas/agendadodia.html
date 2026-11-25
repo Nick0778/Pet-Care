@@ -4,24 +4,24 @@
 <head>
   <meta charset="UTF-8">
 
-  <link rel = "stylesheet" href="../css/style-agendadodia.css"> 
+  <link rel = "stylesheet" href="../css/style-agendadodia.css">
 
   <!---- TÍTULO DA ABA DO NAVEGADOR ---->
-  <title>PetCare - Prontuários</title>
+  <title>PetCare - Veterinário</title>
 
    <!---- ÍCONE DA ABA DO NAVEGADOR ---->
-   <link rel="icon" type="image/png" href="../img/logopet.png">
+   <link rel="icon" type="image/png" href="../images/logopet.png">
 </head>
 
 <body>
 
 <!---- CABEÇALHO DA PÁGINA ---->
-  
+
   <header class="barra-navegacao">
     <div class="logo">
       <a href="agendadodia.html" class="btn-logo">
-        <img src="../img/logopet.png">  
-        <span>PetCare Verterinário</span> 
+        <img src="../images/logopet.png">
+        <span>PetCare Verterinário</span>
       </a>
     </div>
 
@@ -52,27 +52,31 @@
 
       <nav class="menu-lateralesq">
 
-        <a class="botoes-select-menu">
+        <button type="button" class="botoes-select-menu" data-target="agenda-dia">
           <span class="bnt-agendadodia"></span> Agenda do Dia
-	</a>
+        </button>
 
-        <a href="prontuarios.html" class="botoes-menu">
+        <button type="button" class="botoes-menu" data-target="prontuarios">
           <span class="bnt-prontuarios"></span> Prontuários
-	</a>
+        </button>
 
-        <a href="vacinacao.html" class="botoes-menu">
+        <button type="button" class="botoes-menu" data-target="vacinacao">
           <span class="bnt-vacinacao"></span> Vacinação
-        </a>
+        </button>
 
       </nav>
     </aside>
 
 <!---- FOCO PRINCIPAL ---->
 
-<main class="parte-direita">
+<main class="area-conteudo">
+
+  <!---- SEÇÃO: AGENDA DO DIA ---->
+
+  <section id="agenda-dia" class="secao-vet parte-direita ativa">
 
     <!----- CABEÇALHO DA AGENDA ----->
-  
+
   <div class="cabecalho-agenda">
 
         <div class="info-data">
@@ -183,4 +187,156 @@
 
     </div>
 
+  </section>
+
+  <!---- SEÇÃO: PRONTUÁRIOS ---->
+
+    <section id="prontuarios" class="secao-vet principal-foco">
+
+
+      <!---- TOPO DA FOCO ---->
+
+	<div class="cabecalho-conteudo">
+        <h1>Prontuários</h1>
+
+	<a href="primeiraconsulta.html" class="btn-novo">+ Novo</a>
+	</div>
+
+	<div class="campo-pesquisavet">
+        <input type="text" placeholder="🔍 Buscar pet ou tutor">
+        </div>
+
+
+<!---- LISTA DE PRONTUÁRIOS ---->
+
+      <div class="lista-prontuarios">
+
+        <!---- CARD 1 ---->
+        <div class="card-prontuario">
+          <div class="info-pet">
+
+              <a href= "fichapet.html#simba" class="dados-pet">
+		 <span class="bnt-nomepet"></span> Simba
+	      </a>
+
+              <div class= "previa-pet">
+                 <p> Gato  -  Nasc. 18/11/2021</p>
+                 <p>Tutor: Fernanda Magalhães</p>
+	      </div>
+            </div>
+         </div>
+
+	<!---- CARD 2 ---->
+        <div class="card-prontuario">
+          <div class="info-pet">
+
+              <a href= "fichapet.html#lucky" class="dados-pet">
+		 <span class="bnt-nomepet"></span> Lucky
+	      </a>
+
+              <div class= "previa-pet">
+                 <p> Cão  -  Nasc. 15/12/2010</p>
+                 <p>Tutor: Ana Gabrielle Pereira</p>
+	      </div>
+            </div>
+         </div>
+
+	<!---- CARD 3 ---->
+        <div class="card-prontuario">
+          <div class="info-pet">
+
+              <a href= "fichapet.html#nina" class="dados-pet">
+		 <span class="bnt-nomepet"></span> Nina
+	      </a>
+
+              <div class= "previa-pet">
+                 <p> Cão  -  Nasc. 14/02/2026</p>
+                 <p>Tutor: Roger da Silva</p>
+	      </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  <!---- SEÇÃO: VACINAÇÃO ---->
+
+    <section id="vacinacao" class="secao-vet">
+
+ <!----- CORPO PRONTUÁRIO ------>
+
+     <div class= "card-form">
+
+       <span class="titulo-historico">Vacinação</span>
+
+     <form>
+
+        <div class="campo-form">
+
+          <div class="campo-pesquisavet">
+             <label for="lista-pets">Pet e Tutor</label>
+             <input type="text" list="lista-pets" placeholder="🔍 Buscar pet ou tutor">
+
+               <datalist id="lista-pets">
+                  <option value="Simba - Tutor: Fernanda Magalhães">
+                  <option value="Lucky - Tutor: Ana Gabrielle Pereira">
+                  <option value="Nina - Tutor: Roger da Silva">
+	          <option value="Bolinha - Tutor: Luís Costa">
+               </datalist>
+            </div>
+         </div>
+
+        <div class="campo-form">
+          <label for="tipovacina">Tipo da Vacina</label>
+          <input type="text" id="tipovacina" placeholder="Ex: Antirrábica...">
+        </div>
+
+	<div class="campo-form">
+          <label for="fabricantevacina">Fabricante</label>
+          <input type="text" id="fabricantevacina" placeholder="Ex: Zoetis...">
+        </div>
+
+
+       <div class="campo-form">
+          <label for="lote">Lote</label>
+          <input type="text" id="lote" placeholder="Insira o lote...">
+        </div>
+
+       <div class="campo-form">
+          <label for="data-aplicacao">Data de Aplicação</label>
+          <input type="date" id="data-aplicacao" value="aaaa-mm-dd">
+        </div>
+
+       <div class="campo-form">
+          <label for="data-retorno">Data de Retorno</label>
+          <input type="date" id="data-retorno" value="aaaa-mm-dd">
+        </div>
+
+       <div class="campo-form">
+          <label for="responsavel">Veterinário Responsável</label>
+          <input type="text" id="responsavel" placeholder="Insira o nome do veterinário responsável...">
+        </div>
+
+       <div class="campo-form">
+          <label for="observacao">Observações</label>
+          <textarea id="observacao" rows="4" placeholder="Insira as observações..."></textarea>
+       </div>
+
+ <!----- SALVAR PRONTUÁRIO ------>
+
+         <div class="rodape-formulario">
+            <button type="submit" class="btn-salvarpront">Salvar</button>
+         </div>
+
+       </form>
+
+     </div>
+    </section>
+
 </main>
+
+  </div>
+
+  <script src="../js/agendadodia.js"></script>
+</body>
+</html>

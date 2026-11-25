@@ -139,6 +139,12 @@ body {
   font-size: 14px;
   font-weight: 600;
   transition: all 0.2s;
+  /* Remove o visual padrão dos botões do navegador */
+  border: none;
+  background-color: transparent;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
 }
 
 .botoes-menu {
@@ -150,11 +156,27 @@ body {
   opacity: 0.8;
 }
 
+/*---- BOTÃO MENU (Seção Atual Desativada para Cliques)----- */
+
 .botoes-select-menu {
   background-color: var(--roxo-principal);
   color: var(--branco);
   pointer-events: none;
   cursor: default;
+}
+
+/* ------- ÁREA DE CONTEÚDO (SEÇÕES) --------*/
+
+.area-conteudo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* Apenas a seção ativa fica visível (controlado pelo agendadodia.js) */
+.secao-vet:not(.ativa) {
+  display: none;
 }
 
 /* ------- PARTE DIREITA --------*/
@@ -275,6 +297,246 @@ body {
   border-left-color: #ff8da1;
 }
 
+/* =================================================== */
+/* ------------- SEÇÃO: PRONTUÁRIOS ------------------ */
+/* =================================================== */
+
+/* -------- ÁREA DE CONTEÚDO (PRINCIPAL-FOCO) -------- */
+
+.principal-foco {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ----- CABEÇALHO PARTE DIREITA ----- */
+
+.cabecalho-conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cabecalho-conteudo h1 {
+  font-size: 28px;
+  color: var(--roxo-escuro);
+}
+
+.btn-novo {
+  background-color: var(--roxo-principal);
+  text-decoration: none;
+  color: var(--branco);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-novo:hover {
+  opacity: 0.9;
+}
+
+/* ---- Campo de Pesquisa ---- */
+
+#prontuarios .campo-pesquisavet input {
+  width: 100%;
+  max-width: 450px;
+  padding: 11px 16px;
+  border: 1px solid var(--cinza-borda);
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background-color: var(--branco);
+}
+
+#prontuarios .campo-pesquisavet input:focus {
+  border-color: var(--roxo-principal);
+}
+
+/* -------- LISTAGEM DOS CARDS DE PRONTUÁRIO -------- */
+
+.lista-prontuarios {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-prontuario {
+  background-color: var(--branco);
+  border: 1px solid var(--cinza-borda);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-prontuario:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+}
+
+.info-pet {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dados-pet {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--roxo-principal);
+  text-decoration: none;
+  width: fit-content;
+}
+
+.dados-pet:hover {
+  text-decoration: underline;
+}
+
+.previa-pet {
+  display: flex;
+  gap: 18px;
+  font-size: 13px;
+  color: var(--cinza);
+}
+
+/* =================================================== */
+/* -------------- SEÇÃO: VACINAÇÃO ------------------- */
+/* =================================================== */
+
+#vacinacao.ativa {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* -------- FORMULÁRIO PREENCHENDO A ÁREA DIREITA -------- */
+
+.card-form {
+  flex: 1;
+  width: 100%;
+  margin: 0;
+  padding: 40px 50px;
+  background-color: var(--branco);
+  border: none;
+  border-radius: 0;
+  border-top: 4px solid var(--roxo-principal);
+  color: var(--cinza);
+}
+
+/* -------- ORGANIZAÇÃO FORMULÁRIO -------- */
+
+.titulo-historico {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 8px 4px;
+  color: var(--roxo-escuro);
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  border-bottom: 2px solid var(--roxo-principal);
+}
+
+#vacinacao form label {
+  display: block;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cinza);
+  margin-bottom: 6px;
+}
+
+#vacinacao form {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 18px;
+  margin-top: 15px;
+}
+
+/* 1. Buscar pet numa linha inteira sozinho */
+#vacinacao form > .campo-form:nth-of-type(1) {
+  grid-column: span 6;
+}
+
+/* 2. Tipo de Vacina, Fabricante e Lote na linha seguinte */
+#vacinacao form > .campo-form:nth-of-type(2),
+#vacinacao form > .campo-form:nth-of-type(3),
+#vacinacao form > .campo-form:nth-of-type(4) {
+  grid-column: span 2;
+}
+
+/* 3. Datas de Aplicação */
+#vacinacao form > .campo-form:nth-of-type(5),
+#vacinacao form > .campo-form:nth-of-type(6) {
+  grid-column: span 3;
+}
+
+/* 4. Veterinário Responsável e Observações */
+#vacinacao form > .campo-form:nth-of-type(7),
+#vacinacao form > .campo-form:nth-of-type(8) {
+  grid-column: span 6;
+}
+
+#vacinacao input[type="date"],
+#vacinacao input[type="text"],
+#vacinacao select,
+#vacinacao textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--cinza-borda);
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  color: var(--cinza);
+  background-color: #fafafa;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+#vacinacao input:focus,
+#vacinacao select:focus,
+#vacinacao textarea:focus {
+  border-color: var(--roxo-principal);
+  background-color: var(--branco);
+  box-shadow: 0 0 0 3px rgba(122, 48, 153, 0.1);
+}
+
+#vacinacao textarea {
+  resize: vertical;
+}
+
+.rodape-formulario {
+  grid-column: span 6;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* -------- SALVAR FORMULÁRIO -------- */
+
+.btn-salvarpront {
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+  border: none;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: inherit;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-salvarpront:hover {
+  opacity: 0.7;
+}
+
 /*--------------- RESPONSIVIDADE ---------------*/
 
 /*  -------- Tablets e Telas Médias (até 992px)  -------- */
@@ -305,6 +567,40 @@ body {
 
   .parte-direita {
     padding: 24px 20px;
+  }
+
+  /* -------- Prontuários -------- */
+
+  .principal-foco {
+    padding: 24px;
+  }
+
+  /* -------- Vacinação -------- */
+
+  .card-form {
+    padding: 30px 24px;
+  }
+
+  #vacinacao form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #vacinacao form > .campo-form:nth-of-type(1) {
+    grid-column: span 2;
+  }
+
+  #vacinacao form > .campo-form:nth-of-type(2),
+  #vacinacao form > .campo-form:nth-of-type(3),
+  #vacinacao form > .campo-form:nth-of-type(4),
+  #vacinacao form > .campo-form:nth-of-type(5),
+  #vacinacao form > .campo-form:nth-of-type(6) {
+    grid-column: span 1;
+  }
+
+  #vacinacao form > .campo-form:nth-of-type(7),
+  #vacinacao form > .campo-form:nth-of-type(8),
+  .rodape-formulario {
+    grid-column: span 2;
   }
 }
 
@@ -365,5 +661,64 @@ body {
 
   .nome-cliente {
     font-size: 12px;
+  }
+
+  /* ------ Prontuários: Cabeçalho da Área Principal ------- */
+
+  .cabecalho-conteudo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .btn-novo {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* ----- Pesquisa ------*/
+
+  #prontuarios .campo-pesquisavet input {
+    max-width: 100%;
+  }
+
+  /* Prévia do Pet dentro dos Cards */
+  .previa-pet {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .principal-foco {
+    padding: 16px;
+  }
+
+  /* ------ Vacinação ------- */
+
+  .card-form {
+    padding: 20px 16px;
+  }
+
+  .titulo-historico {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  #vacinacao form {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  #vacinacao form > .campo-form:nth-of-type(n+1),
+  .rodape-formulario {
+    grid-column: span 1;
+  }
+
+  .rodape-formulario {
+    justify-content: center;
+  }
+
+  .btn-salvarpront {
+    width: 100%;
+    text-align: center;
   }
 }
