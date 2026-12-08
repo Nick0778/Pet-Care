@@ -262,6 +262,9 @@ body {
   flex-direction: column;
   gap: 2px;
   border-left: 5px solid transparent;
+  /* Cor padrão para agendamentos em qualquer linha (a agenda agora é gerada pelo banco) */
+  background-color: #f9f5ff;
+  border-left-color: var(--roxo-principal);
 }
 
 .tipo-servico {

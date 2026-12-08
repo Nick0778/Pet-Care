@@ -24,4 +24,8 @@ document.addEventListener("DOMContentLoaded", () => {
             openSection(el.dataset.target);
         });
     });
+
+    // Permite abrir uma seção direto pelo link (ex.: painel-tutor.php#agendamentos),
+    // usado quando a página volta de um formulário enviado
+    openSection(location.hash.slice(1));
 });

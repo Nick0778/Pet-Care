@@ -1,0 +1,3 @@
+# Encaminhamentos médicos enviados pelos usuários (não versionar dados reais)
+site/uploads/*
+!site/uploads/.htaccess

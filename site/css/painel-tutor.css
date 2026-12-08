@@ -367,6 +367,7 @@ legend { font-size: 15px; font-weight: bold; margin-bottom: 12px; }
 .option:hover .box { border-color: var(--borda-roxa); background: var(--fundo); }
 .option input:checked + .box { border-color: var(--roxo); background: var(--roxo-claro); box-shadow: 0 0 0 1px var(--roxo); }
 .option.chip .box { flex-direction: row; justify-content: center; padding: 10px; border-radius: var(--radius-sm); }
+.option input:disabled + .box { opacity: 0.4; text-decoration: line-through; cursor: not-allowed; } /* horário já reservado */
 .time-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 10px; }
 .form-actions { display: flex; justify-content: flex-end; gap: 12px; border-top: 1px solid var(--borda); padding-top: 20px; }
 .form-actions .btn-primary, .form-actions .btn-outline { padding: 11px 22px; font-size: 14px; }

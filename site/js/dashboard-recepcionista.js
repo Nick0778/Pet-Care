@@ -20,4 +20,8 @@ document.addEventListener("DOMContentLoaded", () => {
             openSection(btn.dataset.target);
         });
     });
+
+    // Permite abrir uma seção direto pelo link (ex.: dashboard-recepcionista.php#agenda),
+    // usado quando a página volta de um formulário enviado
+    openSection(location.hash.slice(1));
 });

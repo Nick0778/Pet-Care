@@ -1,0 +1,8 @@
+# Bloqueia o acesso direto aos encaminhamentos médicos (RNF02).
+# Os arquivos são entregues apenas por acoes/arquivo.php, que confere o login.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>

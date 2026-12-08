@@ -23,6 +23,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // Permite abrir uma seção direto pelo link (ex.: agendadodia.html#prontuarios)
+    // Permite abrir uma seção direto pelo link (ex.: agendadodia.php#prontuarios)
     openSection(location.hash.slice(1));
 });

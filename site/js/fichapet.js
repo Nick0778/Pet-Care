@@ -41,6 +41,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // Abre o pet/painel indicado no link (ex.: fichapet.html#lucky ou fichapet.html#lucky-vacinas)
+    // Abre o pet/painel indicado no link (ex.: fichapet.php?pet=1#pet-1-vacinas ou fichapet.php?pet=1#pet-1-consulta-3)
     openPanel(location.hash.slice(1));
 });

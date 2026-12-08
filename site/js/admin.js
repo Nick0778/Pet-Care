@@ -27,6 +27,13 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
+    // Permite abrir uma seção direto pelo link (ex.: admin.php#page-solicitacoes),
+    // usado quando a página volta de um formulário enviado
+    const itemInicial = Array.from(navItems).find(item => item.dataset.page === location.hash.slice(1));
+    if (itemInicial) {
+        itemInicial.click();
+    }
+
     // Interação visual dos botões de escolha (Consulta, Exame, Vacinação)
     document.querySelectorAll(".choice").forEach(button => {
         button.addEventListener("click", () => {
