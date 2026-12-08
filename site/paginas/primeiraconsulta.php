@@ -22,6 +22,11 @@ $pets = listar_pets();
 
    <!---- ÍCONE DA ABA DO NAVEGADOR ---->
    <link rel="icon" type="image/png" href="../images/logopet.png">
+  <!-- Calendário em português (dd/mm/aaaa) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/l10n/pt.js"></script>
+  <script src="../js/datas.js"></script>
 </head>
 
 <body>
@@ -142,7 +147,5 @@ $pets = listar_pets();
      </div>
    </div>
   </main>
-
-  <script src="../js/datas.js"></script>
  </body>
 </html>

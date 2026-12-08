@@ -333,6 +333,7 @@ body {
 .agendamento-form label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 8px; }
 
 .agendamento-form input[type="date"],
+.agendamento-form input.campo-data,
 .agendamento-form select,
 .agendamento-form textarea,
 .search-input {

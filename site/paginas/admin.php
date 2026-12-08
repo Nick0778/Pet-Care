@@ -71,6 +71,11 @@ $pets_tutor = $info_tutor ? listar_pets('', $tutor_chat) : [];
     <title>PetCare - Sistema Administrativo</title>
     <link rel="stylesheet" href="../css/adminCSS.css">
 	<link rel="icon" type="image/png" href="../images/logopet.png">
+  <!-- Calendário em português (dd/mm/aaaa) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/l10n/pt.js"></script>
+  <script src="../js/datas.js"></script>
 </head>
 <body>
     <?php mostrar_flash(); ?>
@@ -710,6 +715,5 @@ $pets_tutor = $info_tutor ? listar_pets('', $tutor_chat) : [];
 
     <script src="../js/admin.js"></script>
     <script src="../js/agendamento.js"></script>
-    <script src="../js/datas.js"></script>
 </body>
 </html>

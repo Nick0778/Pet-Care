@@ -654,6 +654,7 @@ tr:last-child td {
 
 #page-novo-agendamento select,
 #page-novo-agendamento input[type="date"],
+#page-novo-agendamento input.campo-data,
 #page-novo-agendamento textarea {
     width: 100%;
     min-height: 40px;
@@ -1203,6 +1204,7 @@ tr:last-child td {
 
 .vaccine-form-card select,
 .vaccine-form-card input[type="date"],
+.vaccine-form-card input.campo-data,
 .vaccine-form-card textarea {
     width: 100%;
     min-height: 40px;

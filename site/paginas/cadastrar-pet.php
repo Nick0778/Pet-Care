@@ -146,7 +146,12 @@ $tutores = $equipe && !$tutor ? listar_tutores() : [];
         <!--Puxando o CSS `cadastrar-pet.css` para essa página-->
         <link rel="stylesheet" href="../css/cadastrar-pet.css">
         <link rel="icon" type="image/png" href="../images/logopet.png">
-    </head>
+      <!-- Calendário em português (dd/mm/aaaa) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/l10n/pt.js"></script>
+  <script src="../js/datas.js"></script>
+</head>
     <body>
         <?php mostrar_flash(); ?>
 
@@ -308,7 +313,5 @@ $tutores = $equipe && !$tutor ? listar_tutores() : [];
             </form>
             <?php endif; ?>
         </div>
-
-        <script src="../js/datas.js"></script>
     </body>
 </html>

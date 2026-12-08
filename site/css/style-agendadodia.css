@@ -486,6 +486,7 @@ body {
 }
 
 #vacinacao input[type="date"],
+#vacinacao input.campo-data,
 #vacinacao input[type="text"],
 #vacinacao select,
 #vacinacao textarea {

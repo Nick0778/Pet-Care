@@ -1,27 +1,36 @@
-// Mostra, abaixo de cada campo de data, a data escolhida escrita por extenso em português.
-// O formato do campo <input type="date"> segue o idioma do navegador: em navegadores em inglês
-// ele espera mês/dia/ano, e 07/01/2027 vira 1º de julho. O texto por extenso deixa claro
-// qual data foi realmente escolhida antes de enviar o formulário.
+// =====================================================================
+// CAMPOS DE DATA NO PADRÃO BRASILEIRO (dd/mm/aaaa)
+// O <input type="date"> nativo segue o idioma do navegador (em inglês
+// aparece mm/dd/yyyy). Aqui trocamos o calendário pelo flatpickr em
+// português: o usuário vê dd/mm/aaaa e o formulário continua enviando
+// aaaa-mm-dd para o PHP, sem mudar nada no back-end.
+// =====================================================================
 document.addEventListener("DOMContentLoaded", () => {
-    document.querySelectorAll("input[type='date']").forEach((campo) => {
-        const aviso = document.createElement("small");
-        aviso.style.cssText = "display:block;margin-top:4px;font-size:12px;color:#7b439e;";
-        campo.insertAdjacentElement("afterend", aviso);
+    if (typeof flatpickr === "undefined") return; // sem CDN, mantém o campo nativo
 
-        const atualizar = () => {
-            if (!campo.value) {
-                aviso.textContent = "";
-                return;
-            }
-            // Meio-dia em UTC evita que o fuso horário mude o dia
-            const data = new Date(campo.value + "T12:00:00Z");
-            aviso.textContent = "📅 " + data.toLocaleDateString("pt-BR", {
-                weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
-            });
-        };
+    document.querySelectorAll('input[type="date"]').forEach((campo) => {
+        const placeholder = campo.getAttribute("placeholder") || "dd/mm/aaaa";
 
-        campo.addEventListener("input", atualizar);
-        campo.addEventListener("change", atualizar);
-        atualizar();
+        flatpickr(campo, {
+            locale: "pt",
+            dateFormat: "Y-m-d",   // valor enviado ao servidor
+            altInput: true,
+            altFormat: "d/m/Y",    // valor exibido ao usuário
+            allowInput: true,
+            disableMobile: true,
+            minDate: campo.min || null,
+            maxDate: campo.max || null,
+            onReady: (_datas, _texto, instancia) => {
+                const visivel = instancia.altInput;
+                visivel.classList.add("campo-data");
+                visivel.placeholder = placeholder;
+                if (campo.id) {
+                    // mantém o <label for="..."> funcionando
+                    visivel.id = campo.id;
+                    campo.removeAttribute("id");
+                }
+                if (campo.required) visivel.required = true;
+            },
+        });
     });
 });

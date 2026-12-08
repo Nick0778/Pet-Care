@@ -193,7 +193,7 @@ form > .campo-form:nth-child(n+8),
   grid-column: span 6; 
 }
 
-input[type="date"], input[type="number"], input[type="text"], select, textarea {
+input[type="date"], input.campo-data, input[type="number"], input[type="text"], select, textarea {
   width: 100%;
   padding: 10px 14px;
   border: 1px solid var(--cinza-borda);

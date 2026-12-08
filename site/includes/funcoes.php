@@ -132,39 +132,9 @@ function iniciais($nome)
 // LOGIN E PERMISSÕES (RF01 / RF03)
 // ---------------------------------------------------------------------
 
-// Confere o usuário da sessão no banco a cada requisição. Assim, se a conta foi
-// excluída, inativada ou o banco foi recriado, a sessão antiga é encerrada em vez
-// de causar erros, e mudanças de nome ou perfil valem imediatamente.
 function usuario_logado()
 {
-    static $conferido = false;
-
-    if (empty($_SESSION['usuario'])) {
-        return null;
-    }
-
-    if (!$conferido) {
-        $conferido = true;
-        $consulta = db()->prepare('SELECT u.id, u.nome, u.perfil, u.ativo, t.id AS tutor_id
-                                   FROM usuarios u LEFT JOIN tutores t ON t.usuario_id = u.id WHERE u.id = ?');
-        $consulta->execute([$_SESSION['usuario']['id']]);
-        $atual = $consulta->fetch();
-
-        if (!$atual || !$atual['ativo'] || ($atual['perfil'] === 'tutor' && !$atual['tutor_id'])) {
-            unset($_SESSION['usuario']);
-            flash('Sua sessão expirou ou a conta não está mais disponível. Faça login novamente.', 'erro');
-            return null;
-        }
-
-        $_SESSION['usuario'] = [
-            'id'       => $atual['id'],
-            'nome'     => $atual['nome'],
-            'perfil'   => $atual['perfil'],
-            'tutor_id' => $atual['tutor_id'],
-        ];
-    }
-
-    return $_SESSION['usuario'];
+    return $_SESSION['usuario'] ?? null;
 }
 
 // Bloqueia a página para quem não tem um dos perfis informados.

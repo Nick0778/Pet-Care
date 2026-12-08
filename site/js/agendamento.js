@@ -75,19 +75,4 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll(".messages, .chat-messages").forEach((caixa) => {
         caixa.scrollTop = caixa.scrollHeight;
     });
-
-    // Evita envio duplicado (ex.: clique duplo em "Aprovar" ou "Confirmar agendamento"):
-    // depois do primeiro envio, os botões do formulário ficam desativados.
-    // Só vale para formulários POST e roda depois que o envio já foi montado,
-    // para não perder o valor do botão clicado.
-    document.addEventListener("submit", (evento) => {
-        const form = evento.target;
-        if (evento.defaultPrevented || form.method.toLowerCase() !== "post") return;
-
-        setTimeout(() => {
-            form.querySelectorAll("button, input[type='submit']").forEach((botao) => {
-                botao.disabled = true;
-            });
-        }, 0);
-    });
 });

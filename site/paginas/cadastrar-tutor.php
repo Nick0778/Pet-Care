@@ -62,7 +62,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <!--Puxando o CSS `cadastrar-tutor.css` para essa página-->
         <link rel="stylesheet" href="../css/cadastrar-tutor.css">
         <link rel="icon" type="image/png" href="../images/logopet.png">
-    </head>
+      <!-- Calendário em português (dd/mm/aaaa) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/l10n/pt.js"></script>
+  <script src="../js/datas.js"></script>
+</head>
     <body>
         <?php mostrar_flash(); ?>
 
@@ -164,36 +169,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     Já tem conta? <a href="login.php">Entrar</a>
                 </div>
             </form>
-        </div>
-
-        <script src="../js/datas.js"></script>
-        <script>
-            // Guarda um rascunho do cadastro enquanto o usuário digita, para os dados não se
-            // perderem ao abrir os termos de uso e voltar. Fica só na aba atual (sessionStorage)
-            // e as senhas nunca são guardadas.
-            (() => {
-                const chave = "petcare-cadastro-tutor";
-                const form = document.querySelector("form[action='cadastrar-tutor.php']");
-                const campos = ["name", "email", "cpf", "nascimento", "telefone", "endereco"]
-                    .map((nome) => form.elements[nome]);
-                const rascunho = JSON.parse(sessionStorage.getItem(chave) || "{}");
-
-                // Só preenche o que veio vazio (o servidor tem prioridade ao reexibir o formulário)
-                campos.forEach((campo) => {
-                    if (!campo.value && rascunho[campo.name]) {
-                        campo.value = rascunho[campo.name];
-                        campo.dispatchEvent(new Event("change"));
-                    }
-                });
-
-                form.addEventListener("input", () => {
-                    const dados = {};
-                    campos.forEach((campo) => { dados[campo.name] = campo.value; });
-                    sessionStorage.setItem(chave, JSON.stringify(dados));
-                });
-
-                form.addEventListener("submit", () => sessionStorage.removeItem(chave));
-            })();
-        </script>
+        </div>       
     </body>
 </html>

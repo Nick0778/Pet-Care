@@ -30,20 +30,8 @@ if ($acao === 'aprovar') {
 
     if (aprovar_agendamento($id)) {
         flash('Agendamento aprovado. O tutor foi notificado por e-mail.');
-        voltar($padrao);
-    }
-
-    // Se o pedido chegou duas vezes (ex.: clique duplo), informa a situação real em vez de um erro
-    $situacao = db()->prepare('SELECT status FROM agendamentos WHERE id = ?');
-    $situacao->execute([$id]);
-    $status = $situacao->fetchColumn();
-
-    if ($status === 'confirmado') {
-        flash('Este agendamento já está aprovado.');
-    } elseif ($status === 'cancelado') {
-        flash('Este agendamento foi cancelado e não pode mais ser aprovado.', 'erro');
     } else {
-        flash('Agendamento não encontrado.', 'erro');
+        flash('Agendamento não encontrado ou já analisado.', 'erro');
     }
     voltar($padrao);
 }

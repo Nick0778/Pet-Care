@@ -34,6 +34,11 @@ $descricoes = ['consulta' => 'Avaliação geral', 'exame' => 'Laboratório e ima
     <link rel="icon" type="image/png" href="../images/logo.png">
     <title>Painel do Tutor | PetCare</title>
     <link rel="stylesheet" href="../css/painel-tutor.css">
+  <!-- Calendário em português (dd/mm/aaaa) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/l10n/pt.js"></script>
+  <script src="../js/datas.js"></script>
 </head>
 <body>
 <?php mostrar_flash(); ?>
@@ -486,6 +491,5 @@ $descricoes = ['consulta' => 'Avaliação geral', 'exame' => 'Laboratório e ima
 
 <script src="../js/painel-tutor.js"></script>
 <script src="../js/agendamento.js"></script>
-<script src="../js/datas.js"></script>
 </body>
 </html>
